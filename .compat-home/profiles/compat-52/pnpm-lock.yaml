@@ -35,6 +35,9 @@ importers:
       dsh-at-file:
         specifier: github:FSMargoo/dsh-at-file
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524
+      dsh-computer-use-win:
+        specifier: github:Yu-tao-Li/dsh-computer-use-win
+        version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/5cab5093bc4cdea5a131dcf47ad857a255c78cbe(@deepseek-ai/schemastery@3.19.0)
       dsh-custom-tool:
         specifier: github:omdsh-dev/dsh-custom-tool
         version: https://codeload.github.com/omdsh-dev/dsh-custom-tool/tar.gz/7cb95649dca9b380c9a30af96bdbef87a76a2259
@@ -553,6 +556,21 @@ packages:
       '@deepseek-ai/dsh-typert-registry':
         optional: true
       react:
+        optional: true
+
+  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/5cab5093bc4cdea5a131dcf47ad857a255c78cbe:
+    resolution: {gitHosted: true, integrity: sha512-qRf14nk/v5vnp5m+xhdA/f/H/ulWdTaVjMfUFHG0Q0eR7CMZNlPL3kX0u8HGPAKU51nJLx25CavswCD8beWT/A==, tarball: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/5cab5093bc4cdea5a131dcf47ad857a255c78cbe}
+    version: 0.6.5
+    engines: {node: '>=22'}
+    os: [win32]
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.1.0 <0.3.0 || 0.1.0-rc.2 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5'
+      '@deepseek-ai/schemastery': '>=3.18.1 <4'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+      '@deepseek-ai/schemastery':
         optional: true
 
   dsh-custom-tool@https://codeload.github.com/omdsh-dev/dsh-custom-tool/tar.gz/7cb95649dca9b380c9a30af96bdbef87a76a2259:
@@ -1557,6 +1575,10 @@ snapshots:
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     dependencies:
       zod: 4.4.3
+
+  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/5cab5093bc4cdea5a131dcf47ad857a255c78cbe(@deepseek-ai/schemastery@3.19.0):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   dsh-custom-tool@https://codeload.github.com/omdsh-dev/dsh-custom-tool/tar.gz/7cb95649dca9b380c9a30af96bdbef87a76a2259: {}
 
