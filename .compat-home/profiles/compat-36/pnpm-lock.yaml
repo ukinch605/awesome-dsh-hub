@@ -10,31 +10,34 @@ importers:
     dependencies:
       '@anionex/dsh-vision-toolkit':
         specifier: github:Anionex/dsh-vision-toolkit
-        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a
       '@dsh-external/dsh-redteam-model':
         specifier: github:SeaOf0/dsh-redteam-model
-        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/cosmokit@1.8.6)(@deepseek-ai/dsh-mcp-client@0.1.0-rc.8(@deepseek-ai/cordis@4.0.5))(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
       '@liustack/modsearch':
         specifier: github:liustack/modsearch
         version: https://codeload.github.com/liustack/modsearch/tar.gz/d5582ce9f2e0af09eeb85f0eb3d46eb93b5caa2c
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a58182019dba40fcfcf83c1fc22f63151cc0412b(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a58182019dba40fcfcf83c1fc22f63151cc0412b
       '@sanqi-normal/dsh-webui-market-plugin':
         specifier: github:Sanqi-normal/dsh-webui-market-plugin
-        version: https://codeload.github.com/Sanqi-normal/dsh-webui-market-plugin/tar.gz/f0cfc501a9e66b3c77da37e346d311d092cb1e41(@deepseek-ai/cordis@4.0.5)
+        version: https://codeload.github.com/Sanqi-normal/dsh-webui-market-plugin/tar.gz/f0cfc501a9e66b3c77da37e346d311d092cb1e41
       '@shengsheng/dsh-taskboard':
         specifier: github:shengsheng90/DSH-taskboard
-        version: https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
+      aegis:
+        specifier: github:GanyuanRan/Aegis
+        version: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/95d0733e4134b70552ee8b25b85c1e15aff33249
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
-        version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59(@deepseek-ai/cordis@4.0.5)
+        version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
-        version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589
       dsh-media-desk:
         specifier: github:woniuniuniu/dsh-media-desk
         version: https://codeload.github.com/woniuniuniu/dsh-media-desk/tar.gz/fc237f3388d048f51c3145cfd411dbb80ba2b388
@@ -43,7 +46,7 @@ importers:
         version: https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/1e6e7eb15ce515b0f2bd2142bdee9a36c46c8b91
       dsh-mnemon:
         specifier: github:omdsh-dev/dsh-mnemon
-        version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+        version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
       dsh-unrestricted:
         specifier: github:yexi-by/dsh-unrestricted
         version: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3
@@ -194,7 +197,6 @@ packages:
     engines: {node: ^22.19.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
-      '@deepseek-ai/cordis': ^4.0.2
       '@deepseek-ai/dsh-agent': '*'
       '@deepseek-ai/dsh-agent-presets': '*'
       '@deepseek-ai/dsh-api-remotes': '*'
@@ -214,11 +216,8 @@ packages:
       '@deepseek-ai/dsh-tools': '*'
       '@deepseek-ai/dsh-typert-protocol': '*'
       '@deepseek-ai/dsh-workspace': '*'
-      '@deepseek-ai/schemastery': ^3.18.2
       react: ^18.2.0
     peerDependenciesMeta:
-      '@deepseek-ai/cordis':
-        optional: true
       '@deepseek-ai/dsh-agent':
         optional: true
       '@deepseek-ai/dsh-agent-presets':
@@ -257,8 +256,6 @@ packages:
         optional: true
       '@deepseek-ai/dsh-workspace':
         optional: true
-      '@deepseek-ai/schemastery':
-        optional: true
       react:
         optional: true
 
@@ -273,6 +270,21 @@ packages:
   accepts@2.0.0:
     resolution: {integrity: sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==}
     engines: {node: '>= 0.6'}
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/95d0733e4134b70552ee8b25b85c1e15aff33249:
+    resolution: {gitHosted: true, integrity: sha512-b6Q8011uHawUVV3JM7HxdA9YguoAABRy/j8lRa2I7HminSVmzjQODe7uo3Bcbr5eLcSSFtNA5N41MNAK6vJc0w==, tarball: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/95d0733e4134b70552ee8b25b85c1e15aff33249}
+    version: 2.16.0
+    peerDependencies:
+      '@deepseek-ai/dsh-agent': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-llm': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-skill-filesystem': '>=0.1.0-rc.6'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-agent':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-skill-filesystem':
+        optional: true
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
@@ -371,17 +383,13 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
     peerDependencies:
-      '@deepseek-ai/cordis': ^4.0.1
       '@deepseek-ai/dsh-client-ui-commands': ^0.1.7-rc.1 || ^0.2.0-rc.1
       '@deepseek-ai/dsh-client-ui-plugin-manager': ^0.1.7-rc.1 || ^0.2.0-rc.1
       '@deepseek-ai/dsh-client-ui-renderer': ^0.1.7-rc.1 || ^0.2.0-rc.1
       '@deepseek-ai/dsh-settings': ^0.1.7-rc.1 || ^0.2.0-rc.1
       '@deepseek-ai/dsh-tools': ^0.1.7-rc.1 || ^0.2.0-rc.1
-      '@deepseek-ai/schemastery': '>=3.18.4 <4'
       react: ^18.2.0
     peerDependenciesMeta:
-      '@deepseek-ai/cordis':
-        optional: true
       '@deepseek-ai/dsh-client-ui-commands':
         optional: true
       '@deepseek-ai/dsh-client-ui-plugin-manager':
@@ -391,8 +399,6 @@ packages:
       '@deepseek-ai/dsh-settings':
         optional: true
       '@deepseek-ai/dsh-tools':
-        optional: true
-      '@deepseek-ai/schemastery':
         optional: true
       react:
         optional: true
@@ -974,7 +980,7 @@ packages:
 
 snapshots:
 
-  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)':
+  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a':
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
@@ -982,6 +988,9 @@ snapshots:
       tar: 7.5.22
       undici: 8.10.0
       zod: 4.4.3
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
   '@deepseek-ai/cordis@4.0.5':
     dependencies:
@@ -1005,12 +1014,23 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.8.6
       '@standard-schema/spec': 1.1.0
 
-  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/cosmokit@1.8.6)(@deepseek-ai/dsh-mcp-client@0.1.0-rc.8(@deepseek-ai/cordis@4.0.5))(@deepseek-ai/schemastery@3.18.5)':
+  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562':
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/cosmokit': 1.8.6
       '@deepseek-ai/dsh-mcp-client': 0.1.0-rc.8(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/schemastery': 3.18.5
+    transitivePeerDependencies:
+      - '@cfworker/json-schema'
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
+      - '@deepseek-ai/dsh-attachment'
+      - '@deepseek-ai/dsh-invariants'
+      - '@deepseek-ai/dsh-llm'
+      - '@deepseek-ai/dsh-subprocess'
+      - '@deepseek-ai/dsh-timeout'
+      - '@deepseek-ai/dsh-tools'
+      - supports-color
 
   '@hono/node-server@2.1.5(hono@4.13.14)':
     dependencies:
@@ -1069,21 +1089,30 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a58182019dba40fcfcf83c1fc22f63151cc0412b(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)':
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a58182019dba40fcfcf83c1fc22f63151cc0412b':
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
-  '@sanqi-normal/dsh-webui-market-plugin@https://codeload.github.com/Sanqi-normal/dsh-webui-market-plugin/tar.gz/f0cfc501a9e66b3c77da37e346d311d092cb1e41(@deepseek-ai/cordis@4.0.5)':
+  '@sanqi-normal/dsh-webui-market-plugin@https://codeload.github.com/Sanqi-normal/dsh-webui-market-plugin/tar.gz/f0cfc501a9e66b3c77da37e346d311d092cb1e41':
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
-  '@shengsheng/dsh-taskboard@https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5)':
+  '@shengsheng/dsh-taskboard@https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5':
     dependencies:
       zod: 4.5.4
     optionalDependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
   '@standard-schema/spec@1.1.0': {}
 
@@ -1102,6 +1131,8 @@ snapshots:
     dependencies:
       mime-types: 3.0.2
       negotiator: 1.1.0
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/95d0733e4134b70552ee8b25b85c1e15aff33249: {}
 
   ajv-formats@3.0.1:
     dependencies:
@@ -1173,141 +1204,150 @@ snapshots:
 
   depd@2.0.0: {}
 
-  dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59(@deepseek-ai/cordis@4.0.5):
+  dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59:
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
-  dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/schemastery@3.18.5):
+  dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589:
     optionalDependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
   dsh-media-desk@https://codeload.github.com/woniuniuniu/dsh-media-desk/tar.gz/fc237f3388d048f51c3145cfd411dbb80ba2b388: {}
 
   dsh-memory-evolve@https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/1e6e7eb15ce515b0f2bd2142bdee9a36c46c8b91: {}
 
-  dsh-mnemon-provider-byterover@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-byterover@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-hindsight@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-hindsight@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-holographic@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-holographic@0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-honcho@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-honcho@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-mem0@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-mem0@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-mnemon-native@0.5.11(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-mnemon-native@0.5.11(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-openviking@0.5.10(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-openviking@0.5.10(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-retaindb@0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-retaindb@0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-provider-supermemory@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))):
+  dsh-mnemon-provider-supermemory@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
 
-  dsh-mnemon-source-documents@0.6.0(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-source-documents@0.6.0(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
       markdown-to-jsx: 7.7.17
 
-  dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-source-runtime@0.5.19(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-source-runtime@0.5.19(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/schemastery': 3.18.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-source-skills@0.5.12(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-source-skills@0.5.12(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
       markdown-to-jsx: 7.7.17
       yaml: 2.9.1
 
-  dsh-mnemon-strategy-auto-capture@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-strategy-auto-capture@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-strategy-default-three-tier@0.5.13(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-strategy-default-three-tier@0.5.13(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-strategy-general@0.5.2(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-strategy-general@0.5.2(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-strategy-light-context@0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-strategy-light-context@0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon-strategy-scoped@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)):
+  dsh-mnemon-strategy-scoped@0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a):
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
-      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
 
-  dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5):
+  dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a:
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
       '@deepseek-ai/cosmokit': 1.8.6
       '@deepseek-ai/schemastery': 3.18.5
-      dsh-mnemon-provider-byterover: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-hindsight: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-holographic: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-honcho: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-mem0: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-mnemon-native: 0.5.11(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-openviking: 0.5.10(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-retaindb: 0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-provider-supermemory: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5)))
-      dsh-mnemon-source-documents: 0.6.0(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-source-runtime: 0.5.19(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-source-skills: 0.5.12(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-strategy-auto-capture: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-strategy-default-three-tier: 0.5.13(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-strategy-general: 0.5.2(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-strategy-light-context: 0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
-      dsh-mnemon-strategy-scoped: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a(@deepseek-ai/cordis@4.0.5))
+      dsh-mnemon-provider-byterover: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-hindsight: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-holographic: 0.5.7(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-honcho: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-mem0: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-mnemon-native: 0.5.11(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-openviking: 0.5.10(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-retaindb: 0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-provider-supermemory: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon-source-memory-spaces@0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a))
+      dsh-mnemon-source-documents: 0.6.0(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-source-memory-spaces: 0.5.27(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-source-runtime: 0.5.19(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-source-skills: 0.5.12(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-strategy-auto-capture: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-strategy-default-three-tier: 0.5.13(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-strategy-general: 0.5.2(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-strategy-light-context: 0.5.6(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
+      dsh-mnemon-strategy-scoped: 0.5.5(@deepseek-ai/cordis@4.0.5)(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a)
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.5.4
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3: {}
 

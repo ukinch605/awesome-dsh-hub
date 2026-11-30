@@ -89,6 +89,9 @@ importers:
       dsh-video-storyboard:
         specifier: github:SAOS-3624/dsh-video-storyboard
         version: https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/8b2b5007746bcc4aa42b47570ae896cd6cba3864
+      dsh-xdpool:
+        specifier: github:XDTrees/dsh-xdpool
+        version: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae(@deepseek-ai/schemastery@3.19.0)
       huashu-excel:
         specifier: github:alchaincyf/huashu-excel
         version: https://codeload.github.com/alchaincyf/huashu-excel/tar.gz/2492fabbafc8498496edd70f7e2354016a8dd06e
@@ -932,6 +935,35 @@ packages:
       '@deepseek-ai/dsh-tools': '>=0.1.0-rc.7'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-tools':
+        optional: true
+
+  dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae:
+    resolution: {gitHosted: true, integrity: sha512-Yr8LpoYiWGNR+1Y1UtAEvS2BMFAGTdw/SSR5zmb+Nts070Og4hqCMMPBEeAhoABwYtBzXNuar6Pw5U5bgN5G2A==, tarball: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae}
+    version: 3.0.7
+    engines: {dsh: '>=0.1.5-rc.1 <0.3.0', node: ^22.19.0 || >=24.0.0}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1-rc.1
+      '@deepseek-ai/dsh-credentials': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-llm': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-settings': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/schemastery': ^3.18.1
+      '@earendil-works/pi-ai': '>=0.82.1'
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/dsh-settings':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
         optional: true
 
   electron-updater@6.8.9:
@@ -1904,6 +1936,10 @@ snapshots:
   dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/b5de843d20b5e61c0e0cfbd2aaf4fefefeb419ae: {}
 
   dsh-video-storyboard@https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/8b2b5007746bcc4aa42b47570ae896cd6cba3864: {}
+
+  dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae(@deepseek-ai/schemastery@3.19.0):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   electron-updater@6.8.9:
     dependencies:

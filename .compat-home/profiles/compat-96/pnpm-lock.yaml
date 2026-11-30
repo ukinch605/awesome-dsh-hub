@@ -41,6 +41,9 @@ importers:
       dsh-boot-animation:
         specifier: github:lxj5820/dsh-boot-animation
         version: https://codeload.github.com/lxj5820/dsh-boot-animation/tar.gz/6c2ef4b1d5ca4b791323d247fea5b7f6e272cc71
+      dsh-craft-anything:
+        specifier: github:Fanqi89/dsh-craft-anything
+        version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
       dsh-custom-skin:
         specifier: github:SLin-code/dsh-custom-skin
         version: https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633
@@ -1560,6 +1563,16 @@ packages:
     engines: {node: ^22.19.0 || >=24.0.0}
     peerDependencies:
       '@deepseek-ai/schemastery': '*'
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0:
+    resolution: {gitHosted: true, integrity: sha512-vkEXSqnpx56/IpL2/MDL7kvq6kJHS5zansr936o8DQ3/QvlySKIG4FU1FwE3XWV0DUim14lveJMp+Jpv29eCqg==, tarball: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0}
+    version: 0.7.3
+    engines: {dsh: '>=0.2.1-rc.2'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
 
   dsh-custom-skin@https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633:
     resolution: {gitHosted: true, integrity: sha512-BDXQi4gfDoz+SHczkBvElffJmGHLPIzCu7YdiZQbXDe50ooKff7kEPxuYeq5cps+mNmTbdQcT+OF7eqcPfwu1w==, tarball: https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633}
@@ -4265,6 +4278,8 @@ snapshots:
   dsh-boot-animation@https://codeload.github.com/lxj5820/dsh-boot-animation/tar.gz/6c2ef4b1d5ca4b791323d247fea5b7f6e272cc71:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
 
   dsh-custom-skin@https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633: {}
 
