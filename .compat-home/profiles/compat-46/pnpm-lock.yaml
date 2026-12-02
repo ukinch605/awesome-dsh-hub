@@ -35,6 +35,9 @@ importers:
       '@yejiming/dsh-data-agent':
         specifier: github:omdsh-dev/dsh-data-agent
         version: https://codeload.github.com/omdsh-dev/dsh-data-agent/tar.gz/6a649fe930aeab4247d3e8b936b6bf393aa71e8c
+      '@zseven-w/dsh-game-studio':
+        specifier: github:ZSeven-W/dsh-game-studio
+        version: https://codeload.github.com/ZSeven-W/dsh-game-studio/tar.gz/7d7630bfe1320327befb766501559893540ca782
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59
@@ -514,6 +517,12 @@ packages:
         optional: true
       react:
         optional: true
+
+  '@zseven-w/dsh-game-studio@https://codeload.github.com/ZSeven-W/dsh-game-studio/tar.gz/7d7630bfe1320327befb766501559893540ca782':
+    resolution: {gitHosted: true, integrity: sha512-6VRwAXu8WKW4Qzn6pHfE2uP9nlPFrpvf1QsfVaiZ/8JRV/fbw/Q1gmVnMxEJc3+N9qCkLwhEyGUrOyu0nm45Tg==, tarball: https://codeload.github.com/ZSeven-W/dsh-game-studio/tar.gz/7d7630bfe1320327befb766501559893540ca782}
+    version: 0.1.0-rc.6
+    engines: {node: '>=22.0.0'}
+    hasBin: true
 
   acorn@8.15.0:
     resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
@@ -1227,6 +1236,10 @@ packages:
   pngjs@5.0.0:
     resolution: {integrity: sha512-40QW5YalBNfQo5yRYmiw7Yz6TKKVr3h6970B2YE+3fQpsWcrbj1PzJgxeJ19DRQjhMbKPIuMY8rFaXc8moolVw==}
     engines: {node: '>=10.13.0'}
+
+  pngjs@7.0.0:
+    resolution: {integrity: sha512-LKWqWJRhstyYo9pGvgor/ivk2w94eSjE3RGVuzLGlr3NmD8bf7RcYGze1mNdEHRP6TRP6rMuDHk5t44hnTRyow==}
+    engines: {node: '>=14.19.0'}
 
   progress@2.0.3:
     resolution: {integrity: sha512-7PiHtLll5LdnKIMw100I+8xJXR5gW2QwWYkT6iJva0bXitZKa/XMrSbdmg3r2Xnaidz9Qumd0VPaMrZlF9V9sA==}
@@ -1956,6 +1969,12 @@ snapshots:
       schemastery: 3.18.0
       zod: 4.5.1
 
+  '@zseven-w/dsh-game-studio@https://codeload.github.com/ZSeven-W/dsh-game-studio/tar.gz/7d7630bfe1320327befb766501559893540ca782':
+    dependencies:
+      playwright-core: 1.64.1
+      pngjs: 7.0.0
+      undici: 7.30.2
+
   acorn@8.15.0: {}
 
   agent-base@7.1.4: {}
@@ -2505,8 +2524,7 @@ snapshots:
 
   pend@1.2.0: {}
 
-  playwright-core@1.64.1:
-    optional: true
+  playwright-core@1.64.1: {}
 
   playwright-core@1.65.1: {}
 
@@ -2520,6 +2538,8 @@ snapshots:
       playwright-core: 1.65.1
 
   pngjs@5.0.0: {}
+
+  pngjs@7.0.0: {}
 
   progress@2.0.3: {}
 

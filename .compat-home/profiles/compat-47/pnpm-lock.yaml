@@ -20,6 +20,9 @@ importers:
       '@graysilver/dsh-evolve-modes':
         specifier: github:GraySilver/dsh-evolve-modes
         version: https://codeload.github.com/GraySilver/dsh-evolve-modes/tar.gz/1b8753fc905e440cedc06e78a20176398a8b2aff
+      '@liustack/modsearch':
+        specifier: github:liustack/modsearch
+        version: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060
       '@ljwei-stak/dsh-model-route-bot':
         specifier: github:Alice-Marx/dsh-model-router
         version: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/519174bea6fec9ca308d1faf53a7050e92e1ebcf(@aws-sdk/credential-provider-node@3.972.96)(@smithy/signature-v4@5.7.5)(zod@4.6.6)
@@ -269,6 +272,12 @@ packages:
   '@isaacs/fs-minipass@4.0.1':
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
     engines: {node: '>=18.0.0'}
+
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    resolution: {gitHosted: true, integrity: sha512-jpmG1DCBJXdd9xHFd7fo8kKrw39HW8IMoLU762FTP8VAYMyW/8gvUTQOHd9pedpe7wleMGV3j5ZXBiQmqgdp8A==, tarball: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060}
+    version: 5.10.17
+    engines: {node: '>=22.13'}
+    hasBin: true
 
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/519174bea6fec9ca308d1faf53a7050e92e1ebcf':
     resolution: {gitHosted: true, integrity: sha512-OJKaWKZImsgfFzlHNKg0+zjOcP2SfHzOiPlu9g2LIM1W9mBYSM3/bJAWIAeq4J1sxUc+8KwSf6pV/VG+6zDDEw==, tarball: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/519174bea6fec9ca308d1faf53a7050e92e1ebcf}
@@ -644,6 +653,10 @@ packages:
 
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
+
+  commander@13.1.0:
+    resolution: {integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==}
+    engines: {node: '>=18'}
 
   data-uri-to-buffer@4.0.1:
     resolution: {integrity: sha512-0R9ikRb668HB7QDxT1vkpuUBtqc53YyAwMwGeUFKRojY/NWKvdZ+9UYtRfGmhqNbRkTSVpMbmyhXipFFv2cb/A==}
@@ -1706,6 +1719,11 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    dependencies:
+      commander: 13.1.0
+      undici: 7.30.2
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/519174bea6fec9ca308d1faf53a7050e92e1ebcf(@aws-sdk/credential-provider-node@3.972.96)(@smithy/signature-v4@5.7.5)(zod@4.6.6)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -2009,6 +2027,8 @@ snapshots:
       color-name: 1.1.4
 
   color-name@1.1.4: {}
+
+  commander@13.1.0: {}
 
   data-uri-to-buffer@4.0.1: {}
 
