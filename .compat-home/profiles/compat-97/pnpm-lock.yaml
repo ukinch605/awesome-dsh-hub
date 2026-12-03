@@ -44,6 +44,9 @@ importers:
       '@wenbin_wb/dsh-bridge':
         specifier: github:wenbin-wb/dsh-bridge
         version: https://codeload.github.com/wenbin-wb/dsh-bridge/tar.gz/9c529f526b6fce4eb7a2ceb85ebb0b749f44f928
+      '@xqpsec/dsh-jailbreak':
+        specifier: github:xqpsec/dsh-jailbreak
+        version: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8
       '@zseven-w/dsh-android':
         specifier: github:ZSeven-W/dsh-android
         version: https://codeload.github.com/ZSeven-W/dsh-android/tar.gz/8f46b35203b8fb46b649d2a8ca9e2da63b2836c1
@@ -67,7 +70,7 @@ importers:
         version: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
-        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f
       dsh-science:
         specifier: github:biociao/dsh-science
         version: https://codeload.github.com/biociao/dsh-science/tar.gz/23767ab2f8d7bcf84a0820daa4c6ae79549da000
@@ -439,6 +442,12 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-llm':
         optional: true
+
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8':
+    resolution: {gitHosted: true, integrity: sha512-TihnabYkha6W448HyGCXBjrE8k1SrlS8UHj/dh1kHuIRXellL60NbfncaLkDrf11cB4ktV6bFHMfJ3tq5+hwUQ==, tarball: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8}
+    version: 2.1.1
+    engines: {node: '>=20'}
+    hasBin: true
 
   '@zseven-w/dsh-android@https://codeload.github.com/ZSeven-W/dsh-android/tar.gz/8f46b35203b8fb46b649d2a8ca9e2da63b2836c1':
     resolution: {gitHosted: true, integrity: sha512-PnGhJPqgju0XB2Np+yQ5R9z67b45tac+pVHChT02m3AiQ1LBoea0EOnCB2SasCGLF5szQOt2u+wEN81FMV4a3g==, tarball: https://codeload.github.com/ZSeven-W/dsh-android/tar.gz/8f46b35203b8fb46b649d2a8ca9e2da63b2836c1}
@@ -1840,6 +1849,8 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8': {}
+
   '@zseven-w/dsh-android@https://codeload.github.com/ZSeven-W/dsh-android/tar.gz/8f46b35203b8fb46b649d2a8ca9e2da63b2836c1': {}
 
   accepts@2.0.0:
@@ -2153,7 +2164,7 @@ snapshots:
 
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6: {}
 
-  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f(@deepseek-ai/schemastery@3.18.5):
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       bonjour-service: 1.4.4

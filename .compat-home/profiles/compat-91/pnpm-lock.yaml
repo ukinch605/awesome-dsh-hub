@@ -41,9 +41,12 @@ importers:
       dsh-chat-import:
         specifier: github:Nwflower/dsh-chat-import
         version: https://codeload.github.com/Nwflower/dsh-chat-import/tar.gz/dae686faadb44bbd1e5a71f9fd618c2d2e926cee
+      dsh-craft-anything:
+        specifier: github:Fanqi89/dsh-craft-anything
+        version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
-        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8
       dsh-models-config-plugin:
         specifier: github:MarvekG/deepseek-harness-model-config
         version: https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a
@@ -441,6 +444,16 @@ packages:
       '@deepseek-ai/dsh-tools': '>=0.1.0-rc.6 <0.3.0'
       '@deepseek-ai/schemastery': '>=3.0.0'
       react: '>=18.0.0'
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0:
+    resolution: {gitHosted: true, integrity: sha512-vkEXSqnpx56/IpL2/MDL7kvq6kJHS5zansr936o8DQ3/QvlySKIG4FU1FwE3XWV0DUim14lveJMp+Jpv29eCqg==, tarball: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0}
+    version: 0.7.3
+    engines: {dsh: '>=0.2.1-rc.2'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
 
   dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8:
     resolution: {gitHosted: true, integrity: sha512-Yk07Z/pbxZhViRU2mR8xg9Uhb9JpeebUWLJvBO1xsXHyXccYainUznKx8xpGiKpF9iJ/QHs7vAzql3OPd/C1QA==, tarball: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8}
@@ -1653,7 +1666,9 @@ snapshots:
       '@deepseek-ai/schemastery': 3.18.5
       fzstd: 0.1.1
 
-  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8(@deepseek-ai/schemastery@3.18.5):
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
+
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       bonjour-service: 1.4.4

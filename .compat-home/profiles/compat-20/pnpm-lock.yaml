@@ -16,13 +16,16 @@ importers:
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/e04c3b5089616ac893313b105fcd4e5c200288ed(react@18.3.1)
       '@nanmicoder/dsh-agent-teams':
         specifier: github:NanmiCoder/dsh-agent-teams
-        version: https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/d80316b23d37be49a8521108a20855086a128a3d(react@18.3.1)
+        version: https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/d80316b23d37be49a8521108a20855086a128a3d
       '@omdsh-dev/dsh-genui':
         specifier: github:omdsh-dev/dsh-genui
         version: '@changfenhuang/dsh-genui@https://codeload.github.com/omdsh-dev/dsh-genui/tar.gz/43b386221a332280dfe7104d225bb922e187d6ae'
       dsh-at-file:
         specifier: github:FSMargoo/dsh-at-file
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/75a9accbe2c58b26149e515248db2ce4670510eb
+      dsh-windows-mcp:
+        specifier: github:helloHub1212/dsh-windows-mcp
+        version: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0
       forkprobe-dsh:
         specifier: github:Jayden-X-L/forkprobe
         version: https://codeload.github.com/Jayden-X-L/forkprobe/tar.gz/707d02b5a03c280237bb6d602bd8f1d09accf13e
@@ -118,7 +121,6 @@ packages:
       '@deepseek-ai/dsh-tools': '*'
       '@deepseek-ai/dsh-util-values': '*'
       '@deepseek-ai/schemastery': ^3.18.2
-      react: ^18.2.0
     peerDependenciesMeta:
       '@deepseek-ai/cordis':
         optional: true
@@ -165,8 +167,6 @@ packages:
       '@deepseek-ai/dsh-util-values':
         optional: true
       '@deepseek-ai/schemastery':
-        optional: true
-      react:
         optional: true
 
   '@sinclair/typebox@0.34.52':
@@ -230,6 +230,11 @@ packages:
       '@deepseek-ai/dsh-client-ui-primitives': ^0.1.0-rc.6 || ^0.1.1-rc.1 || ^0.1.2-alpha.1
       react: ^18.2.0
       react-dom: ^18.2.0
+
+  dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0:
+    resolution: {gitHosted: true, integrity: sha512-rXXZcHPq0w7hKdIuulJEqQrJi32j3DUwgFTJLMbXRzNIQQgP16AUw3MetLvtt/IZx2xbn9cs0ynC+iGEG+lZrw==, tarball: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0}
+    version: 0.2.15
+    engines: {node: '>=22'}
 
   fflate@0.8.3:
     resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
@@ -321,7 +326,7 @@ snapshots:
       - react
       - react-dom
 
-  '@nanmicoder/dsh-agent-teams@https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/d80316b23d37be49a8521108a20855086a128a3d(react@18.3.1)':
+  '@nanmicoder/dsh-agent-teams@https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/d80316b23d37be49a8521108a20855086a128a3d':
     optionalDependencies:
       react: 18.3.1
 
@@ -348,6 +353,8 @@ snapshots:
       react: 18.3.1
       schemastery: 3.18.0
       zod: 4.4.3
+
+  dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0: {}
 
   fflate@0.8.3: {}
 

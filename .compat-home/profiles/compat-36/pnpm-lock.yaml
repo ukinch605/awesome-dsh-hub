@@ -50,6 +50,9 @@ importers:
       dsh-unrestricted:
         specifier: github:yexi-by/dsh-unrestricted
         version: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3
+      eac-plugin-suite:
+        specifier: github:Ebony-Vinyl/EAC-Pack
+        version: https://codeload.github.com/Ebony-Vinyl/EAC-Pack/tar.gz/2541eb5755087783e7cb9980cbecd53b64a46fac
       easyeda-agent-dsh:
         specifier: github:zhoushoujianwork/easyeda-agent
         version: https://codeload.github.com/zhoushoujianwork/easyeda-agent/tar.gz/af76cd7ea73cd9789a68782cb4ad18d921fd0074
@@ -595,6 +598,14 @@ packages:
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
     engines: {node: '>= 0.4'}
+
+  eac-plugin-suite-assets@0.2.4:
+    resolution: {integrity: sha512-JOdoIlBSsmhP3/zO/3ETbeqThgbYdPL5otu24mUUFWzae6qShNvX/v5Ab/5HqbEm7baDjueqlecW6esBZHAuHQ==}
+
+  eac-plugin-suite@https://codeload.github.com/Ebony-Vinyl/EAC-Pack/tar.gz/2541eb5755087783e7cb9980cbecd53b64a46fac:
+    resolution: {gitHosted: true, integrity: sha512-Lsq4CPZcSWdQ7IpsvY/OsUaaFbbVyku3lJdIhjExvebQNhavrsNd99ZVeHG6Y4uVd5FsQ3lp1vxT7yyexuNLew==, tarball: https://codeload.github.com/Ebony-Vinyl/EAC-Pack/tar.gz/2541eb5755087783e7cb9980cbecd53b64a46fac}
+    version: 0.2.4
+    engines: {node: '>=22'}
 
   easyeda-agent-dsh@https://codeload.github.com/zhoushoujianwork/easyeda-agent/tar.gz/af76cd7ea73cd9789a68782cb4ad18d921fd0074:
     resolution: {gitHosted: true, integrity: sha512-d9RWOVptqBGh35pdnPWPuPIBEanNLw+QKE1omKwgcZ63SW6BCwdr/dp5GUicNzz0fESc5bsMtNVshrmn861R5A==, tarball: https://codeload.github.com/zhoushoujianwork/easyeda-agent/tar.gz/af76cd7ea73cd9789a68782cb4ad18d921fd0074}
@@ -1356,6 +1367,12 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       es-errors: 1.3.0
       gopd: 1.2.0
+
+  eac-plugin-suite-assets@0.2.4: {}
+
+  eac-plugin-suite@https://codeload.github.com/Ebony-Vinyl/EAC-Pack/tar.gz/2541eb5755087783e7cb9980cbecd53b64a46fac:
+    dependencies:
+      eac-plugin-suite-assets: 0.2.4
 
   easyeda-agent-dsh@https://codeload.github.com/zhoushoujianwork/easyeda-agent/tar.gz/af76cd7ea73cd9789a68782cb4ad18d921fd0074:
     dependencies:
