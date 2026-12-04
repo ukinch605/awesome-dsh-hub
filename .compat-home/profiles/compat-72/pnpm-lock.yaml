@@ -68,6 +68,9 @@ importers:
       dsh-undo-savepoint:
         specifier: github:lire1131/dsh-undo-savepoint
         version: https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/9d9a3fa3eab12469bf613e4278dc267ff81e37c0
+      dsh-xdpool:
+        specifier: github:XDTrees/dsh-xdpool
+        version: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae(@deepseek-ai/schemastery@3.18.5)
       eac-design-world:
         specifier: github:Ebony-Vinyl/EAC-design-world
         version: https://codeload.github.com/Ebony-Vinyl/EAC-design-world/tar.gz/5ec98987fb93b1ff4f17cbe3e567e1a3bcbee4d5
@@ -882,6 +885,35 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-11J2iVSaVfAFNm/D7Z72nEJZ+bjqpuK86eUQr7nI/VHk4zZ68MgKb9irUiD/PtKoUUn5NUn781VEk+lUh+T1Bw==, tarball: https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/9d9a3fa3eab12469bf613e4278dc267ff81e37c0}
     version: 0.4.4
     engines: {dsh: '>=0.0.1-0 || >=0.1.0-rc.2 || >=0.1.1-rc.1 || >=0.1.2-alpha.2', node: '>=20.0.0'}
+
+  dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae:
+    resolution: {gitHosted: true, integrity: sha512-Yr8LpoYiWGNR+1Y1UtAEvS2BMFAGTdw/SSR5zmb+Nts070Og4hqCMMPBEeAhoABwYtBzXNuar6Pw5U5bgN5G2A==, tarball: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae}
+    version: 3.0.7
+    engines: {dsh: '>=0.1.5-rc.1 <0.3.0', node: ^22.19.0 || >=24.0.0}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1-rc.1
+      '@deepseek-ai/dsh-credentials': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-llm': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/dsh-settings': '>=0.1.1-rc.1 <0.3.0'
+      '@deepseek-ai/schemastery': ^3.18.1
+      '@earendil-works/pi-ai': '>=0.82.1'
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/dsh-settings':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
+        optional: true
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -2317,6 +2349,10 @@ snapshots:
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d: {}
 
   dsh-undo-savepoint@https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/9d9a3fa3eab12469bf613e4278dc267ff81e37c0: {}
+
+  dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/81cb4e0fa08d4ee46eac9d9308c09a13844cf7ae(@deepseek-ai/schemastery@3.18.5):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   dunder-proto@1.0.1:
     dependencies:

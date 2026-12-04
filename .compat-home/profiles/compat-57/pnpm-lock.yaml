@@ -20,6 +20,9 @@ importers:
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf
+      dsh-api-relay-audit:
+        specifier: github:toby-bridges/api-relay-audit
+        version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/c21351f709cade291122941e00de0accc620d7be
       dsh-computer-use-win:
         specifier: github:Yu-tao-Li/dsh-computer-use-win
         version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/acfb689b077eca9744f464ad4658037bc85a24e4
@@ -437,6 +440,18 @@ packages:
 
   devtools-protocol@0.0.1608973:
     resolution: {integrity: sha512-Tpm17fxYzt+J7VrGdc1k8YdRqS3YV7se/M6KeemEqvUbq/n7At1rWVuXMxQgpWkdwSdIEKYbU//Bve+Shm4YNQ==}
+
+  dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/c21351f709cade291122941e00de0accc620d7be:
+    resolution: {gitHosted: true, integrity: sha512-C7i7yNqGP39eXCwvpmPJRUJwMYZumCyEMcQErAep5CCaNjiKCODec5UHFoL03Q23meRV4lUay7Be777Rns0dPA==, tarball: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/c21351f709cade291122941e00de0accc620d7be}
+    version: 2.5.0
+    engines: {node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+      '@deepseek-ai/dsh-commands': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+      '@deepseek-ai/dsh-credentials': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+      '@deepseek-ai/dsh-llm': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+      '@deepseek-ai/dsh-settings': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+      '@deepseek-ai/dsh-subprocess': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
 
   dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/acfb689b077eca9744f464ad4658037bc85a24e4:
     resolution: {gitHosted: true, integrity: sha512-8eHtgWn+oEgog4dt1njhssFhojFI2OP95LEWQzFzFjg51Qs5vVnzFipiWWT0+qkDZ4Ja72K5SF5UUHfiygDBPw==, tarball: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/acfb689b077eca9744f464ad4658037bc85a24e4}
@@ -1407,6 +1422,8 @@ snapshots:
       dequal: 2.0.3
 
   devtools-protocol@0.0.1608973: {}
+
+  dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/c21351f709cade291122941e00de0accc620d7be: {}
 
   dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/acfb689b077eca9744f464ad4658037bc85a24e4: {}
 

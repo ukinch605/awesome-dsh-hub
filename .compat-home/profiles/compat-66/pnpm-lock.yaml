@@ -74,6 +74,9 @@ importers:
       dsh-popout-sidebar:
         specifier: github:e2mcc/dsh-popout-sidebar
         version: https://codeload.github.com/e2mcc/dsh-popout-sidebar/tar.gz/e9a8458cb65c0a863ba5c86bf4ad272b1e0e3162
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86
       dsh-purge-safe:
         specifier: github:CallMeGuLab/dsh-purge-safe
         version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/d0a9abda6e2eb020dde85b48b5727b45d26582a7
@@ -1242,6 +1245,14 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-PfInV3CWxmr5ZGkSwcQTdqC80ffzdhqlp4Mscf7mMFcNQ+v0dlV9ssupgHB60wV7psJODDdf8hdOVqU39gd46A==, tarball: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/d0a9abda6e2eb020dde85b48b5727b45d26582a7}
     version: 2.0.1
     engines: {node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86:
+    resolution: {gitHosted: true, integrity: sha512-/nQgQxYQ7b980RhQ5WHGRbiQBeQdwR+VzZ6U4t2x5fw1px1bMRWj/t7CWgFuQ93euReFSzWh7kWf07nTKTow6Q==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86}
+    version: 1.1.79
+    engines: {dsh: '>=0.2.0-rc.1 <0.3.0', node: '>=18'}
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
@@ -2806,6 +2817,8 @@ snapshots:
   dsh-popout-sidebar@https://codeload.github.com/e2mcc/dsh-popout-sidebar/tar.gz/e9a8458cb65c0a863ba5c86bf4ad272b1e0e3162: {}
 
   dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/d0a9abda6e2eb020dde85b48b5727b45d26582a7: {}
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86: {}
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d: {}
 

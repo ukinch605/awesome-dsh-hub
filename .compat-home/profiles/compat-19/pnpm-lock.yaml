@@ -10,19 +10,19 @@ importers:
     dependencies:
       '@dsh-external/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec(@deepseek-ai/schemastery@3.18.5)'
+        version: '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec'
       '@dsh-external/dsh-visualize':
         specifier: github:Nagi-ovo/dsh-visualize
-        version: '@nagi-ovo/dsh-visualize@https://codeload.github.com/Nagi-ovo/dsh-visualize/tar.gz/cf6b3a3f5a3f02b83a380890a5b672a350715344(@deepseek-ai/schemastery@3.18.5)'
+        version: '@nagi-ovo/dsh-visualize@https://codeload.github.com/Nagi-ovo/dsh-visualize/tar.gz/cf6b3a3f5a3f02b83a380890a5b672a350715344'
       '@mnemon-dev/dsh-mnemon':
         specifier: github:mnemon-dev/mnemon
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/fb3f186be865a0797ab390839cb7af6b02064708
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec
       '@nanmicoder/dsh-agent-teams':
         specifier: github:NanmiCoder/dsh-agent-teams
-        version: https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/c059636e541f9af644bded8a5e46cca0420c7451(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/c059636e541f9af644bded8a5e46cca0420c7451
       '@zseven-w/dsh-openpencil':
         specifier: github:ZSeven-W/dsh-openpencil
         version: https://codeload.github.com/ZSeven-W/dsh-openpencil/tar.gz/6be9b76c7ddeedcb4e40dd0444846b71775819b0
@@ -35,6 +35,9 @@ importers:
       dsh-purge:
         specifier: github:mmparko/dsh-purge
         version: https://codeload.github.com/mmparko/dsh-purge/tar.gz/033e6bd1e0f101352b39075ecd0d758ffef26b76
+      dsh-windows-mcp:
+        specifier: github:helloHub1212/dsh-windows-mcp
+        version: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0
       graph-memory:
         specifier: github:adoresever/graph-memory
         version: https://codeload.github.com/adoresever/graph-memory/tar.gz/5841b1987c3967998818764c9d4238add5f3aa7c
@@ -103,7 +106,6 @@ packages:
       '@deepseek-ai/dsh-system-prompt': 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.2 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.2
       '@deepseek-ai/dsh-tools': 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.2 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.2
       '@deepseek-ai/dsh-util-values': 0.2.1-rc.3 || 0.2.1-rc.2 || 0.2.1-rc.1 || 0.2.0-rc.2 || 0.1.7-rc.2 || 0.1.5-rc.3 || 0.1.5-rc.2 || 0.1.5-rc.1 || 0.1.2-rc.1 || 0.1.2-alpha.5 || 0.1.2-alpha.2
-      '@deepseek-ai/schemastery': ^3.18.2
       react: ^18.2.0
     peerDependenciesMeta:
       '@deepseek-ai/cordis':
@@ -149,8 +151,6 @@ packages:
       '@deepseek-ai/dsh-tools':
         optional: true
       '@deepseek-ai/dsh-util-values':
-        optional: true
-      '@deepseek-ai/schemastery':
         optional: true
       react:
         optional: true
@@ -462,6 +462,11 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
 
+  dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0:
+    resolution: {gitHosted: true, integrity: sha512-rXXZcHPq0w7hKdIuulJEqQrJi32j3DUwgFTJLMbXRzNIQQgP16AUw3MetLvtt/IZx2xbn9cs0ynC+iGEG+lZrw==, tarball: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0}
+    version: 0.2.15
+    engines: {node: '>=22'}
+
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
 
@@ -601,15 +606,15 @@ snapshots:
       - react
       - react-dom
 
-  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec(@deepseek-ai/schemastery@3.18.5)':
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/a5854a37bbe24078878740ae4567e59cc75c29ec':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
 
-  '@nagi-ovo/dsh-visualize@https://codeload.github.com/Nagi-ovo/dsh-visualize/tar.gz/cf6b3a3f5a3f02b83a380890a5b672a350715344(@deepseek-ai/schemastery@3.18.5)':
+  '@nagi-ovo/dsh-visualize@https://codeload.github.com/Nagi-ovo/dsh-visualize/tar.gz/cf6b3a3f5a3f02b83a380890a5b672a350715344':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
 
-  '@nanmicoder/dsh-agent-teams@https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/c059636e541f9af644bded8a5e46cca0420c7451(@deepseek-ai/schemastery@3.18.5)':
+  '@nanmicoder/dsh-agent-teams@https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/c059636e541f9af644bded8a5e46cca0420c7451':
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.18.5
 
@@ -782,6 +787,8 @@ snapshots:
       qrcode-terminal: 0.12.0
 
   dsh-purge@https://codeload.github.com/mmparko/dsh-purge/tar.gz/033e6bd1e0f101352b39075ecd0d758ffef26b76: {}
+
+  dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0: {}
 
   emoji-regex@8.0.0: {}
 
