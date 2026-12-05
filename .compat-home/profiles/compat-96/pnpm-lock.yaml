@@ -26,6 +26,9 @@ importers:
       '@shengsheng/dsh-taskboard':
         specifier: github:shengsheng90/DSH-taskboard
         version: https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5
+      '@tianacloud/dsh-tiana':
+        specifier: github:tianacloud/dsh-tiana
+        version: https://codeload.github.com/tianacloud/dsh-tiana/tar.gz/532685170268ed7887f107071a3436f44781c5f2
       '@wenbin_wb/dsh-bridge':
         specifier: github:wenbin-wb/dsh-bridge
         version: https://codeload.github.com/wenbin-wb/dsh-bridge/tar.gz/9c529f526b6fce4eb7a2ceb85ebb0b749f44f928
@@ -660,6 +663,11 @@ packages:
   '@tencent-connect/qqbot-connector@1.2.0':
     resolution: {integrity: sha512-FAOUCvgxP4M9UiYbHrtVgJ7BavSlh1CHJPjeEQuTAkP9MZ91lX4yATqv6I/lB9yp15nVq+G2DaGSSJwQTSoSsA==}
     engines: {node: '>=18.0.0'}
+
+  '@tianacloud/dsh-tiana@https://codeload.github.com/tianacloud/dsh-tiana/tar.gz/532685170268ed7887f107071a3436f44781c5f2':
+    resolution: {gitHosted: true, integrity: sha512-Scs1/fLMAHYoOTgFl6BJ9aS9ECnJJTasq5Y0EhWOZEAONceDb71vP7kAcE72jGuQe9DJ2KbeW8yTGuFZfYxqcQ==, tarball: https://codeload.github.com/tianacloud/dsh-tiana/tar.gz/532685170268ed7887f107071a3436f44781c5f2}
+    version: 0.11.5
+    engines: {dsh: '>=0.2.2-rc.1', node: '>=22.13.0'}
 
   '@tiptap/core@3.32.0':
     resolution: {integrity: sha512-Ghh2h02GKSqzytQGcLV4espYOG4EHxjj0MsrUB2Vnr47xmlZYRf6r7k2J09H+JpBdaGrWwrTkyBEi5i3c3yy2Q==}
@@ -3399,6 +3407,8 @@ snapshots:
     dependencies:
       qrcode-terminal: 0.12.0
     optional: true
+
+  '@tianacloud/dsh-tiana@https://codeload.github.com/tianacloud/dsh-tiana/tar.gz/532685170268ed7887f107071a3436f44781c5f2': {}
 
   '@tiptap/core@3.32.0(@tiptap/pm@3.32.0)':
     dependencies:

@@ -38,6 +38,9 @@ importers:
       dsh-aurabot-qq:
         specifier: github:aureth-labs/dsh-aurabot-qq
         version: https://codeload.github.com/aureth-labs/dsh-aurabot-qq/tar.gz/b3301f6b014016e141c07d266a716c0fea566aab
+      dsh-craft-anything:
+        specifier: github:Fanqi89/dsh-craft-anything
+        version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
       dsh-damage-pulse:
         specifier: github:wssfk12138/dsh-damage-pulse
         version: https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/ae2d5c83eb1f87d62eebba8124b241f26e321534
@@ -1203,6 +1206,16 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-WcWOdfOpHnBdxpIHXU5DS3HC7QljFU7XO0+kfCzGLgwKaI2tDBMM/KSbOhdv/grzyKPEuuUa5wnYdD9Quxj7Hg==, tarball: https://codeload.github.com/aureth-labs/dsh-aurabot-qq/tar.gz/b3301f6b014016e141c07d266a716c0fea566aab}
     version: 1.1.24
     engines: {node: '>=22.13.0'}
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0:
+    resolution: {gitHosted: true, integrity: sha512-vkEXSqnpx56/IpL2/MDL7kvq6kJHS5zansr936o8DQ3/QvlySKIG4FU1FwE3XWV0DUim14lveJMp+Jpv29eCqg==, tarball: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0}
+    version: 0.7.3
+    engines: {dsh: '>=0.2.1-rc.2'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
 
   dsh-damage-pulse@https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/ae2d5c83eb1f87d62eebba8124b241f26e321534:
     resolution: {gitHosted: true, integrity: sha512-kpnCCPVgRzbAeANJ1sMTF4oBTKCZUcdWEPt8jf0xUhuAnaUQnxggJEUw00gPlou3gSzKFftdHYYTRFLnhcxAkg==, tarball: https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/ae2d5c83eb1f87d62eebba8124b241f26e321534}
@@ -3168,6 +3181,8 @@ snapshots:
       react: 18.3.1
 
   dsh-aurabot-qq@https://codeload.github.com/aureth-labs/dsh-aurabot-qq/tar.gz/b3301f6b014016e141c07d266a716c0fea566aab: {}
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
 
   dsh-damage-pulse@https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/ae2d5c83eb1f87d62eebba8124b241f26e321534:
     dependencies:
