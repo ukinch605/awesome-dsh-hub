@@ -2,9 +2,9 @@
 
 > 自动生成的周报草稿，发布到 GitHub Discussions 前可自行删改。
 
-# 🐋 awesome-dsh-hub 周报 #16（2026-11-22 ~ 2026-11-29）
+# 🐋 awesome-dsh-hub 周报 #17（2026-11-29 ~ 2026-12-06）
 
-<!-- WEEK_END: 2026-11-29 -->
+<!-- WEEK_END: 2026-12-06 -->
 
 
 
@@ -13,63 +13,63 @@
 ## 本周概览
 
 - 新增插件：**1000**
-- 收录总数：**29933**（监测 29933 仓库）
+- 收录总数：**31461**（监测 31461 仓库）
 
 ## 本周新增插件
 
 | 插件 | Stars | 说明 |
 | --- | ---: | --- |
-| [duduk233/miliastra-beyond-simulator](https://github.com/duduk233/miliastra-beyond-simulator) | 107 | 千星沙箱模拟器：Lua 驱动的 2D 奇域外置沙箱 ，支持 DeepSeek Harness、Web 和 MCP |
-| [LJL454/dsh-computer-use](https://github.com/LJL454/dsh-computer-use) | 102 | 给 DeepSeek Harness 装上「一双手」：让模型能看屏幕、动鼠标键盘、操作窗口与控件。截屏 / 鼠标 / 键盘 / 剪贴板 / 窗口与 UI Automation，支持批处理动作与可读的失败原因。 |
-| [liyupi/memecub](https://github.com/liyupi/memecub) | 38 | Meme search & auto meme placement for AI agents. Remote MCP server, Agent Skill, CLI and REST API that let Claude Code, Cursor and Codex find reaction memes, GIFs and Chinese 表情包 by feeling and insert |
-| [duduk233/dsh-plugin-miliastra-toolbox](https://github.com/duduk233/dsh-plugin-miliastra-toolbox) | 37 | 将千星沙箱（原神千星奇域）知识库接入 Deepseek Harness 的插件 |
-| [world-geniuses/dsh-plugin-shop-accounts](https://github.com/world-geniuses/dsh-plugin-shop-accounts) | 28 | DSH 插件：电商店铺账号管理（拼多多 / 淘宝 / 天猫 / 抖音 / 京东 / 1688 商家端）—— 一店一档、登录一次长期复用；按五个经营域定时采集并生成成品工作簿（配套 dsh-plugin-shop-dashboard 数据看板） |
-| [liyupi/vibefather](https://github.com/liyupi/vibefather) | 21 | Vibe coding website templates for AI coding agents: an Agent Skill, a remote MCP server and a CLI for Claude Code, Codex, Cursor, Copilot and Gemini CLI. 320+ original templates with live demos, the e |
-| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 16 | Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors |
-| [unknowbug/RE-Framework](https://github.com/unknowbug/RE-Framework) | 10 | Modular engineering methodology framework for AI agents — reverse engineering & software development (core + re-binary / re-code / swe modules). |
-| [jh76111/dsh-session-fork](https://github.com/jh76111/dsh-session-fork) | 9 | Makes the branch the building block of AI conversation management — parallel workflows, continuous and mergeable conversation memory |
-| [qianhanglv/dsh-better-python](https://github.com/qianhanglv/dsh-better-python) | 6 | Better Python for DSH — probe before installing, prefer what you already have. |
-| [xiazeying/dsh-liang-rheostat](https://github.com/xiazeying/dsh-liang-rheostat) | 6 | An 8-tier Liang Rheostat for DeepSeek Harness: full-app cross-faded wallpapers and reasoning effort sync. |
-| [zhuowenzhang288-web/dsh-research-agent](https://github.com/zhuowenzhang288-web/dsh-research-agent) | 3 | 搭载于 DeepSeek Harness 的科研 agent：选「科研模式」即启用，把现象驱动工作流、科研侦探人格与 6 个零依赖脚本内化为 agent 的常驻纪律。先看见现象，再相信结论。 |
-| [Liangebra/dsh-smart-compact](https://github.com/Liangebra/dsh-smart-compact) | 3 | Intelligent context compression for DeepSeek Harness — agent-driven pruning, adaptive compaction, and durable conversation history. Less context waste, more room to think. |
-| [gyc0717/jiyixinghai](https://github.com/gyc0717/jiyixinghai) | 3 | 把和 AI 聊过的记录摊成一片能漂游的星海 —— DeepSeek Harness 插件 |
-| [vaspike/dsh-antigravity-native](https://github.com/vaspike/dsh-antigravity-native) | 3 | Native DSH model, workspace, session and chat integration for existing Antigravity ACP logins. |
-| [XIZRSAMS/dsh-gui-hanhua](https://github.com/XIZRSAMS/dsh-gui-hanhua) | 3 | GUI Localization for DeepSeek Harness — 语言永远不会成为 Agent 的门槛 |
-| [DrizzleGig/dsh-novel-persona](https://github.com/DrizzleGig/dsh-novel-persona) | 3 | DSH 小说插件·人设：304 性格标签、人物卡与全书最高约束、导入/检索/写法学习、登录态单页抓取；只写 .dsh-novel-persona/。 |
-| [wszaxl/dsh-purge-oss](https://github.com/wszaxl/dsh-purge-oss) | 3 | DeepSeek Harness 破甲与逆向评测插件：提示词预设、宿主策略补丁、红队演练、诊断与快照回滚（Apache-2.0） |
-| [zhengwuyu957/dsh-role-play](https://github.com/zhengwuyu957/dsh-role-play) | 2 | 一个可随意设置角色卡的轻量角色扮演，安装即用，简单易上手。 |
-| [xingwang0/research-ml-modeling](https://github.com/xingwang0/research-ml-modeling) | 2 | Review-grade ML pipeline for spectroscopic / tabular predictive modeling: nested grouped CV, applicability domain, Y-randomization, paper-ready figures and Methods drafts. |
+| [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia) | 138 | DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令 |
+| [LittleChenLiya/teamlead](https://github.com/LittleChenLiya/teamlead) | 70 | DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行 |
+| [FtShare-Lab/dsh_kline](https://github.com/FtShare-Lab/dsh_kline) | 38 | 面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。 |
+| [Yunado/dsh-qwen-local-qol](https://github.com/Yunado/dsh-qwen-local-qol) | 28 | DeepSeek Harness QoL plugin for the local Qwen3.8 line (27B/Flash-Next): per-request thinking budgets, a compaction backend that stops burning the output cap on thinking, and a settings tab. 本地 Qwen3. |
+| [ChenXY-dev/dsh-web-remote](https://github.com/ChenXY-dev/dsh-web-remote) | 22 | DSH 手机/外网远程访问插件：免配置公网隧道 + 局域网 HTTPS 直连 + 自定义公网链接/端口 + 微信机器人 |
+| [ChenXY-dev/dsh-palm-plugin](https://github.com/ChenXY-dev/dsh-palm-plugin) | 22 | DSH 手机/外网远程访问插件：免配置公网隧道 + 局域网 HTTPS 直连 + 自定义公网链接/端口 + 微信机器人 |
+| [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) | 13 | Independent novel-writing plugin for DeepSeek Harness (DSH): 5-stage model routing, drama engine, anti-AI-tone review, and interactive HTML reading archive. |
+| [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory) | 6 | Dot 记忆总线 — Cross-agent local memory bus for DeepSeek Harness, Antigravity, Claude Code & Codex |
+| [HighgoSoftware/dsh-hgdb-workbench](https://github.com/HighgoSoftware/dsh-hgdb-workbench) | 5 |  |
+| [susu-the-heroine/dsh-consciousness](https://github.com/susu-the-heroine/dsh-consciousness) | 5 | Offline long-term memory for AI clients. Self-trained int8 embedding, local-first, no Python, MCP + OpenAI-compatible. 给 AI 的离线长期记忆 / 语义检索 / 本地记忆插件。 |
+| [Laurent928/dsh-thinking-guard](https://github.com/Laurent928/dsh-thinking-guard) | 5 | Reasoning-loop guard for DeepSeek Harness: detect and cut the placeholder loop that models fall into inside the thinking channel. |
+| [omdsh-dev/dsh-supermesh](https://github.com/omdsh-dev/dsh-supermesh) | 4 |  |
+| [NieLingfeng/Nautilus](https://github.com/NieLingfeng/Nautilus) | 4 | The learning layer for DeepSeek Harness — cross-session memory, group chat, external experts, compounding skill cards, and a whitebox dashboard. Same model, better with use.DeepSeek Harness 的「学习层」：跨会话 |
+| [lanshi17/dsh-pi](https://github.com/lanshi17/dsh-pi) | 4 | Terminal console for a running dsh agent — send a ticket, watch the executor, pick commands from a palette. |
+| [xiaolong54/dsh-token-heatmap](https://github.com/xiaolong54/dsh-token-heatmap) | 4 | Token heatmap for the dsh web client: daily model token consumption as a month-by-month heatmap, plus the remaining quota of every connected coding plan. |
+| [EastNexus-Dev/dsh-llamacpp-bridge](https://github.com/EastNexus-Dev/dsh-llamacpp-bridge) | 4 | DeepSeek Harness plugin: local llama.cpp (llama-server) as a first-class model provider — process/router management, catalog sync with mmproj vision pairing, auto-start, stop-then-load switching, and  |
+| [ShinLee666/dsh-ggs-reverse-master](https://github.com/ShinLee666/dsh-ggs-reverse-master) | 3 | DeepSeek Harness bundle: AI-authored reverse-engineering practice arena (CTF/crack/malware/pwn/APK). |
+| [FtShare-Lab/dsh-plugin-fft-bundle](https://github.com/FtShare-Lab/dsh-plugin-fft-bundle) | 3 | DeepSeek Harness 金融工作台：FTShare 数据源、K 线、出图与 A 股/商品期货模拟盘（FTShare data, K-line, stock & futures paper trading, readiness check） |
+| [wzmstudio/dsh-comsol](https://github.com/wzmstudio/dsh-comsol) | 3 | COMSOL Multiphysics 6.1 workbench for DeepSeek Harness on Windows |
+| [Phoeky/dsh-kado-connect](https://github.com/Phoeky/dsh-kado-connect) | 2 | Connect the Kado API provider (https://api.kado.so/v1) to DeepSeek Harness with automatic stable safety_identifier injection, proxy fallback, and a Settings UI. |
 
 ## Star 飙升榜
 
 | 插件 | 上周 | 本周 | 增长 |
 | --- | ---: | ---: | ---: |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 83,521 | 90,110 | +6,589 |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 11,466 | 13,572 | +2,106 |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 8,722 | 9,891 | +1,169 |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 30,334 | 31,214 | +880 |
-| [helloHub1212/dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 2,144 | 2,866 | +722 |
-| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 7,831 | 8,395 | +564 |
-| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 13,194 | 13,754 | +560 |
-| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 38,786 | 39,270 | +484 |
-| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 5,753 | 6,222 | +469 |
-| [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 3,524 | 3,963 | +439 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 90,110 | 95,040 | +4,930 |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 13,572 | 15,772 | +2,200 |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 39,270 | 39,845 | +575 |
+| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 8,395 | 8,963 | +568 |
+| [helloHub1212/dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 2,866 | 3,385 | +519 |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 9,891 | 10,407 | +516 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 31,214 | 31,720 | +506 |
+| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 13,754 | 14,244 | +490 |
+| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 6,222 | 6,616 | +394 |
+| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 8,399 | 8,740 | +341 |
 
 ## 分类变化
 
 | 分类 | 上周 | 本周 | 变化 |
 | --- | ---: | ---: | ---: |
-| Web UI 增强 | 4464 | 4770 | +306 |
-| Agent 能力 | 10859 | 11517 | +658 |
-| 编码开发 | 2057 | 2174 | +117 |
-| 消息通讯 | 1223 | 1293 | +70 |
-| 视觉与多模态 | 1972 | 2109 | +137 |
-| 浏览器与网络 | 1407 | 1489 | +82 |
-| 皮肤与娱乐 | 742 | 799 | +57 |
-| 文件与数据 | 3772 | 4056 | +284 |
-| 开发工具与教程 | 633 | 672 | +39 |
-| 合集与发行版 | 716 | 782 | +66 |
-| 生态项目 | 255 | 272 | +17 |
+| Web UI 增强 | 4770 | 5027 | +257 |
+| Agent 能力 | 11517 | 12071 | +554 |
+| 编码开发 | 2174 | 2295 | +121 |
+| 消息通讯 | 1293 | 1362 | +69 |
+| 视觉与多模态 | 2109 | 2203 | +94 |
+| 浏览器与网络 | 1489 | 1543 | +54 |
+| 皮肤与娱乐 | 799 | 832 | +33 |
+| 文件与数据 | 4056 | 4300 | +244 |
+| 开发工具与教程 | 672 | 718 | +46 |
+| 合集与发行版 | 782 | 824 | +42 |
+| 生态项目 | 272 | 286 | +14 |
 
 ## Top 10 变动
 
