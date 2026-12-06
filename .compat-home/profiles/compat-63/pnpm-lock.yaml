@@ -56,6 +56,9 @@ importers:
       dsh-plugin-marketplace:
         specifier: github:bradeGithub/DSH-Plugins-Marketplace
         version: https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/73f24905a37ab68c271dff9342c48650601bae98
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86
       dsh-see-now:
         specifier: github:SAOS-3624/dsh-see-now
         version: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d
@@ -1040,6 +1043,14 @@ packages:
   dsh-plugin-marketplace@https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/73f24905a37ab68c271dff9342c48650601bae98:
     resolution: {gitHosted: true, integrity: sha512-annk42gYVsuRABO+QbRCAcYmqqGmhMPkKxLOGL99zHJTc71ti0VF7jrKa7Ex95P/13qmupvmkxCQJD5pjlqvZg==, tarball: https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/73f24905a37ab68c271dff9342c48650601bae98}
     version: 1.5.5
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86:
+    resolution: {gitHosted: true, integrity: sha512-/nQgQxYQ7b980RhQ5WHGRbiQBeQdwR+VzZ6U4t2x5fw1px1bMRWj/t7CWgFuQ93euReFSzWh7kWf07nTKTow6Q==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86}
+    version: 1.1.79
+    engines: {dsh: '>=0.2.0-rc.1 <0.3.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d:
     resolution: {gitHosted: true, integrity: sha512-vY4F4LOqx7BmgsbDTK4+gkJkaAqyqNyOZwfgyaX1WC39+pn506W0wO8zx52L/V4QsKUNhxSiXBN1hr3DsoY9qg==, tarball: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d}
@@ -2631,6 +2642,8 @@ snapshots:
       - '@types/node'
 
   dsh-plugin-marketplace@https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/73f24905a37ab68c271dff9342c48650601bae98: {}
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86: {}
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/034d46d5f073b9a0e6536c6abd70fdcd2f43cd3d: {}
 

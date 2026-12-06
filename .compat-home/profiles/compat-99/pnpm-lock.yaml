@@ -32,6 +32,9 @@ importers:
       '@tencent-connect/dsh-qqbot':
         specifier: github:tencent-connect/dsh-qqbot
         version: https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/63abb82b4f5050e87dda8918f88f02e8f8220834
+      '@xqpsec/dsh-jailbreak':
+        specifier: github:xqpsec/dsh-jailbreak
+        version: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8
       '@yejiming/dsh-data-agent':
         specifier: github:omdsh-dev/dsh-data-agent
         version: https://codeload.github.com/omdsh-dev/dsh-data-agent/tar.gz/6a649fe930aeab4247d3e8b936b6bf393aa71e8c
@@ -58,7 +61,7 @@ importers:
         version: https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/d4899226eeb75f19e36981b8fd9677e22b4938aa
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
-        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e
       dsh-remote:
         specifier: github:flymysql/dsh-remote
         version: https://codeload.github.com/flymysql/dsh-remote/tar.gz/543387ee402d60579eff61ce48b5f4aabe62e3f0
@@ -797,6 +800,12 @@ packages:
 
   '@vscode/markdown-it-katex@1.1.2':
     resolution: {integrity: sha512-+4IIv5PgrmhKvW/3LpkpkGg257OViEhXkOOgCyj5KMsjsOfnRXkni8XAuuF9Ui5p3B8WnUovlDXAQNb8RJ/RaQ==}
+
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8':
+    resolution: {gitHosted: true, integrity: sha512-TihnabYkha6W448HyGCXBjrE8k1SrlS8UHj/dh1kHuIRXellL60NbfncaLkDrf11cB4ktV6bFHMfJ3tq5+hwUQ==, tarball: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8}
+    version: 2.1.1
+    engines: {node: '>=20'}
+    hasBin: true
 
   '@xterm/addon-fit@0.10.0':
     resolution: {integrity: sha512-UFYkDm4HUahf2lnEyHvio51TNGiLK66mqP2JoATy7hRZeXaGMRDr00JiSF7m63vR5WKATF605yEggJKsw0JpMQ==}
@@ -3269,6 +3278,8 @@ snapshots:
     dependencies:
       katex: 0.16.47
 
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/daca8adabe36b573ab719c4a253ab24aeb61d7c8': {}
+
   '@xterm/addon-fit@0.10.0(@xterm/xterm@5.5.0)':
     dependencies:
       '@xterm/xterm': 5.5.0
@@ -3752,7 +3763,7 @@ snapshots:
 
   dsh-marktext@https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/d4899226eeb75f19e36981b8fd9677e22b4938aa: {}
 
-  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e(@deepseek-ai/schemastery@3.19.0):
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3
