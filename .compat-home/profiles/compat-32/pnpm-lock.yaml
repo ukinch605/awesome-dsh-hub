@@ -32,6 +32,9 @@ importers:
       dsh-bili-scroll:
         specifier: github:c1overzz/dsh-bili-scroll
         version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/6f3ab83993ccc51df9331048a8f9a51bef19bc28
+      dsh-deja:
+        specifier: github:vshulcz/deja-vu
+        version: https://codeload.github.com/vshulcz/deja-vu/tar.gz/5052dda4b56f6a2efc58cda8ed179b7001abef54
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
         version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/27adda1ac1bd33e90dd9c6f7f0158834e9dbf91f
@@ -209,6 +212,41 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
+  '@vshulcz/deja-vu-darwin-amd64@0.25.4':
+    resolution: {integrity: sha512-QXNiE+KdbbWNpbl4XjUI5vNpAxuSreFlLF+0hd1lssU48fi10b57m2UlzDW+oVPBNS3JSrNzmpPJ2Y9dyp/ECA==}
+    cpu: [x64]
+    os: [darwin]
+
+  '@vshulcz/deja-vu-darwin-arm64@0.25.4':
+    resolution: {integrity: sha512-+p91J69aLbZ1/QWkr1oHYubK125r4vVOOxF/NiNpkc4VB6j+/Mf4KvEuF9GHL+2R2V0dZnLiArrYrpXgY8/86g==}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@vshulcz/deja-vu-linux-amd64@0.25.4':
+    resolution: {integrity: sha512-ukGEsa2w0B+ZurR0Ebh0VpemG7PYG7D3PRc900TS6kGjmU5LNAf2HInxn2g9HhqfHC8bbVBuUkVWmC1VM/vLWw==}
+    cpu: [x64]
+    os: [linux]
+
+  '@vshulcz/deja-vu-linux-arm64@0.25.4':
+    resolution: {integrity: sha512-wLRz0+cxRN2St2NyFFacmMQPKAd02TNFkqmjtDsUTN1W0NJrHY0jZiABFCJhwcWBn8/KYil70FvEwgm0tETXvA==}
+    cpu: [arm64]
+    os: [linux]
+
+  '@vshulcz/deja-vu-windows-amd64@0.25.4':
+    resolution: {integrity: sha512-8F2X7BLYXcz0xR0e6PYXrwO9HpsVhfYZX+DkykxOL9Lm8cqs5M3U64up0W/nmcH6cCdF+yiRCcnfHrFAPePmYQ==}
+    cpu: [x64]
+    os: [win32]
+
+  '@vshulcz/deja-vu-windows-arm64@0.25.4':
+    resolution: {integrity: sha512-IoCW/k3B4DOeTbYUU2fJBnWuKNSACrtyayNp8dEr7UdYb2ijH1aKsBRzojQmwQfo9anlT/7c6q2zcJWnTUBf1A==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@vshulcz/deja-vu@0.25.4':
+    resolution: {integrity: sha512-1gJ0REElKC53iTom822VZlOB31RfKKqIZKDtX5UmCPSvftxqwHnA7mopNUiFRxqlFm0o6+zHwgl4yq0r0irjQg==}
+    engines: {node: '>=18'}
+    hasBin: true
+
   '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26':
     resolution: {gitHosted: true, integrity: sha512-6WXgTsXUJA18M+ncTuiUPBcKivbhJQTkyK0o6k4oaWJ66q5SdhIOhg+b26wRIYNO2VMfEmLgVmdqADACiLW8zg==, tarball: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26}
     version: 0.1.0-rc.12
@@ -334,6 +372,11 @@ packages:
         optional: true
       '@deepseek-ai/schemastery':
         optional: true
+
+  dsh-deja@https://codeload.github.com/vshulcz/deja-vu/tar.gz/5052dda4b56f6a2efc58cda8ed179b7001abef54:
+    resolution: {gitHosted: true, integrity: sha512-lwW4m3kPe4QtYIVhykHrHHWuSVu37KraSDPJiYy/lLQBV1oQZOLXiWQuRLw9NjepoMjf1RclB62UzT4+pm4oLA==, tarball: https://codeload.github.com/vshulcz/deja-vu/tar.gz/5052dda4b56f6a2efc58cda8ed179b7001abef54}
+    version: 0.25.4
+    engines: {dsh: '>=0.2.0-rc.2', node: '>=18'}
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/27adda1ac1bd33e90dd9c6f7f0158834e9dbf91f:
     resolution: {gitHosted: true, integrity: sha512-vcafIOOKnL4YNn0+EMQDYwVTSeHr6mIrpLchHdF7qG0kTzMhcPmzu6+JpHaDtiotGjcr/XB+hKVOHV1LH5Mgeg==, tarball: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/27adda1ac1bd33e90dd9c6f7f0158834e9dbf91f}
@@ -1041,6 +1084,33 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
+  '@vshulcz/deja-vu-darwin-amd64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu-darwin-arm64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu-linux-amd64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu-linux-arm64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu-windows-amd64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu-windows-arm64@0.25.4':
+    optional: true
+
+  '@vshulcz/deja-vu@0.25.4':
+    optionalDependencies:
+      '@vshulcz/deja-vu-darwin-amd64': 0.25.4
+      '@vshulcz/deja-vu-darwin-arm64': 0.25.4
+      '@vshulcz/deja-vu-linux-amd64': 0.25.4
+      '@vshulcz/deja-vu-linux-arm64': 0.25.4
+      '@vshulcz/deja-vu-windows-amd64': 0.25.4
+      '@vshulcz/deja-vu-windows-arm64': 0.25.4
+
   '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26':
     dependencies:
       serve-sim: 0.1.46
@@ -1145,6 +1215,10 @@ snapshots:
   dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/6f3ab83993ccc51df9331048a8f9a51bef19bc28:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-deja@https://codeload.github.com/vshulcz/deja-vu/tar.gz/5052dda4b56f6a2efc58cda8ed179b7001abef54:
+    dependencies:
+      '@vshulcz/deja-vu': 0.25.4
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/27adda1ac1bd33e90dd9c6f7f0158834e9dbf91f:
     optionalDependencies:

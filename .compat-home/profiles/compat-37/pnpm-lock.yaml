@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@dsh-external/dsh-redteam-model':
         specifier: github:SeaOf0/dsh-redteam-model
-        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cosmokit@1.8.6)(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
       '@liustack/modsearch':
         specifier: github:liustack/modsearch
         version: https://codeload.github.com/liustack/modsearch/tar.gz/d5582ce9f2e0af09eeb85f0eb3d46eb93b5caa2c
@@ -29,6 +29,9 @@ importers:
       dsh-mnemon:
         specifier: github:omdsh-dev/dsh-mnemon
         version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
+      dsh-purge-safe:
+        specifier: github:CallMeGuLab/dsh-purge-safe
+        version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a
       dsh-unrestricted:
         specifier: github:yexi-by/dsh-unrestricted
         version: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3
@@ -401,6 +404,14 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-app-boot':
         optional: true
+
+  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a:
+    resolution: {gitHosted: true, integrity: sha512-TgFvbJ5hgfOgnpDVGhCNAJpzdqF5rccgG2FPM6gOj1aNn13nBRa4uzl3LBOYNYh0eP6dz0cjTGMZdpcm+coVXA==, tarball: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a}
+    version: 2.0.5
+    engines: {node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
 
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3:
     resolution: {gitHosted: true, integrity: sha512-/9Y8tx4sw9ERenH+H31oYQv/UcySDaTLuhPEaVgjDCpSMo2pXnApWSsTXdFm/e3kgi5YqDdpH+RcP58XfLc+Xw==, tarball: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3}
@@ -815,7 +826,7 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.8.6
       '@standard-schema/spec': 1.1.0
 
-  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cosmokit@1.8.6)(@deepseek-ai/schemastery@3.18.5)':
+  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562':
     dependencies:
       '@deepseek-ai/cosmokit': 1.8.6
       '@deepseek-ai/schemastery': 3.18.5
@@ -1060,6 +1071,8 @@ snapshots:
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.6.7
+
+  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a: {}
 
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3: {}
 

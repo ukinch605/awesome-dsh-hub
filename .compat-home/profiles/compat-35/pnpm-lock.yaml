@@ -14,15 +14,18 @@ importers:
       aegis:
         specifier: github:GanyuanRan/Aegis
         version: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/95d0733e4134b70552ee8b25b85c1e15aff33249
+      dsh-bili-scroll:
+        specifier: github:c1overzz/dsh-bili-scroll
+        version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975
       dsh-context:
         specifier: github:bowenliang123/dsh-context
-        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603
+        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603(@deepseek-ai/schemastery@3.19.0)
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/8567da6e21caa34b8d2e4f49483a0e1c8e6ebc98
       dsh-interconnect:
         specifier: github:Chinesezjc/dsh-interconnect
-        version: https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5
+        version: https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5(@deepseek-ai/schemastery@3.19.0)
       dsh-mnemon:
         specifier: github:omdsh-dev/dsh-mnemon
         version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/e118094b9836fafbcbd057e4c5fa59572a9df9df
@@ -37,6 +40,12 @@ importers:
         version: https://codeload.github.com/vlln/whale-girl/tar.gz/4fe5792c6f873c6b3a29dd12198ba47a397e17f3
 
 packages:
+
+  '@deepseek-ai/cosmokit@1.9.0':
+    resolution: {integrity: sha512-5O1S53mZiJyZYcvxxD0Qv1EY7qFPSxbGyD8CbVK6gw7W9FvcXZj2YIX1ZkOqyQQ3Xt2rFkZDHJv0+V3Zmmp8CA==}
+
+  '@deepseek-ai/schemastery@3.19.0':
+    resolution: {integrity: sha512-bDXoYQa7ghAhmdYD5VPlzKxEzJV/aKkz5l4V5h1u06z8GAPN1ROewSjvR9WiXhpa52E9fng8lpH5QdCRIQgnyQ==}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -78,6 +87,19 @@ packages:
 
   cosmokit@1.8.1:
     resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    resolution: {gitHosted: true, integrity: sha512-onXUMAa2c8Xu/Z4gbhAmJV4HpE2CruvtjaG2MG8Yk9wTNc4k6mFqlVsD76S9ZU+LUIiD+IGwHOmJ+cBztO+XWA==, tarball: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975}
+    version: 2.5.3
+    engines: {dsh: '>=0.1.7-rc.1', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/schemastery': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603:
     resolution: {gitHosted: true, integrity: sha512-4+R2r85y60WJM/fXVtfbfNUIBvyMu1gjztuxWcRKKhLJt7TULtORU/ND7r7R77L+ERaKEW36nvx8Bpw66tbe6A==, tarball: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603}
@@ -202,6 +224,13 @@ packages:
 
 snapshots:
 
+  '@deepseek-ai/cosmokit@1.9.0': {}
+
+  '@deepseek-ai/schemastery@3.19.0':
+    dependencies:
+      '@deepseek-ai/cosmokit': 1.9.0
+      '@standard-schema/spec': 1.1.0
+
   '@standard-schema/spec@1.1.0': {}
 
   '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/9e3b600ba556baf64bbe74ebf39fa1b2ce30545c':
@@ -217,14 +246,20 @@ snapshots:
 
   cosmokit@1.8.1: {}
 
-  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603:
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
     dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+
+  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603(@deepseek-ai/schemastery@3.19.0):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/8567da6e21caa34b8d2e4f49483a0e1c8e6ebc98: {}
 
-  dsh-interconnect@https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5:
+  dsh-interconnect@https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5(@deepseek-ai/schemastery@3.19.0):
     dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
       ws: 8.21.3
     transitivePeerDependencies:
       - bufferutil

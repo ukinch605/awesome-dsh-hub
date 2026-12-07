@@ -62,6 +62,9 @@ importers:
       dsh-plugin-bridge:
         specifier: github:Totoro-qaq/dsh-plugin-bridge
         version: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86
       dsh-undo-savepoint:
         specifier: github:lire1131/dsh-undo-savepoint
         version: https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/c5046313eec6d65ecbd8bccb1e3852c7e9200946
@@ -601,6 +604,14 @@ packages:
         optional: true
       react:
         optional: true
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86:
+    resolution: {gitHosted: true, integrity: sha512-/nQgQxYQ7b980RhQ5WHGRbiQBeQdwR+VzZ6U4t2x5fw1px1bMRWj/t7CWgFuQ93euReFSzWh7kWf07nTKTow6Q==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86}
+    version: 1.1.79
+    engines: {dsh: '>=0.2.0-rc.1 <0.3.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
 
   dsh-undo-savepoint@https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/c5046313eec6d65ecbd8bccb1e3852c7e9200946:
     resolution: {gitHosted: true, integrity: sha512-cKC+ZWAp6xkdNUjUxk8Hw1nh2BQ606FyyXh3kNrgLUTNt7dLyKPA0b7S4DC3mpsYEQ2Z+csoDD11eDwwrzguxw==, tarball: https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/c5046313eec6d65ecbd8bccb1e3852c7e9200946}
@@ -1160,6 +1171,8 @@ snapshots:
   dsh-plugin-bridge@https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86: {}
 
   dsh-undo-savepoint@https://codeload.github.com/lire1131/dsh-undo-savepoint/tar.gz/c5046313eec6d65ecbd8bccb1e3852c7e9200946: {}
 
