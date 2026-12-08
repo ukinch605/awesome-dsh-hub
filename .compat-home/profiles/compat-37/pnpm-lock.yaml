@@ -23,6 +23,9 @@ importers:
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
+      aegis:
+        specifier: github:GanyuanRan/Aegis
+        version: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/f533f606e72896be22f58f82fb242e66510ea8c8
       dsh-memory-evolve:
         specifier: github:csyangwen/dsh-memory-evolve
         version: https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/1e6e7eb15ce515b0f2bd2142bdee9a36c46c8b91
@@ -146,6 +149,21 @@ packages:
   accepts@2.0.0:
     resolution: {integrity: sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==}
     engines: {node: '>= 0.6'}
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/f533f606e72896be22f58f82fb242e66510ea8c8:
+    resolution: {gitHosted: true, integrity: sha512-3F6QYgI8Vf3fv9FbT7icvtEDVO/rnFLpe8CBbrwB9XR+PS9f8hK+3j80YNrqdRxnMIl380fI5C1uuPE2tPVBKA==, tarball: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/f533f606e72896be22f58f82fb242e66510ea8c8}
+    version: 2.17.0
+    peerDependencies:
+      '@deepseek-ai/dsh-agent': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-llm': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-skill-filesystem': '>=0.1.0-rc.6'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-agent':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-skill-filesystem':
+        optional: true
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
@@ -890,6 +908,8 @@ snapshots:
     dependencies:
       mime-types: 3.0.2
       negotiator: 1.1.0
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/f533f606e72896be22f58f82fb242e66510ea8c8: {}
 
   ajv-formats@3.0.1:
     dependencies:
