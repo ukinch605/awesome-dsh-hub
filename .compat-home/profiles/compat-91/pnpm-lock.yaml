@@ -47,6 +47,9 @@ importers:
       dsh-craft-anything:
         specifier: github:Fanqi89/dsh-craft-anything
         version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
+      dsh-fish-memory:
+        specifier: github:Yuuyuko-uu/dsh-fish-memory
+        version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/39f0601e6885c9f428b4e2333cf4426339dfc83e
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
         version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8
@@ -461,6 +464,19 @@ packages:
       '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-mcp-client':
+        optional: true
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/39f0601e6885c9f428b4e2333cf4426339dfc83e:
+    resolution: {gitHosted: true, integrity: sha512-0Li9S5iAk6QRdAhO2yxnCOn6TC5kMNbJ7SiJmLfgs7aiufCk0/2yEvGvvXKQ3Djz3QZL4plcKsZeIfi89+BEew==, tarball: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/39f0601e6885c9f428b4e2333cf4426339dfc83e}
+    version: 1.6.8
+    engines: {dsh: '>=0.2.1-rc.2', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-llm': '*'
+      '@deepseek-ai/dsh-tools': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-tools':
         optional: true
 
   dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8:
@@ -1677,6 +1693,8 @@ snapshots:
       fzstd: 0.1.1
 
   dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/39f0601e6885c9f428b4e2333cf4426339dfc83e: {}
 
   dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7f89d4c06f5c97e12f84d95417cea744f54b48f8:
     dependencies:

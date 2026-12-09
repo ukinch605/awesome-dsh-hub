@@ -41,6 +41,9 @@ importers:
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/47f8cda175ed3bf73162fa3dc47a4c0d3874a542
+      dsh-computer-use-win:
+        specifier: github:Yu-tao-Li/dsh-computer-use-win
+        version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234(@deepseek-ai/schemastery@3.18.5)
       dsh-cost-meter:
         specifier: github:Han-1413141/dsh-cost-meter
         version: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/16c356ae75d0c7ac486ce785b649f9533adf9f29
@@ -696,6 +699,21 @@ packages:
 
   dijkstrajs@1.0.3:
     resolution: {integrity: sha512-qiSlmBq9+BCdCA/L46dw8Uy93mloxsPSbwnm5yrKn2vMPiy8KyAskTF6zuV/j5BMsmOGZDPs7KjU+mjb670kfA==}
+
+  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234:
+    resolution: {gitHosted: true, integrity: sha512-lYgzjNqI1IKiZij79nEg9967vm8LbGrVyOKmcNdpVJMiDTw0wGNCyw2Oqoc7+t6W6kw1N7fYxyET7rs8anNJnA==, tarball: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234}
+    version: 0.6.8
+    engines: {node: '>=22'}
+    os: [win32]
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.1.0 <0.3.0 || 0.1.0-rc.2 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5'
+      '@deepseek-ai/schemastery': '>=3.18.1 <4'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/16c356ae75d0c7ac486ce785b649f9533adf9f29:
     resolution: {gitHosted: true, integrity: sha512-BSVmTfjQt2aket0qfIAexSxrvExXRar+prQmA0dyZwvi5KgJSWi9fmD/uKRdjNL9GibMOxdPeopTqg3Obv/z0w==, tarball: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/16c356ae75d0c7ac486ce785b649f9533adf9f29}
@@ -2051,6 +2069,10 @@ snapshots:
   devtools-protocol@0.0.1608973: {}
 
   dijkstrajs@1.0.3: {}
+
+  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234(@deepseek-ai/schemastery@3.18.5):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/16c356ae75d0c7ac486ce785b649f9533adf9f29:
     dependencies:

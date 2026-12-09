@@ -35,6 +35,9 @@ importers:
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59
+      dsh-bili-scroll:
+        specifier: github:c1overzz/dsh-bili-scroll
+        version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
         version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589
@@ -49,7 +52,7 @@ importers:
         version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/1dec529da00a9527351efd329a4beac400cd399a
       dsh-purge-safe:
         specifier: github:CallMeGuLab/dsh-purge-safe
-        version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a(@deepseek-ai/cordis@4.0.5)
+        version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a
       dsh-unrestricted:
         specifier: github:yexi-by/dsh-unrestricted
         version: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3
@@ -382,6 +385,19 @@ packages:
       '@deepseek-ai/dsh-llm': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
       '@deepseek-ai/dsh-settings': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
       '@deepseek-ai/dsh-subprocess': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    resolution: {gitHosted: true, integrity: sha512-onXUMAa2c8Xu/Z4gbhAmJV4HpE2CruvtjaG2MG8Yk9wTNc4k6mFqlVsD76S9ZU+LUIiD+IGwHOmJ+cBztO+XWA==, tarball: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975}
+    version: 2.5.3
+    engines: {dsh: '>=0.1.7-rc.1', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/schemastery': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589:
     resolution: {gitHosted: true, integrity: sha512-Nr/foPCLZCB9gBX50pJbiyXoBH8tOKv4VEKGGhZ9ANVBfSlOd5aLWuzGv6wqnZRSP+6JNviYOvtYH7Hi110cGw==, tarball: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589}
@@ -1233,6 +1249,10 @@ snapshots:
       - '@deepseek-ai/cordis-plugin-include'
       - '@deepseek-ai/cordis-plugin-loader'
 
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/c7c37db5dbded41687096ab7f1f24eeccf7f4589:
     optionalDependencies:
       '@deepseek-ai/cordis': 4.0.5
@@ -1371,9 +1391,12 @@ snapshots:
       - '@deepseek-ai/cordis-plugin-include'
       - '@deepseek-ai/cordis-plugin-loader'
 
-  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a(@deepseek-ai/cordis@4.0.5):
+  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a:
     dependencies:
       '@deepseek-ai/cordis': 4.0.5
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis-plugin-include'
+      - '@deepseek-ai/cordis-plugin-loader'
 
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/35e3e7d9bced275361a6a938d1899647a919c8a3: {}
 

@@ -50,6 +50,9 @@ importers:
       dsh-claude-style:
         specifier: github:Nwflower/dsh-claude-style
         version: https://codeload.github.com/Nwflower/dsh-claude-style/tar.gz/c2bbd72a8e2aa3f344406c805c879b42333e03d0
+      dsh-cost-meter:
+        specifier: github:Han-1413141/dsh-cost-meter
+        version: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/84523de84ab5a7e9a6e4f27ed9043000e9765d87
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a
@@ -815,6 +818,11 @@ packages:
       react: ^18.2.0
       react-dom: ^18.2.0
 
+  acorn@8.15.0:
+    resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
+
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
@@ -1020,6 +1028,16 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-client-ui-primitives':
         optional: true
+
+  dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/84523de84ab5a7e9a6e4f27ed9043000e9765d87:
+    resolution: {gitHosted: true, integrity: sha512-psp+2GQhFmXH3R2VAQI9nV5TImu5qyQoG/MYqPMYokEn8825V0ZiyYlq5tzGxHEXZcjVrHrtv9H98mvgaUYtrw==, tarball: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/84523de84ab5a7e9a6e4f27ed9043000e9765d87}
+    version: 1.9.107
+    engines: {dsh: '>=0.2.0-rc.1 <0.3.0-0', node: '>=20'}
+    os: [darwin, linux, win32]
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0 || >=0.2.3-0 <0.3.0-0'
+      '@deepseek-ai/dsh-home-paths': '>=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-0 <0.3.0-0 || >=0.2.2-0 <0.3.0-0 || >=0.2.3-0 <0.3.0-0'
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a:
     resolution: {gitHosted: true, integrity: sha512-hIZyZNS1nYtLlYEEtz0P120y10RS0j4TfdZuG882xIRN7z++jvdrhXlOFkNDzKkgh302b3I2ycF6/DTota05Sg==, tarball: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a}
@@ -2555,6 +2573,8 @@ snapshots:
       '@zseven-w/dsh-noema-win32-arm64': 0.1.0-rc.6
       '@zseven-w/dsh-noema-win32-x64': 0.1.0-rc.6
 
+  acorn@8.15.0: {}
+
   agent-base@7.1.4: {}
 
   ansi-regex@5.0.1: {}
@@ -2671,6 +2691,10 @@ snapshots:
   dsh-claude-style@https://codeload.github.com/Nwflower/dsh-claude-style/tar.gz/c2bbd72a8e2aa3f344406c805c879b42333e03d0:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/84523de84ab5a7e9a6e4f27ed9043000e9765d87:
+    dependencies:
+      acorn: 8.15.0
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a: {}
 

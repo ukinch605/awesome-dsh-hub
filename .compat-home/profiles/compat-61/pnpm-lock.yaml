@@ -62,6 +62,9 @@ importers:
       dsh-memory-evolve:
         specifier: github:csyangwen/dsh-memory-evolve
         version: https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/44b6b3eb65a1d50ceba0afb2c13acdd4a8b81423
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/738146162032043f33d06af611c79eb2813a70d6
       dsh-see-now:
         specifier: github:SAOS-3624/dsh-see-now
         version: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b
@@ -1118,6 +1121,14 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-app-boot':
         optional: true
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/738146162032043f33d06af611c79eb2813a70d6:
+    resolution: {gitHosted: true, integrity: sha512-mL8jMXBFi/M8KkrP8zp1qUMsUbCoPPLhZTbIy0Ypew2LZQ1xzw+Uhr40/a9KEHQ6zJxDBLPJzimqL+BWPcziWA==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/738146162032043f33d06af611c79eb2813a70d6}
+    version: 1.1.81
+    engines: {dsh: '>=0.2.0-rc.1 <0.3.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1'
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b:
     resolution: {gitHosted: true, integrity: sha512-add9e+6ZAG9A26WDrs7SAsEeo1uqCdtej3LN8VGA7WHG3oJWAeBxvHysvxfScncktxw6nNFJGiklsVOMCdzgfA==, tarball: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b}
@@ -2529,6 +2540,8 @@ snapshots:
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.6.7
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/738146162032043f33d06af611c79eb2813a70d6: {}
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b: {}
 

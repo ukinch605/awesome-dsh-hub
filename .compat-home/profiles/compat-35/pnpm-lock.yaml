@@ -19,16 +19,19 @@ importers:
         version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975
       dsh-context:
         specifier: github:bowenliang123/dsh-context
-        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/8567da6e21caa34b8d2e4f49483a0e1c8e6ebc98
       dsh-interconnect:
         specifier: github:Chinesezjc/dsh-interconnect
-        version: https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5
       dsh-mnemon:
         specifier: github:omdsh-dev/dsh-mnemon
         version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/e118094b9836fafbcbd057e4c5fa59572a9df9df
+      dsh-purge-safe:
+        specifier: github:CallMeGuLab/dsh-purge-safe
+        version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a
       dsh-unrestricted:
         specifier: github:yexi-by/dsh-unrestricted
         version: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/561a1236ab6ce620b9112ba565943635379d7271
@@ -155,6 +158,14 @@ packages:
       react: ^18.2.0
       react-dom: ^18.2.0
 
+  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a:
+    resolution: {gitHosted: true, integrity: sha512-TgFvbJ5hgfOgnpDVGhCNAJpzdqF5rccgG2FPM6gOj1aNn13nBRa4uzl3LBOYNYh0eP6dz0cjTGMZdpcm+coVXA==, tarball: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a}
+    version: 2.0.5
+    engines: {node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/561a1236ab6ce620b9112ba565943635379d7271:
     resolution: {gitHosted: true, integrity: sha512-4LO7a3HEmaB1x30i2U0hIWZNA2ZTU04wocD24NBpMhXQtQlNjRtCNZ2di2keo/2rDgcY3yqikBA5qXqUfUwb0A==, tarball: https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/561a1236ab6ce620b9112ba565943635379d7271}
     version: 0.2.17
@@ -250,14 +261,14 @@ snapshots:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
-  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603(@deepseek-ai/schemastery@3.19.0):
+  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/1b2590e0dbf938d8d9921dfde43c1bd44ab63603:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/8567da6e21caa34b8d2e4f49483a0e1c8e6ebc98: {}
 
-  dsh-interconnect@https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5(@deepseek-ai/schemastery@3.19.0):
+  dsh-interconnect@https://codeload.github.com/Chinesezjc/dsh-interconnect/tar.gz/65bf651e7b54bdca8c11b8a1684bf4f767f4d5e5:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       ws: 8.21.3
@@ -271,6 +282,8 @@ snapshots:
       markdown-to-jsx: 7.7.17
       schemastery: 3.18.0
       zod: 4.4.3
+
+  dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/669d6b79fe16ce1aed6b4151f5e8e20c80f8031a: {}
 
   dsh-unrestricted@https://codeload.github.com/yexi-by/dsh-unrestricted/tar.gz/561a1236ab6ce620b9112ba565943635379d7271: {}
 

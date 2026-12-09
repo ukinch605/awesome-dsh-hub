@@ -14,6 +14,9 @@ importers:
       '@dsh-external/dsh-redteam-model':
         specifier: github:SeaOf0/dsh-redteam-model
         version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
+      '@liustack/modsearch':
+        specifier: github:liustack/modsearch
+        version: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060
       '@ljwei-stak/dsh-model-route-bot':
         specifier: github:Alice-Marx/dsh-model-router
         version: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/dfea832f25d6075c39aa731ae218fadc5183ace3(@aws-sdk/credential-provider-node@3.972.99)(@smithy/signature-v4@5.7.5)(zod@4.6.7)
@@ -34,7 +37,7 @@ importers:
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59
       dsh-computer-use-win:
         specifier: github:Yu-tao-Li/dsh-computer-use-win
-        version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234
       dsh-find-plugin:
         specifier: github:awesome-dsh-plugin/dsh-find-plugin
         version: https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412
@@ -254,6 +257,12 @@ packages:
 
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
+
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    resolution: {gitHosted: true, integrity: sha512-jpmG1DCBJXdd9xHFd7fo8kKrw39HW8IMoLU762FTP8VAYMyW/8gvUTQOHd9pedpe7wleMGV3j5ZXBiQmqgdp8A==, tarball: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060}
+    version: 5.10.17
+    engines: {node: '>=22.13'}
+    hasBin: true
 
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/dfea832f25d6075c39aa731ae218fadc5183ace3':
     resolution: {gitHosted: true, integrity: sha512-blhrZm/B0Nc9awdGi/1nEotCGNUTH5SD2coPFiSv0AmVrDb1D3pHc6AmtQhFYHltMyLQK/5KDzNRWM3YqylDAA==, tarball: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/dfea832f25d6075c39aa731ae218fadc5183ace3}
@@ -586,6 +595,10 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
+  commander@13.1.0:
+    resolution: {integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==}
+    engines: {node: '>=18'}
+
   cosmokit@1.8.1:
     resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
 
@@ -641,11 +654,8 @@ packages:
     hasBin: true
     peerDependencies:
       '@deepseek-ai/dsh-mcp-client': '>=0.1.0 <0.3.0 || 0.1.0-rc.2 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.5'
-      '@deepseek-ai/schemastery': '>=3.18.1 <4'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-mcp-client':
-        optional: true
-      '@deepseek-ai/schemastery':
         optional: true
 
   dsh-find-plugin@https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412:
@@ -1574,6 +1584,11 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    dependencies:
+      commander: 13.1.0
+      undici: 7.30.2
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/dfea832f25d6075c39aa731ae218fadc5183ace3(@aws-sdk/credential-provider-node@3.972.99)(@smithy/signature-v4@5.7.5)(zod@4.6.7)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -1894,6 +1909,8 @@ snapshots:
 
   color-name@1.1.4: {}
 
+  commander@13.1.0: {}
+
   cosmokit@1.8.1: {}
 
   data-uri-to-buffer@4.0.1: {}
@@ -1914,7 +1931,7 @@ snapshots:
 
   dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59: {}
 
-  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234(@deepseek-ai/schemastery@3.18.5):
+  dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/fe82afafd81e8268d894961d4486f09cb2c70234:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.18.5
 
