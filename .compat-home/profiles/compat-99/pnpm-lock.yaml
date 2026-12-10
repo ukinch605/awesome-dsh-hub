@@ -47,6 +47,9 @@ importers:
       dsh-boot-animation:
         specifier: github:lxj5820/dsh-boot-animation
         version: https://codeload.github.com/lxj5820/dsh-boot-animation/tar.gz/6c2ef4b1d5ca4b791323d247fea5b7f6e272cc71
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/ea3f276e52e469e88860217487ec294ed00b37dd
       dsh-harmony-next:
         specifier: github:linhay/harmony-next.skills
         version: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6
@@ -1339,6 +1342,16 @@ packages:
     peerDependencies:
       '@deepseek-ai/schemastery': '*'
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/ea3f276e52e469e88860217487ec294ed00b37dd:
+    resolution: {gitHosted: true, integrity: sha512-XS3kbFN9g07uCG1TTT903wQzCRPN7BHKpzMAOCLFCPyouwuVD08yXgCYfpjO0n+wxUhCpozCWKb6Q30acOBvqw==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/ea3f276e52e469e88860217487ec294ed00b37dd}
+    version: 0.9.19
+    engines: {dsh: '>=0.2.1-rc.1 <0.3.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
+
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6:
     resolution: {gitHosted: true, integrity: sha512-Er5A6PEvCOgEQQUzqo+SvAzb60eIK2YXAQSga0igIB2FnCPd0S9irnwENZcMGJCLzq0e6PTMoega1r4R/nWYhg==, tarball: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6}
     version: 1.3.37
@@ -2302,6 +2315,10 @@ packages:
   undici@6.29.1:
     resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
     engines: {node: '>=18.17'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
 
   universalify@2.0.1:
     resolution: {integrity: sha512-gptHNQghINnc/vTGIk0SOFGFNXw7JVrlRUtConJRlvaw6DuX0wO5Jeko9sWrMBhh+PsYAZ7oXAiOnf/UKogyiw==}
@@ -3742,6 +3759,11 @@ snapshots:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/ea3f276e52e469e88860217487ec294ed00b37dd:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.6.7
+
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6: {}
 
   dsh-jev-decision-model@https://codeload.github.com/Devin-AXIS/jev-dsh-decision/tar.gz/adc88caa9bf174d367e79a5f254c7936bcef088e: {}
@@ -4746,6 +4768,8 @@ snapshots:
   undici-types@8.9.0: {}
 
   undici@6.29.1: {}
+
+  undici@8.14.1: {}
 
   universalify@2.0.1: {}
 

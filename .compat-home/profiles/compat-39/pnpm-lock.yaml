@@ -32,6 +32,9 @@ importers:
       '@shengsheng/dsh-taskboard':
         specifier: github:shengsheng90/DSH-taskboard
         version: https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5
+      aegis:
+        specifier: github:GanyuanRan/Aegis
+        version: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/9c3b4c643d7ad3ea55de6da74220f909ce289186
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/47f8cda175ed3bf73162fa3dc47a4c0d3874a542
@@ -1019,6 +1022,21 @@ packages:
   accepts@2.0.0:
     resolution: {integrity: sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==}
     engines: {node: '>= 0.6'}
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/9c3b4c643d7ad3ea55de6da74220f909ce289186:
+    resolution: {gitHosted: true, integrity: sha512-83eJ21yMkAlyi16x//F260V36PDznC7pdr7bTmCtQFLa5fx8stoFbBRJzqJ/quipAFSVHZuZ1MYKu2DT1OaQEA==, tarball: https://codeload.github.com/GanyuanRan/Aegis/tar.gz/9c3b4c643d7ad3ea55de6da74220f909ce289186}
+    version: 2.17.0
+    peerDependencies:
+      '@deepseek-ai/dsh-agent': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-llm': '>=0.1.0-rc.6'
+      '@deepseek-ai/dsh-skill-filesystem': '>=0.1.0-rc.6'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-agent':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-skill-filesystem':
+        optional: true
 
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
@@ -3079,6 +3097,8 @@ snapshots:
     dependencies:
       mime-types: 3.0.2
       negotiator: 1.1.0
+
+  aegis@https://codeload.github.com/GanyuanRan/Aegis/tar.gz/9c3b4c643d7ad3ea55de6da74220f909ce289186: {}
 
   agent-base@7.1.4: {}
 
