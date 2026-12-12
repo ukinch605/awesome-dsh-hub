@@ -29,6 +29,9 @@ importers:
       '@tianacloud/dsh-tiana':
         specifier: github:tianacloud/dsh-tiana
         version: https://codeload.github.com/tianacloud/dsh-tiana/tar.gz/532685170268ed7887f107071a3436f44781c5f2
+      '@uumit-ai/dsh-uumit-remote':
+        specifier: github:uumit-ai/dsh-uumit-remote
+        version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62
       '@wenbin_wb/dsh-bridge':
         specifier: github:wenbin-wb/dsh-bridge
         version: https://codeload.github.com/wenbin-wb/dsh-bridge/tar.gz/9c529f526b6fce4eb7a2ceb85ebb0b749f44f928
@@ -61,7 +64,7 @@ importers:
         version: https://codeload.github.com/Devin-AXIS/jev-dsh-decision/tar.gz/adc88caa9bf174d367e79a5f254c7936bcef088e
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
-        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e
       dsh-purge:
         specifier: github:ZXEB/dsh-purge
         version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/f979852c55d3eecfce7c7f359f3d2c84cc610f86
@@ -1035,6 +1038,11 @@ packages:
 
   '@upsetjs/venn.js@2.0.0':
     resolution: {integrity: sha512-WbBhLrooyePuQ1VZxrJjtLvTc4NVfpOyKx0sKqioq9bX1C1m7Jgykkn8gLrtwumBioXIqam8DLxp88Adbue6Hw==}
+
+  '@uumit-ai/dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62':
+    resolution: {gitHosted: true, integrity: sha512-i7t3yM6blOzxN3b8SdKfyTOiVFgrAHnKyvCyt+BhNObYWer+aZ1jR8BJgQUol4ucLUvjyRPVoTJRGGKXjjPDBw==, tarball: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62}
+    version: 0.1.0-beta.5
+    engines: {node: ^22.19.0 || >=24.0.0}
 
   '@vscode/markdown-it-katex@1.1.2':
     resolution: {integrity: sha512-+4IIv5PgrmhKvW/3LpkpkGg257OViEhXkOOgCyj5KMsjsOfnRXkni8XAuuF9Ui5p3B8WnUovlDXAQNb8RJ/RaQ==}
@@ -3896,6 +3904,8 @@ snapshots:
       d3-selection: 3.0.0
       d3-transition: 3.0.1(d3-selection@3.0.0)
 
+  '@uumit-ai/dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62': {}
+
   '@vscode/markdown-it-katex@1.1.2':
     dependencies:
       katex: 0.16.47
@@ -4400,7 +4410,7 @@ snapshots:
 
   dsh-jev-decision-model@https://codeload.github.com/Devin-AXIS/jev-dsh-decision/tar.gz/adc88caa9bf174d367e79a5f254c7936bcef088e: {}
 
-  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e(@deepseek-ai/schemastery@3.19.0):
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3

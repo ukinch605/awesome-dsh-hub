@@ -65,6 +65,9 @@ importers:
       dsh-turn-delete:
         specifier: github:hanshenmesen/dsh-turn-delete
         version: https://codeload.github.com/hanshenmesen/dsh-turn-delete/tar.gz/4716bcbdee27b110ceea9df21f027c6dfe5888b8
+      misakanet:
+        specifier: github:Ikalus1988/MisakaNet
+        version: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/54f2453b88c5131d67472e408551a56a4c46e4c7(@deepseek-ai/schemastery@3.18.5)
       my-app:
         specifier: github:theBigGavin/marketingdashboard
         version: https://codeload.github.com/theBigGavin/marketingdashboard/tar.gz/83d8bf9ccba211dc30210402d9d7f7a7f46473cc
@@ -822,6 +825,19 @@ packages:
 
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
+
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/54f2453b88c5131d67472e408551a56a4c46e4c7:
+    resolution: {gitHosted: true, integrity: sha512-p8dXQtmE6eUzcgmXUJ/i7M+Fo5tpH5ZY7IkQ5tvDsZU6tiW4Mp+RggqLyXVXsOa+ro7lZqWRUIUagki1LeP7eg==, tarball: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/54f2453b88c5131d67472e408551a56a4c46e4c7}
+    version: 3.28.0
+    engines: {node: '>=20.0.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.1.0-rc.8 <0.2.0 || >=0.1.5-rc.1 <0.2.0 || >=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0'
+      '@deepseek-ai/schemastery': '>=3.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -2036,6 +2052,10 @@ snapshots:
       mime-db: 1.54.0
 
   minimalistic-assert@1.0.1: {}
+
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/54f2453b88c5131d67472e408551a56a4c46e4c7(@deepseek-ai/schemastery@3.18.5):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   ms@2.1.3: {}
 

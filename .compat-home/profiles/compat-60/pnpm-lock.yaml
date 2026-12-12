@@ -59,6 +59,9 @@ importers:
       dsh-plugin-bridge:
         specifier: github:Totoro-qaq/dsh-plugin-bridge
         version: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241
       dsh-see-now:
         specifier: github:SAOS-3624/dsh-see-now
         version: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b
@@ -1077,6 +1080,14 @@ packages:
         optional: true
       react:
         optional: true
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241:
+    resolution: {gitHosted: true, integrity: sha512-Caortamb7TAeilYxVO8sRsgZljnVZP+kZDCsMzuBlkNBchYAIGYp4s3F9XZxenD22DPxQ73xEP9aXbJ691sVxg==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241}
+    version: 1.1.82
+    engines: {dsh: '>=0.2.0-rc.1 <0.4.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1'
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b:
     resolution: {gitHosted: true, integrity: sha512-add9e+6ZAG9A26WDrs7SAsEeo1uqCdtej3LN8VGA7WHG3oJWAeBxvHysvxfScncktxw6nNFJGiklsVOMCdzgfA==, tarball: https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b}
@@ -2463,6 +2474,8 @@ snapshots:
   dsh-plugin-bridge@https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241: {}
 
   dsh-see-now@https://codeload.github.com/SAOS-3624/dsh-see-now/tar.gz/029321e8285f829f9e333ad82022bf97a2f3326b: {}
 
