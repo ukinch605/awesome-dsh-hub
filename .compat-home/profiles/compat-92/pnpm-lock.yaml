@@ -56,6 +56,9 @@ importers:
       dsh-craft-anything:
         specifier: github:Fanqi89/dsh-craft-anything
         version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/639a6d06898fcfcaf3dbc524b75bc9923bd32f7b
       dsh-find-plugin:
         specifier: github:awesome-dsh-plugin/dsh-find-plugin
         version: https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412
@@ -1479,6 +1482,16 @@ packages:
       '@deepseek-ai/dsh-mcp-client':
         optional: true
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/639a6d06898fcfcaf3dbc524b75bc9923bd32f7b:
+    resolution: {gitHosted: true, integrity: sha512-4pWbtIdO7QORU+zB1T32rGbdj5P2ncJX/8Ryv8utd/GmPQfDYEPBw8MDgR9LhdmUSaHyGLSCSE0Fydgi2HuBAQ==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/639a6d06898fcfcaf3dbc524b75bc9923bd32f7b}
+    version: 0.9.22
+    engines: {dsh: '>=0.2.1-rc.1 <0.3.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
+
   dsh-find-plugin@https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412:
     resolution: {gitHosted: true, integrity: sha512-vjEZISg9BrL69FuQeT7M0g4x4uLPfthLzQcewAJTK/8D553mcyj5KFevPrS1JxRmqbCbt9ydFRO5MwE8aKlCsg==, tarball: https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412}
     version: 0.4.0
@@ -2431,6 +2444,10 @@ packages:
 
   undici@8.12.4:
     resolution: {integrity: sha512-8Mx+uNKKER2bA4AdtedkqRbwUCIJFr2nJckXRe5yrDqzePqwLP7VNcctN8/XdmDSbF7mS+jJKIszlL+vbam1VA==}
+    engines: {node: '>=22.19.0'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   universalify@2.0.1:
@@ -4191,6 +4208,11 @@ snapshots:
 
   dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/639a6d06898fcfcaf3dbc524b75bc9923bd32f7b:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.6.7
+
   dsh-find-plugin@https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/afce1cd43f98b8a8b02e4a35cd6a65d6444de412: {}
 
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6: {}
@@ -5283,6 +5305,8 @@ snapshots:
   undici@6.28.0: {}
 
   undici@8.12.4: {}
+
+  undici@8.14.1: {}
 
   universalify@2.0.1: {}
 

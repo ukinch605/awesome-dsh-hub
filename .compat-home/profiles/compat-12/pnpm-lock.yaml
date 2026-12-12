@@ -14,6 +14,9 @@ importers:
       '@huiliyi37/dsh-tianshu-tui':
         specifier: github:huiliyi37/dsh-tianshu-tui
         version: https://codeload.github.com/huiliyi37/dsh-tianshu-tui/tar.gz/7c7bf0accb2e476e03c2b42ac504ed364db8ce66
+      answer-me-with-html:
+        specifier: github:QingYunA/answer-me-with-html
+        version: https://codeload.github.com/QingYunA/answer-me-with-html/tar.gz/735ae1ae60beef1b8d148855d6c655fe75752293
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/00ce80208ea1178ac39116bf0843517a748e4dce
@@ -68,11 +71,20 @@ packages:
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
 
+  '@dagrejs/dagre@3.1.4':
+    resolution: {integrity: sha512-tW3fsvXxSteGpBHgT/hqPxBxTibPw409mH97S6LzXe+ddak2/RtPtYkYPo5gfvzBtnjxrZnoh8ft62zA3LDAZQ==}
+
+  '@dagrejs/graphlib@4.0.8':
+    resolution: {integrity: sha512-B3G85dH8UebW+r2leKKmYp+YwzJnjCqT1eqDq04BtAbRa5ULgCQuVfsqEQsw+s4dvC01QEw9PE2QX1g7KWDATQ==}
+
   '@deepseek-ai/cosmokit@1.8.3':
     resolution: {integrity: sha512-qBo+ronVM6Eu2WNVJXi8JcMiqZ19T9BRIpV+5qJUFPXjGH/Z0QKcQMC/IZJ7L394YTOtJgcovbk9qP0w2GsBXQ==}
 
   '@deepseek-ai/schemastery@3.18.2':
     resolution: {integrity: sha512-njDtZsznjYxok7KLLlHOPyuv2efdWVbSflAHgztSfbMsg+CVraEoRe2DjOCgClYv3ZCSm7WXoaUkbB/+RY7tWQ==}
+
+  '@fontsource/bangers@5.3.1':
+    resolution: {integrity: sha512-L1n8Io4bVm2JwEMvjq3wjlkR40faOhC1/LH7A/3aIKVG8+6j/ynoCKjIoWN8riIP2cHdi4oMZ0Z8nvMD/AWIkg==}
 
   '@huiliyi37/dsh-tianshu-tui@https://codeload.github.com/huiliyi37/dsh-tianshu-tui/tar.gz/7c7bf0accb2e476e03c2b42ac504ed364db8ce66':
     resolution: {gitHosted: true, integrity: sha512-+7He2Lk+AzNYUlZVrvEZhvLO79fyPkp6wOOkdu2ooLhAZtDlG7dOpHABeZcZ6OYxkMTnTjBVFRKqlJPw7890KQ==, tarball: https://codeload.github.com/huiliyi37/dsh-tianshu-tui/tar.gz/7c7bf0accb2e476e03c2b42ac504ed364db8ce66}
@@ -298,6 +310,12 @@ packages:
     resolution: {integrity: sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==}
     engines: {node: '>=12'}
 
+  answer-me-with-html@https://codeload.github.com/QingYunA/answer-me-with-html/tar.gz/735ae1ae60beef1b8d148855d6c655fe75752293:
+    resolution: {gitHosted: true, integrity: sha512-hoSVENApW0OFePbODwO9J0IXyCO9uvlZ/f+YCU5H3DrjccTuxF0EL/Fq7iJYaH/WK9Pdjb8uBcCajB4sgOodLQ==, tarball: https://codeload.github.com/QingYunA/answer-me-with-html/tar.gz/735ae1ae60beef1b8d148855d6c655fe75752293}
+    version: 0.6.4
+    engines: {node: '>=20'}
+    hasBin: true
+
   any-base@1.1.0:
     resolution: {integrity: sha512-uMgjozySS8adZZYePpaWs8cxB9/kdzmpX6SgJZ+wbz1K5eYk5QMYDVJaZKhxyIHUdnnJkfR7SVgStgH7LkGUyg==}
 
@@ -481,6 +499,11 @@ packages:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
 
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
+    engines: {node: '>= 20'}
+    hasBin: true
+
   mime@1.6.0:
     resolution: {integrity: sha512-x0Vn8spI+wuJ1O6S7gnbaQg8Pxh4NNHb7KSINmEWKiPE4RKOplvijn+NkmYmmRgP68mc70j2EbeTFRsrswaQeg==}
     engines: {node: '>=4'}
@@ -631,6 +654,10 @@ packages:
     resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
     engines: {node: '>=18'}
 
+  temml@0.14.1:
+    resolution: {integrity: sha512-g4mi74qfAvLPLxI6QRnIIxOVhy3q7cZPMrXFWyh0JOVM47yYWpz5zd7n+Sk+aPDEue/t9rvSnxSW7KKvYPJHRg==}
+    engines: {node: '>=18.13.0'}
+
   timm@1.7.1:
     resolution: {integrity: sha512-IjZc9KIotudix8bMaBW6QvMuq64BrJWFs1+4V0lXwWGQZwH+LnX87doAYhem4caOEusRP9/g6jVDQmZ8XOk1nw==}
 
@@ -747,12 +774,20 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
+  '@dagrejs/dagre@3.1.4':
+    dependencies:
+      '@dagrejs/graphlib': 4.0.8
+
+  '@dagrejs/graphlib@4.0.8': {}
+
   '@deepseek-ai/cosmokit@1.8.3': {}
 
   '@deepseek-ai/schemastery@3.18.2':
     dependencies:
       '@deepseek-ai/cosmokit': 1.8.3
       '@standard-schema/spec': 1.1.0
+
+  '@fontsource/bangers@5.3.1': {}
 
   '@huiliyi37/dsh-tianshu-tui@https://codeload.github.com/huiliyi37/dsh-tianshu-tui/tar.gz/7c7bf0accb2e476e03c2b42ac504ed364db8ce66':
     dependencies:
@@ -1033,6 +1068,13 @@ snapshots:
 
   ansi-styles@6.2.3: {}
 
+  answer-me-with-html@https://codeload.github.com/QingYunA/answer-me-with-html/tar.gz/735ae1ae60beef1b8d148855d6c655fe75752293:
+    dependencies:
+      '@dagrejs/dagre': 3.1.4
+      '@fontsource/bangers': 5.3.1
+      marked: 18.4.1
+      temml: 0.14.1
+
   any-base@1.1.0: {}
 
   base64-js@1.5.1: {}
@@ -1184,6 +1226,8 @@ snapshots:
     dependencies:
       p-locate: 4.1.0
 
+  marked@18.4.1: {}
+
   mime@1.6.0: {}
 
   min-document@2.19.2:
@@ -1325,6 +1369,8 @@ snapshots:
       minipass: 7.1.3
       minizlib: 3.1.0
       yallist: 5.0.0
+
+  temml@0.14.1: {}
 
   timm@1.7.1: {}
 

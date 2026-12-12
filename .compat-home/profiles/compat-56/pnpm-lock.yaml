@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@anionex/dsh-vision-toolkit':
         specifier: github:Anionex/dsh-vision-toolkit
-        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03
       '@anysearch/anysearch-dsh':
         specifier: github:anysearch-team/anysearch-dsh
         version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/d20ab97727b36b4341977e53d7c9b7d2e93d3d03
@@ -32,6 +32,9 @@ importers:
       '@zseven-w/dsh-openpencil':
         specifier: github:ZSeven-W/dsh-openpencil
         version: https://codeload.github.com/ZSeven-W/dsh-openpencil/tar.gz/56650083e8b1ea01c625b73a4a5c15b98ef53965
+      agy-staff:
+        specifier: github:keli-wen/agy-staff
+        version: https://codeload.github.com/keli-wen/agy-staff/tar.gz/add605357340e0686a10c2e1549e2ac462153268
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/c21351f709cade291122941e00de0accc620d7be
@@ -581,6 +584,11 @@ packages:
   agent-base@9.0.0:
     resolution: {integrity: sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==}
     engines: {node: '>= 20'}
+
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/add605357340e0686a10c2e1549e2ac462153268:
+    resolution: {gitHosted: true, integrity: sha512-k3L2b6I2Eo4fvT41Pn4eN0kOCzkaXbRmJ3dUSpdRnLg9EmOLJfQ0tztTfWX3bpSk4DuY04ertphQUc85mZXIxg==, tarball: https://codeload.github.com/keli-wen/agy-staff/tar.gz/add605357340e0686a10c2e1549e2ac462153268}
+    version: 0.9.3
+    engines: {opencode: '>=1.18.34 <2'}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -1368,7 +1376,7 @@ packages:
 
 snapshots:
 
-  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03(@deepseek-ai/schemastery@3.19.0)':
+  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03':
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       saxes: 6.0.0
@@ -1924,6 +1932,8 @@ snapshots:
   agent-base@7.1.4: {}
 
   agent-base@9.0.0: {}
+
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/add605357340e0686a10c2e1549e2ac462153268: {}
 
   ansi-regex@5.0.1: {}
 
