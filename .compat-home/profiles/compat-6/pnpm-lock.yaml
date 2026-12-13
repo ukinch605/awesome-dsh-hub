@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@anionex/dsh-vision-toolkit':
         specifier: github:Anionex/dsh-vision-toolkit
-        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a
       '@mnemon-dev/dsh-mnemon':
         specifier: github:mnemon-dev/mnemon
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/7313b9284d0d15689352cae9a2e563102b4d8e1d
@@ -20,6 +20,9 @@ importers:
       dsh-purge-community:
         specifier: github:kingcharleslzy-ai/dsh-purge
         version: https://codeload.github.com/kingcharleslzy-ai/dsh-purge/tar.gz/ea21076c7da065c7293840edf2b065bbfa5ad881
+      dsh-web:
+        specifier: github:zhu1090093659/dsh-web
+        version: https://codeload.github.com/zhu1090093659/dsh-web/tar.gz/415391922a34ff96746395ce6a5204f06c236931
       dsh-whale-widget:
         specifier: github:MeteorNOX/DeepSeek-Balance-Whale-Widget
         version: https://codeload.github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/tar.gz/4448c61db7d180c4c307aa3fa734db7c8507658d
@@ -60,15 +63,177 @@ packages:
       '@deepseek-ai/dsh-host-webserver':
         optional: true
 
+  '@deepseek-ai/cosmokit@1.10.0':
+    resolution: {integrity: sha512-VsMEVAWWunVrksLYkVQAsfi/HXRswXaxzW3uP2ChLbTE6KWWXC9TbLYab3mYH2Mjrt10eIpN/+8HjhK22FQ8EQ==}
+
   '@deepseek-ai/cosmokit@1.9.0':
     resolution: {integrity: sha512-5O1S53mZiJyZYcvxxD0Qv1EY7qFPSxbGyD8CbVK6gw7W9FvcXZj2YIX1ZkOqyQQ3Xt2rFkZDHJv0+V3Zmmp8CA==}
 
   '@deepseek-ai/schemastery@3.19.0':
     resolution: {integrity: sha512-bDXoYQa7ghAhmdYD5VPlzKxEzJV/aKkz5l4V5h1u06z8GAPN1ROewSjvR9WiXhpa52E9fng8lpH5QdCRIQgnyQ==}
 
+  '@deepseek-ai/schemastery@3.20.0':
+    resolution: {integrity: sha512-5jjK2uORfj3SK+mcoK+4gBCIDxuoL1mI3BQ5IDoAgRBQE98Znuxg6CBsyJAebuQY5iVbRfACFzggUg7qVW9B+Q==}
+
   '@isaacs/fs-minipass@4.0.1':
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
     engines: {node: '>=18.0.0'}
+
+  '@linxin666/dsh-agents@0.4.26':
+    resolution: {integrity: sha512-8Wi23zd1/bWxZqUE5ZWcYwWdff2uAAyVRxx0nqepDxr52a2E0XJsedCdt6fYIAqqZ8qc61IyLsjZTMJYpxtxVg==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-browser-view@0.4.26':
+    resolution: {integrity: sha512-cK2+QHsAYSQknYA8jRMnz1YnIVHO8AnjJixVKQwd5cK5m+WWsuP0Bf0/Lw8/nD3r56/jHULpYiIIkJ919fI+rA==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@linxin666/dsh-client-ui-community-plugins@0.4.26':
+    resolution: {integrity: sha512-zW6/T131CLyANGYihROsDj4uPv/K8cu4/fj6odHhMsHu5PtkYnjLWT+bjC9SbGUDvlcOPxb3ckAfvFawY4RhpQ==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-diagrams@0.4.26':
+    resolution: {integrity: sha512-qB1J9qv0LpdfShksIXf8IlcgEI7YGsW2O4cF+BLPvNG0zT6kd55aWR/XSYu+mpWqloc8gwssvBW9/aRPwRAxUg==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-market@0.4.26':
+    resolution: {integrity: sha512-ORhysDPGoOiSR0IdY4tMKnjlQlYQYmCVjIdPiCcFWLFBXuQpTUu9pJlzHZLSJJJmYF3gIJQHNcOqw0FrKRaiIA==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-plugin-manager@0.4.26':
+    resolution: {integrity: sha512-7aW6/J9iRlP0wP+dOwpDkh6Y3sYZvKNuBsRIXhjhNBBetdquTG9sreXaMmx91rJ0fojEyU5YBqbo5ciyOXlAaA==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-preset-center@0.4.26':
+    resolution: {integrity: sha512-tY/xpn6owXHhQf3+d2tvwk4NwK+vbBcFijh38w6UDcNOx2+cG6dAjxPwktGO+aW8rT0hVBK4QkJMO/97ePRVYg==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-skill-explorer@0.4.26':
+    resolution: {integrity: sha512-0ogCPJdeXCaHvNwv6jHKNCnOpYq4iUaSlGknfy3UiORoj00+uNw+nCO0itptKllpEUExoeDGvJNMbZJzzbBurA==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-skin-center@0.4.26':
+    resolution: {integrity: sha512-3DplpYp7AaDvwjejBHuaVH8hHuLw55l7L5MFU5fLvDWm5HaN5hlFH31Z/em8oLrNxF8ANFVhjJhUS5yEpws5jA==}
+    engines: {node: '>=24.9.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^18.2.0 || ^19.3.1
+
+  '@linxin666/dsh-client-ui-task-board-github@0.4.26':
+    resolution: {integrity: sha512-PjB2QpFuPnAIDhzQ3S9K+Ns7LqhrSgIwon2L0sWEL1EqhsbWyaXkHc20wYlQ9KYvkn9ovdDdOX7KSEnNe+wmfA==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-task-board-ssh@0.4.26':
+    resolution: {integrity: sha512-F6SP5FfEE6p+9+wKCDKLynVa6sBufFOjXM9lJ/FpYF+Ryh3i1CFdx7c76TFH8uU1Kk4276XXs/UQWm4Kfenfow==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-task-board-team@0.4.26':
+    resolution: {integrity: sha512-9p9gaJoCD3Y8CweNpOKD27cV1ltyjMwWfjXQwpjiPnzi5lg8tYpiUFG+U4cIfF0VSuMRCrd9aoLQsVwU+blJ7g==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-task-board@0.4.26':
+    resolution: {integrity: sha512-NPXCSl3a8RyMgpiTDnjwfbVED0gGuLSPKaYa+j579yxmuSYi9Bx1nG+s+yDwkmhaANyAHYO9ar9Jz9tYBbFsPQ==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-client-ui-web-ui-settings@0.4.26':
+    resolution: {integrity: sha512-Y+yNgEicYmg24zLx9/vTQ3pkk2O6aQewVD6t2B8IRGAypHlseBdtXkVHYhcHMo4D+xLZad3bSQhGtn9zjlFt1A==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-i18n@0.4.26':
+    resolution: {integrity: sha512-ey9m9JqoKqr2b/tsIlSUP3PXdlXkX7ZE+SZUyPgBqy79avqNs06hrZQvLg68dinmhS+PS/lRpGgRBEjlHNdfHw==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+
+  '@linxin666/dsh-liangshen@0.4.26':
+    resolution: {integrity: sha512-iLxAGG+QQ/F4OBQfPn+QhtXotA0HTdTTSCtpn9pbqmlceoHB6gBL8UPM/FjB0BgfPbtZ00HoozxoLZ8YvaRILw==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+
+  '@linxin666/dsh-pet@0.4.26':
+    resolution: {integrity: sha512-R77scIv3yqRRGikQyVID84Gmy3fHa0W4xolUB60+b/OVt17rRjIT++FPMGO/UnL6GibO68M6SRAaawagTm5vtQ==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@linxin666/dsh-remote-bridge@0.4.26':
+    resolution: {integrity: sha512-wS0qcsZbf0BjGK8VpcC24FEz2ef/7n9VoMFByZa1jcj3q9NCZLIBE4mDyjkdbFiTiGfkWD0jwH8xBblWpILbaA==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@linxin666/dsh-session-archive@0.4.26':
+    resolution: {integrity: sha512-dU2doXw33jo5A4FDdXsDf4hgsI2kVNa4hfObgP7lx9+Vh3Mjk8qpDawDvpz+dt1cOltL/bGMMmKgmwkW7Hh6/w==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-ssh@0.4.26':
+    resolution: {integrity: sha512-URx6AljW/0pbbjCk8pKpjQuYxDjbIBGlxWQPAZQoO6JpLvSjPKVkft8EemfVLxAcTv4G0fDv390K8QQVJ8cXrw==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@linxin666/dsh-task-board-remote@0.4.26':
+    resolution: {integrity: sha512-QeziU9+8PJklZTD9iPm1OwXYJzgdfCbwQi3rv98u73Lkag70PH6ZbYZWSZrDZtA5hp7v70r1vRM7vYzpV1Hk+w==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+
+  '@linxin666/dsh-usage@0.4.26':
+    resolution: {integrity: sha512-bWiWqMZg84VHG7yhcM2ZjI9opu7zT/OFNIC2IciVTLvofqcoB1mCbg/g23uylCYaZMZ1BkktZr1xddPalhJsAQ==}
+    engines: {node: ^24.22.3 || >=26.13.1}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+      react: ^19.3.1
+
+  '@linxin666/dsh-web-all@0.4.26':
+    resolution: {integrity: sha512-O4fbhw9ZK4s7GyQjBEa9x9wWQjz/hqbj36hghsnrZIxizLMOFdmRs3iJdYmbqkAM/Id0+5y7L1TsnaN+fjtXOw==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
+
+  '@linxin666/dsh-win-bash@0.4.26':
+    resolution: {integrity: sha512-If/QtQuibJp3I/MHGI0dazLA2ioVcoXh4Wa9+tAGBWDpf6n+vDN7SoBUfsqV1Qr99yV+ad+AY2uGyY9bIB0oLg==}
+    peerDependencies:
+      '@deepseek-ai/dsh': '>=0.3.0-rc.1'
 
   '@mnemon-dev/dsh-mnemon@https://codeload.github.com/mnemon-dev/mnemon/tar.gz/7313b9284d0d15689352cae9a2e563102b4d8e1d':
     resolution: {gitHosted: true, integrity: sha512-7fWnjmkiSK+D/WNwYpzll8OpbJs6U3CVxBNbiaW4tDKTK8aReyrPGbcI6/v/3hK5/AvkKDlX1bCNVmZmEJPDUg==, tarball: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/7313b9284d0d15689352cae9a2e563102b4d8e1d}
@@ -155,12 +320,128 @@ packages:
       react:
         optional: true
 
+  '@napi-rs/keyring-darwin-arm64@2.1.2':
+    resolution: {integrity: sha512-vsInUWUzWS6/WzR/TFNwmdtmwKWjnnR8TOpvZ/pjjxDAkJB/waz37PWzp2b8AFcw1aCcq2aQ7k2vvbLQy8pTrw==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [darwin]
+
+  '@napi-rs/keyring-darwin-x64@2.1.2':
+    resolution: {integrity: sha512-wQihYroaQ3r++R6u5c9Gj0TCw1l1F53LCb5aLOXfVvT4DsnDnpe7p7VGYo4/33bLe0iqVevtAj+ET3yKCtOlJQ==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [darwin]
+
+  '@napi-rs/keyring-freebsd-x64@2.1.2':
+    resolution: {integrity: sha512-Ve5ha7MbJsq+4TYyXYiTy4IeZOnYxkBB05uH2+nIrEKBkHmyfHttF814EfWAfoJa63KqBhYRXdYJo0o1WVL2sg==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@napi-rs/keyring-linux-arm-gnueabihf@2.1.2':
+    resolution: {integrity: sha512-zxijTnVnTApEyJMjgnLdVQL1g1DAudku/5brrWNDRWj4J0q0nFhUZEtzUA+nY2FvgDjl4s+2YCZYXSTH4TFMUg==}
+    engines: {node: '>= 10'}
+    cpu: [arm]
+    os: [linux]
+
+  '@napi-rs/keyring-linux-arm64-gnu@2.1.2':
+    resolution: {integrity: sha512-PM+SAcl/yGzgGbeeCsKrnlG4T5DBIDjmDqtKm5an1bJz0o0gwSzR3BMiXf04JenkcqascZpdcIReoEvLj0cvCw==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@napi-rs/keyring-linux-arm64-musl@2.1.2':
+    resolution: {integrity: sha512-+ERS9oyInPCALN957cViBDbYJc724/Q+rZ8ZAz4rOHj4B4v0VR4OAWThdYZgZqD54sZVV0MdyX24qva97hYoAQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  '@napi-rs/keyring-linux-riscv64-gnu@2.1.2':
+    resolution: {integrity: sha512-pGADtqeT3U1SaFZGjkVsmZVjeNOQx0fr77S+NWszXjZboyaUOLlGKgqG6ssAWzcwxv8uPhKc9Ij17ujNZhSqLw==}
+    engines: {node: '>= 10'}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@napi-rs/keyring-linux-x64-gnu@2.1.2':
+    resolution: {integrity: sha512-Fj5TmTnl2oriuCT5DDEYlhgxYes20uGfgOg10LK9PyPVsI8/PQ1m8I4rq/4A5hkrMtY7wvFb70YmX/yPHDYWvQ==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@napi-rs/keyring-linux-x64-musl@2.1.2':
+    resolution: {integrity: sha512-C+KhAeU6x2A43FV3dOmMvUraJb8zsC9VZfsunjZ1cgtuAb208TALaUuAY0jThOphXqhyhBJOs2xTCQhOrRkJIw==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  '@napi-rs/keyring-win32-arm64-msvc@2.1.2':
+    resolution: {integrity: sha512-kBq80ZZfjXoa5wHG9kgAVhYYjaPOLgHh5ngt7r1ftwFXPXDPXKH7oM2r2j2Q64cs0pVtmodVtn5Q9e6xCwzQUQ==}
+    engines: {node: '>= 10'}
+    cpu: [arm64]
+    os: [win32]
+
+  '@napi-rs/keyring-win32-ia32-msvc@2.1.2':
+    resolution: {integrity: sha512-bhgKvVbWlZ6iR/tmvb2ht6/o0OzarUX9W7hjg+G+eVdGjR1prwtQ9lYo5ZESdn/+zyF1MIFvHkOCGja9YqDcww==}
+    engines: {node: '>= 10'}
+    cpu: [ia32]
+    os: [win32]
+
+  '@napi-rs/keyring-win32-x64-msvc@2.1.2':
+    resolution: {integrity: sha512-yQtFdfuwqM0ezKlYO6r2n44in2LGzd4MC679Ddhvojip3t1hn+q/4I+gJU+cIJQVd5FAZSKNrK4tGfew3UTpAQ==}
+    engines: {node: '>= 10'}
+    cpu: [x64]
+    os: [win32]
+
+  '@napi-rs/keyring@2.1.2':
+    resolution: {integrity: sha512-9i1SR6tYeQ3o1beLeVMxhN6Fq513m9TZlTs+46+4JgvSNkaFoW9S4WrpV5MjzE+0CzVoC+dZ4RfZDIgW6+afnQ==}
+    engines: {node: '>= 10'}
+
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
+
+  '@xterm/addon-fit@0.11.0':
+    resolution: {integrity: sha512-jYcgT6xtVYhnhgxh3QgYDnnNMYTcf8ElbxxFzX0IZo+vabQqSPAjC3c1wJrKB5E19VwQei89QCiZZP86DCPF7g==}
+
+  '@xterm/xterm@6.0.0':
+    resolution: {integrity: sha512-TQwDdQGtwwDt+2cgKDLn0IRaSxYu1tSUjgKarSDkUM0ZNiSRXFpjxEsvc/Zgc5kq5omJ+V0a8/kIM2WD3sMOYg==}
+
+  asn1@0.2.6:
+    resolution: {integrity: sha512-ix/FxPn0MDjeyJ7i/yoHGFt/EX6LyNbxSEhPPXODPL+KB0VPk86UYfL0lMdy+KCnv+fmvIzySwaK5COwqVbWTQ==}
+
+  bcrypt-pbkdf@1.0.2:
+    resolution: {integrity: sha512-qeFIXtP4MSoi6NLqO12WfqARWWuCKi2Rn/9hJLEmtB5yTNr9DqFWkJRCf2qShWzPeAMRnOgCrq0sg/KLv5ES9w==}
+
+  buildcheck@0.0.7:
+    resolution: {integrity: sha512-lHblz4ahamxpTmnsk+MNTRWsjYKv965MwOrSJyeD588rR3Jcu7swE+0wN5F+PbL5cjgu/9ObkhfzEPuofEMwLA==}
+    engines: {node: '>=10.0.0'}
 
   chownr@3.0.0:
     resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
     engines: {node: '>=18'}
+
+  cloudflared@0.7.3:
+    resolution: {integrity: sha512-dR4QMS4PbD287QqOV/vAoE1BcQCXphLOVrN9vjNUgkLrPDA5qxn9Dz0VId0P7/Czj4Mxu3hoLgbrVx5OtOWr5Q==}
+    hasBin: true
+
+  clsx@2.1.1:
+    resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
+    engines: {node: '>=6'}
+
+  cosmokit@1.8.1:
+    resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
+
+  cpu-features@0.0.10:
+    resolution: {integrity: sha512-9IkYqtX3YHPCzoVg1Py+o9057a3i0fp7S530UWokCSaFVTc7CwXPRiOjRjBQQ18ZCNafx78YfnG+HALxtVmOGA==}
+    engines: {node: '>=10.0.0'}
+
+  detect-libc@2.1.2:
+    resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
+    engines: {node: '>=8'}
 
   dsh-mnemon-provider-byterover@0.5.7:
     resolution: {integrity: sha512-HSo1NbmLLh8PqWaVvsqbqh6Ay0uFmafq1ukCeAsdJ/IuzjUSu5cuKmKdlsoOD8vBhXCwzmnb96UgEb3cZUod0A==}
@@ -326,12 +607,90 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
 
+  dsh-web@https://codeload.github.com/zhu1090093659/dsh-web/tar.gz/415391922a34ff96746395ce6a5204f06c236931:
+    resolution: {gitHosted: true, integrity: sha512-YaxpW5Sov+aKLlecdVlcWsHfi6fOaJKNV+NFdx4LluAUCjq0Gr6uBrrjwViT5+qkeRAPJp2p2V82aLv8xCqONA==, tarball: https://codeload.github.com/zhu1090093659/dsh-web/tar.gz/415391922a34ff96746395ce6a5204f06c236931}
+    version: 0.4.26
+
   dsh-whale-widget@https://codeload.github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/tar.gz/4448c61db7d180c4c307aa3fa734db7c8507658d:
     resolution: {gitHosted: true, integrity: sha512-PDXHIDTEBImDJb+g4/V1xL790nG7nEvtnTja7pzbGdMXfITh1f/jIkt+Rl/XoGwIuywAkyMjrO15K6gdMHw50Q==, tarball: https://codeload.github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/tar.gz/4448c61db7d180c4c307aa3fa734db7c8507658d}
     version: 0.2.10
 
   fflate@0.8.3:
     resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
+
+  lightningcss-android-arm64@1.33.0:
+    resolution: {integrity: sha512-gEpRTalKdosp4Bb8qWtc2iOgE5SeIHlpS1up9bFq2wAyYhl1UdTObYiHe98zEM9SQvSoqQZ1IQD0JNpg3Ml5pg==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm64]
+    os: [android]
+
+  lightningcss-darwin-arm64@1.33.0:
+    resolution: {integrity: sha512-Sciaz8eenNTKn9b3t7+xr0ipTp9YxKQY4npwQ3mrRuL0BAVHBLyZxofhaKBAVtzmtRZ/zTyo0/to4B1uWG/Djg==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm64]
+    os: [darwin]
+
+  lightningcss-darwin-x64@1.33.0:
+    resolution: {integrity: sha512-Z5UPAxzrjlWNNyGy6i65cJzzvgJ5D3T6wMvs+gWpY9d7qRhANrxqAp6LhxIgZhWEw18RfJTGcRxjuLIBr+m8XQ==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [x64]
+    os: [darwin]
+
+  lightningcss-freebsd-x64@1.33.0:
+    resolution: {integrity: sha512-QQM/Ti/hQajJwCY+RiWuCZ9sdtI/XQk7nDK5vC8kkdwixezOlDgvDx7+RT+QjK6FcFT4MpsuoBnHIo/O3StRRg==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [x64]
+    os: [freebsd]
+
+  lightningcss-linux-arm-gnueabihf@1.33.0:
+    resolution: {integrity: sha512-N7FVBe6iS24MlM6R/4RBTxGhQheZGs7tiQ9U32UtF75NzP5Q7xWPRqLBCKxlRQRk3rY1jCIPLzx7WzOhuUIRLQ==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm]
+    os: [linux]
+
+  lightningcss-linux-arm64-gnu@1.33.0:
+    resolution: {integrity: sha512-j2v/itmy4HlNxlc6voKXYgBqNi0Ng2LShg4z7GufpEgs05P+2suBVyi9I6YHq5uoVFx9ETin3eCEhLVyXGQnKg==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  lightningcss-linux-arm64-musl@1.33.0:
+    resolution: {integrity: sha512-yiO5ROMuYQgXbC60yjZU5CYSFZGKXL0HFATXt9mHJn1+zW55oCtMI9NfcVhYLMFDL7gV7oBPon/EmMMGg2OvtQ==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  lightningcss-linux-x64-gnu@1.33.0:
+    resolution: {integrity: sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  lightningcss-linux-x64-musl@1.33.0:
+    resolution: {integrity: sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  lightningcss-win32-arm64-msvc@1.33.0:
+    resolution: {integrity: sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [arm64]
+    os: [win32]
+
+  lightningcss-win32-x64-msvc@1.33.0:
+    resolution: {integrity: sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA==}
+    engines: {node: '>= 12.0.0'}
+    cpu: [x64]
+    os: [win32]
+
+  lightningcss@1.33.0:
+    resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
+    engines: {node: '>= 12.0.0'}
 
   markdown-to-jsx@7.7.17:
     resolution: {integrity: sha512-7mG/1feQ0TX5I7YyMZVDgCC/y2I3CiEhIRQIhyov9nGBP5eoVrOXXHuL5ZP8GRfxVZKRiXWJgwXkb9It+nQZfQ==}
@@ -342,6 +701,11 @@ packages:
       react:
         optional: true
 
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
+    engines: {node: '>= 20'}
+    hasBin: true
+
   minipass@7.1.3:
     resolution: {integrity: sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A==}
     engines: {node: '>=16 || 14 >=14.17'}
@@ -350,9 +714,32 @@ packages:
     resolution: {integrity: sha512-KZxYo1BUkWD2TVFLr0MQoM8vUUigWD3LlD83a/75BqC+4qE0Hb1Vo5v1FgcfaNXvfXzr+5EhQ6ing/CaBijTlw==}
     engines: {node: '>= 18'}
 
+  nan@2.30.0:
+    resolution: {integrity: sha512-P5mokDkSvCGBz6mZDD/2l+w9QoICRXdCyZ9ONGmTePr40oihJg3Kpn0YU3twKd6PJnwSlLBWNQeOT6yWEV2c4A==}
+
+  qrcode.react@4.2.0:
+    resolution: {integrity: sha512-QpgqWi8rD9DsS9EP3z7BT+5lY5SFhsqGjpgW5DY/i3mK4M9DTBNz3ErMi8BWYEfI3L0d8GIbGmcdFAS1uIRGjA==}
+    peerDependencies:
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+
+  safer-buffer@2.1.2:
+    resolution: {integrity: sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==}
+
   saxes@6.0.0:
     resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
     engines: {node: '>=v12.22.7'}
+
+  schemastery@3.18.0:
+    resolution: {integrity: sha512-Jw2uxjoyyqc/yeurmChUEc/jbi8GsrdXV/KmqRUDZXJAXAmrJiPsz8vKa17l/VckyzljHZ9oGaul443CQiXxtA==}
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  ssh2@1.17.0:
+    resolution: {integrity: sha512-wPldCk3asibAjQ/kziWQQt1Wh3PgDFpC0XpwclzKcdT1vql6KeYxf5LIt4nlFkUeR8WuphYMKqUA56X4rjbfgQ==}
+    engines: {node: '>=10.16.0'}
 
   tar@7.5.22:
     resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
@@ -362,9 +749,24 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-5NARUodWPF3OmvsYE4a/1MpYGtrH5xZDF64ZqKnqBPnORkeEyBEndEC9JQwaWdsXm8nAAet9RubLPjV87rE6yA==, tarball: https://codeload.github.com/superdesigndev/treg/tar.gz/772c78463abd1b954878cf285da9f5b5b66f7f69}
     version: 0.27.0
 
+  tweetnacl@0.14.5:
+    resolution: {integrity: sha512-KXXFFdAbFXY4geFIwoyNK+f5Z1b7swfXABfL7HXCmoIWMKU3dmS26672A4EeQtDzLKy7SXmfBu51JolvEKwtGA==}
+
   undici@8.10.0:
     resolution: {integrity: sha512-HvltHd7avK13QIw/oLe4qoOLyoVSoafqJ2jYOrtMRBkbYT31eiBQ8O0ehRKZiEZCMEyLFQNIADpgCWC5fALvYQ==}
     engines: {node: '>=22.19.0'}
+
+  ws@8.23.2:
+    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
 
   xmlchars@2.2.0:
     resolution: {integrity: sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==}
@@ -383,13 +785,15 @@ packages:
 
 snapshots:
 
-  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a(@deepseek-ai/schemastery@3.19.0)':
+  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/49dd4caf259e3751f5c668817ac972487081690a':
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       saxes: 6.0.0
       tar: 7.5.22
       undici: 8.10.0
       zod: 4.4.3
+
+  '@deepseek-ai/cosmokit@1.10.0': {}
 
   '@deepseek-ai/cosmokit@1.9.0': {}
 
@@ -398,9 +802,145 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.9.0
       '@standard-schema/spec': 1.1.0
 
+  '@deepseek-ai/schemastery@3.20.0':
+    dependencies:
+      '@deepseek-ai/cosmokit': 1.10.0
+      '@standard-schema/spec': 1.1.0
+
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
       minipass: 7.1.3
+
+  '@linxin666/dsh-agents@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-client-ui-browser-view@0.4.26':
+    dependencies:
+      ws: 8.23.2
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@linxin666/dsh-client-ui-community-plugins@0.4.26':
+    dependencies:
+      schemastery: 3.18.0
+
+  '@linxin666/dsh-client-ui-diagrams@0.4.26': {}
+
+  '@linxin666/dsh-client-ui-market@0.4.26':
+    dependencies:
+      schemastery: 3.18.0
+
+  '@linxin666/dsh-client-ui-plugin-manager@0.4.26':
+    dependencies:
+      semver: 7.8.6
+      yaml: 2.9.1
+
+  '@linxin666/dsh-client-ui-preset-center@0.4.26':
+    dependencies:
+      schemastery: 3.18.0
+
+  '@linxin666/dsh-client-ui-skill-explorer@0.4.26': {}
+
+  '@linxin666/dsh-client-ui-skin-center@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+      lightningcss: 1.33.0
+
+  '@linxin666/dsh-client-ui-task-board-github@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-client-ui-task-board-ssh@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-client-ui-task-board-team@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-client-ui-task-board@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+      marked: 18.4.1
+
+  '@linxin666/dsh-client-ui-web-ui-settings@0.4.26':
+    dependencies:
+      schemastery: 3.18.0
+      yaml: 2.9.1
+
+  '@linxin666/dsh-i18n@0.4.26': {}
+
+  '@linxin666/dsh-liangshen@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-pet@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+      clsx: 2.1.1
+
+  '@linxin666/dsh-remote-bridge@0.4.26':
+    dependencies:
+      cloudflared: 0.7.3
+      qrcode.react: 4.2.0
+      yaml: 2.9.1
+
+  '@linxin666/dsh-session-archive@0.4.26':
+    dependencies:
+      schemastery: 3.18.0
+
+  '@linxin666/dsh-ssh@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+      '@napi-rs/keyring': 2.1.2
+      '@xterm/addon-fit': 0.11.0
+      '@xterm/xterm': 6.0.0
+      ssh2: 1.17.0
+      ws: 8.23.2
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  '@linxin666/dsh-task-board-remote@0.4.26': {}
+
+  '@linxin666/dsh-usage@0.4.26':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.0
+
+  '@linxin666/dsh-web-all@0.4.26':
+    dependencies:
+      '@linxin666/dsh-agents': 0.4.26
+      '@linxin666/dsh-client-ui-browser-view': 0.4.26
+      '@linxin666/dsh-client-ui-community-plugins': 0.4.26
+      '@linxin666/dsh-client-ui-diagrams': 0.4.26
+      '@linxin666/dsh-client-ui-market': 0.4.26
+      '@linxin666/dsh-client-ui-plugin-manager': 0.4.26
+      '@linxin666/dsh-client-ui-preset-center': 0.4.26
+      '@linxin666/dsh-client-ui-skill-explorer': 0.4.26
+      '@linxin666/dsh-client-ui-skin-center': 0.4.26
+      '@linxin666/dsh-client-ui-task-board': 0.4.26
+      '@linxin666/dsh-client-ui-task-board-github': 0.4.26
+      '@linxin666/dsh-client-ui-task-board-ssh': 0.4.26
+      '@linxin666/dsh-client-ui-task-board-team': 0.4.26
+      '@linxin666/dsh-client-ui-web-ui-settings': 0.4.26
+      '@linxin666/dsh-i18n': 0.4.26
+      '@linxin666/dsh-liangshen': 0.4.26
+      '@linxin666/dsh-pet': 0.4.26
+      '@linxin666/dsh-remote-bridge': 0.4.26
+      '@linxin666/dsh-session-archive': 0.4.26
+      '@linxin666/dsh-ssh': 0.4.26
+      '@linxin666/dsh-task-board-remote': 0.4.26
+      '@linxin666/dsh-usage': 0.4.26
+      '@linxin666/dsh-win-bash': 0.4.26
+    transitivePeerDependencies:
+      - bufferutil
+      - react
+      - react-dom
+      - utf-8-validate
+
+  '@linxin666/dsh-win-bash@0.4.26': {}
 
   '@mnemon-dev/dsh-mnemon@https://codeload.github.com/mnemon-dev/mnemon/tar.gz/7313b9284d0d15689352cae9a2e563102b4d8e1d':
     dependencies:
@@ -416,9 +956,89 @@ snapshots:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
+  '@napi-rs/keyring-darwin-arm64@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-darwin-x64@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-freebsd-x64@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-arm-gnueabihf@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-arm64-gnu@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-arm64-musl@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-riscv64-gnu@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-x64-gnu@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-linux-x64-musl@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-win32-arm64-msvc@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-win32-ia32-msvc@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring-win32-x64-msvc@2.1.2':
+    optional: true
+
+  '@napi-rs/keyring@2.1.2':
+    optionalDependencies:
+      '@napi-rs/keyring-darwin-arm64': 2.1.2
+      '@napi-rs/keyring-darwin-x64': 2.1.2
+      '@napi-rs/keyring-freebsd-x64': 2.1.2
+      '@napi-rs/keyring-linux-arm-gnueabihf': 2.1.2
+      '@napi-rs/keyring-linux-arm64-gnu': 2.1.2
+      '@napi-rs/keyring-linux-arm64-musl': 2.1.2
+      '@napi-rs/keyring-linux-riscv64-gnu': 2.1.2
+      '@napi-rs/keyring-linux-x64-gnu': 2.1.2
+      '@napi-rs/keyring-linux-x64-musl': 2.1.2
+      '@napi-rs/keyring-win32-arm64-msvc': 2.1.2
+      '@napi-rs/keyring-win32-ia32-msvc': 2.1.2
+      '@napi-rs/keyring-win32-x64-msvc': 2.1.2
+
   '@standard-schema/spec@1.1.0': {}
 
+  '@xterm/addon-fit@0.11.0': {}
+
+  '@xterm/xterm@6.0.0': {}
+
+  asn1@0.2.6:
+    dependencies:
+      safer-buffer: 2.1.2
+
+  bcrypt-pbkdf@1.0.2:
+    dependencies:
+      tweetnacl: 0.14.5
+
+  buildcheck@0.0.7:
+    optional: true
+
   chownr@3.0.0: {}
+
+  cloudflared@0.7.3: {}
+
+  clsx@2.1.1: {}
+
+  cosmokit@1.8.1: {}
+
+  cpu-features@0.0.10:
+    dependencies:
+      buildcheck: 0.0.7
+      nan: 2.30.0
+    optional: true
+
+  detect-libc@2.1.2: {}
 
   dsh-mnemon-provider-byterover@0.5.7(dsh-mnemon-source-memory-spaces@0.5.27(dsh-mnemon@0.5.44)):
     dependencies:
@@ -528,11 +1148,72 @@ snapshots:
     dependencies:
       yaml: 2.9.1
 
+  dsh-web@https://codeload.github.com/zhu1090093659/dsh-web/tar.gz/415391922a34ff96746395ce6a5204f06c236931:
+    dependencies:
+      '@linxin666/dsh-web-all': 0.4.26
+    transitivePeerDependencies:
+      - '@deepseek-ai/dsh'
+      - bufferutil
+      - react
+      - react-dom
+      - utf-8-validate
+
   dsh-whale-widget@https://codeload.github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget/tar.gz/4448c61db7d180c4c307aa3fa734db7c8507658d: {}
 
   fflate@0.8.3: {}
 
+  lightningcss-android-arm64@1.33.0:
+    optional: true
+
+  lightningcss-darwin-arm64@1.33.0:
+    optional: true
+
+  lightningcss-darwin-x64@1.33.0:
+    optional: true
+
+  lightningcss-freebsd-x64@1.33.0:
+    optional: true
+
+  lightningcss-linux-arm-gnueabihf@1.33.0:
+    optional: true
+
+  lightningcss-linux-arm64-gnu@1.33.0:
+    optional: true
+
+  lightningcss-linux-arm64-musl@1.33.0:
+    optional: true
+
+  lightningcss-linux-x64-gnu@1.33.0:
+    optional: true
+
+  lightningcss-linux-x64-musl@1.33.0:
+    optional: true
+
+  lightningcss-win32-arm64-msvc@1.33.0:
+    optional: true
+
+  lightningcss-win32-x64-msvc@1.33.0:
+    optional: true
+
+  lightningcss@1.33.0:
+    dependencies:
+      detect-libc: 2.1.2
+    optionalDependencies:
+      lightningcss-android-arm64: 1.33.0
+      lightningcss-darwin-arm64: 1.33.0
+      lightningcss-darwin-x64: 1.33.0
+      lightningcss-freebsd-x64: 1.33.0
+      lightningcss-linux-arm-gnueabihf: 1.33.0
+      lightningcss-linux-arm64-gnu: 1.33.0
+      lightningcss-linux-arm64-musl: 1.33.0
+      lightningcss-linux-x64-gnu: 1.33.0
+      lightningcss-linux-x64-musl: 1.33.0
+      lightningcss-win32-arm64-msvc: 1.33.0
+      lightningcss-win32-x64-msvc: 1.33.0
+
   markdown-to-jsx@7.7.17: {}
+
+  marked@18.4.1: {}
 
   minipass@7.1.3: {}
 
@@ -540,9 +1221,31 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
+  nan@2.30.0:
+    optional: true
+
+  qrcode.react@4.2.0: {}
+
+  safer-buffer@2.1.2: {}
+
   saxes@6.0.0:
     dependencies:
       xmlchars: 2.2.0
+
+  schemastery@3.18.0:
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      cosmokit: 1.8.1
+
+  semver@7.8.6: {}
+
+  ssh2@1.17.0:
+    dependencies:
+      asn1: 0.2.6
+      bcrypt-pbkdf: 1.0.2
+    optionalDependencies:
+      cpu-features: 0.0.10
+      nan: 2.30.0
 
   tar@7.5.22:
     dependencies:
@@ -554,7 +1257,11 @@ snapshots:
 
   treg-dsh@https://codeload.github.com/superdesigndev/treg/tar.gz/772c78463abd1b954878cf285da9f5b5b66f7f69: {}
 
+  tweetnacl@0.14.5: {}
+
   undici@8.10.0: {}
+
+  ws@8.23.2: {}
 
   xmlchars@2.2.0: {}
 

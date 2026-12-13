@@ -50,6 +50,9 @@ importers:
       dsh-damage-pulse:
         specifier: github:wssfk12138/dsh-damage-pulse
         version: https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/b1b6f57b20dfec28cecc7612fd47ae445e0f4ef3
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/c6a81b947f683b3b14c2d3c9c6e7ce2fbe28e758
       dsh-ego-browser:
         specifier: github:Fisfzy/dsh-ego-browser
         version: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80
@@ -64,7 +67,7 @@ importers:
         version: https://codeload.github.com/SnowCrescenter-tech/dsh-milestone/tar.gz/3bdd8d1327f30b64a1119aeb62c752ef1e12c713
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
-        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/9dac71e0adbdfd28c1751e7706592ab6d9d25a85(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/9dac71e0adbdfd28c1751e7706592ab6d9d25a85
       dsh-plugin:
         specifier: github:dshplugin/dsh-plugin-hub
         version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/1be54dbfc7af1e1d35cb43ac69eae88d444caab7
@@ -1368,6 +1371,16 @@ packages:
       react: ^18.2.0
       zod: ^4.4.3
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/c6a81b947f683b3b14c2d3c9c6e7ce2fbe28e758:
+    resolution: {gitHosted: true, integrity: sha512-BK2/1Jrcax9MIMUuzwHxkIUT3pIbvZwhAAiHSMMtw3AWPWld35+/FpL8eE0+DHlDNGo5Sj1qC5PkcdAvqRgEEA==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/c6a81b947f683b3b14c2d3c9c6e7ce2fbe28e758}
+    version: 0.10.5
+    engines: {dsh: '>=0.2.1-rc.1 <0.3.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
+
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
     resolution: {gitHosted: true, integrity: sha512-9NSqTMKTfvZcmZ1vdRC9t0gmksJkKuWYhoIfiVe5Gc9X8PrqLuwTWDUDqC73JPpqv4D5Pll7jAwJvqQ5dn1Gdw==, tarball: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80}
     version: 0.15.1
@@ -2442,6 +2455,10 @@ packages:
 
   undici@8.12.3:
     resolution: {integrity: sha512-+fdndUTwBP86cVjihTp21hZHo7d6oj1c/47XPA3lL8mM0XHs+C4EkcjmgRsFnFk2f/UONGDy9ItBItmXsLOQHw==}
+    engines: {node: '>=22.19.0'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   unicorn-magic@0.3.0:
@@ -3803,6 +3820,11 @@ snapshots:
       quickjs-emscripten: 0.31.0
       zod: 4.6.7
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/c6a81b947f683b3b14c2d3c9c6e7ce2fbe28e758:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.6.7
+
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
@@ -3831,7 +3853,7 @@ snapshots:
     transitivePeerDependencies:
       - '@deepseek-ai/dsh-scope'
 
-  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/9dac71e0adbdfd28c1751e7706592ab6d9d25a85(@deepseek-ai/schemastery@3.19.0):
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/9dac71e0adbdfd28c1751e7706592ab6d9d25a85:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       bonjour-service: 1.4.4
@@ -4891,6 +4913,8 @@ snapshots:
   undici@7.30.2: {}
 
   undici@8.12.3: {}
+
+  undici@8.14.1: {}
 
   unicorn-magic@0.3.0: {}
 

@@ -41,6 +41,9 @@ importers:
       dsh-craft-anything:
         specifier: github:Fanqi89/dsh-craft-anything
         version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
+      dsh-fish-memory:
+        specifier: github:Yuuyuko-uu/dsh-fish-memory
+        version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e
       dsh-marktext:
         specifier: github:Roland0511/dsh-marktext
         version: https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/328ae10a1fd8c0a5001d2f05e5456328ed7bdf74
@@ -1305,6 +1308,19 @@ packages:
       '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-mcp-client':
+        optional: true
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e:
+    resolution: {gitHosted: true, integrity: sha512-FzHVNf6zU3f6k0KxaV3OAgz4ufZvDxWhl6Fa1x7/dq+9yGA0P5wGdpL5i+NQ+BEmNJoxcyh7hTKVZMWhosBA9Q==, tarball: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e}
+    version: 1.6.9
+    engines: {dsh: '>=0.2.1-rc.2', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-llm': '*'
+      '@deepseek-ai/dsh-tools': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-tools':
         optional: true
 
   dsh-marktext@https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/328ae10a1fd8c0a5001d2f05e5456328ed7bdf74:
@@ -3363,6 +3379,8 @@ snapshots:
       react: 18.3.1
 
   dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e: {}
 
   dsh-marktext@https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/328ae10a1fd8c0a5001d2f05e5456328ed7bdf74: {}
 
