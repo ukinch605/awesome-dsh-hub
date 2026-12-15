@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@anysearch/anysearch-dsh':
+        specifier: github:anysearch-team/anysearch-dsh
+        version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/fc8c3cbabdf352b01b1faedb2d1780f2b479ccf9
       '@leon___/dsh-client-liang-intensity-skin':
         specifier: github:kingOfSoySauce/dsh-liang-skin
         version: https://codeload.github.com/kingOfSoySauce/dsh-liang-skin/tar.gz/f6c90d173c67112217a5adecea71d14d8bc9063d
@@ -85,6 +88,19 @@ importers:
         version: https://codeload.github.com/d-dev0101/open-sea-skin/tar.gz/5a969094a275768f88703776f44d3d9dd7f4c765
 
 packages:
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/fc8c3cbabdf352b01b1faedb2d1780f2b479ccf9':
+    resolution: {gitHosted: true, integrity: sha512-E//ZC2ruS3Hq0lfe6li55GrAjfzN+HP7fO5NsJxVrt2vy5H8Eu6ViJHfMZq4s88bPj2BTwE85jgm3E2T+Nb1jw==, tarball: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/fc8c3cbabdf352b01b1faedb2d1780f2b479ccf9}
+    version: 0.1.9
+    engines: {node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '*'
+      '@deepseek-ai/dsh-credentials': '*'
+      '@deepseek-ai/dsh-system-prompt': '*'
+      '@deepseek-ai/dsh-tool-web': '*'
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/dsh-typert-protocol': '*'
+      '@deepseek-ai/dsh-web': '*'
 
   '@deepseek-ai/cosmokit@1.8.6':
     resolution: {integrity: sha512-ZSD/fN52L498LBIOYwjIOlaLv5veY6ZEwI2yzvZUKQtctn0QAPqu8tKdJ+OF5+Tv6NBq1U+wJWH+QI6OGy5EvQ==}
@@ -1717,6 +1733,10 @@ packages:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/fc8c3cbabdf352b01b1faedb2d1780f2b479ccf9':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   '@deepseek-ai/cosmokit@1.8.6': {}
 

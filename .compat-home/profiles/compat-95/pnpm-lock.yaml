@@ -79,7 +79,7 @@ importers:
         version: https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/f8ebb6de2272edb7ebc4c542a93389bd106e72fb
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
-        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e
       dsh-purge:
         specifier: github:ZXEB/dsh-purge
         version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/b5de843d20b5e61c0e0cfbd2aaf4fefefeb419ae
@@ -92,6 +92,9 @@ importers:
       huashu-excel:
         specifier: github:alchaincyf/huashu-excel
         version: https://codeload.github.com/alchaincyf/huashu-excel/tar.gz/edd634185d1f09f299af8b59128fbe85f89d126a
+      misakanet:
+        specifier: github:Ikalus1988/MisakaNet
+        version: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/33a21a559981852f0a8a9b9350439a4c10e8f05f(@deepseek-ai/schemastery@3.18.5)
       open-sea-skin:
         specifier: github:d-dev0101/open-sea-skin
         version: https://codeload.github.com/d-dev0101/open-sea-skin/tar.gz/d111bce1a7bec63ae4696cc1e81476924c96304c
@@ -1074,6 +1077,19 @@ packages:
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
 
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/33a21a559981852f0a8a9b9350439a4c10e8f05f:
+    resolution: {gitHosted: true, integrity: sha512-OQPSqmYw2lj2xqjtBftI3WyHhI9/TRJFw3lFbjT9ys9KmFEcGV/HKw2jZUwkbrQYUXLdVYsqkPBzbwQoXWz4Jg==, tarball: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/33a21a559981852f0a8a9b9350439a4c10e8f05f}
+    version: 3.29.0
+    engines: {node: '>=20.0.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.1.0-rc.8 <0.2.0 || >=0.1.5-rc.1 <0.2.0 || >=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0'
+      '@deepseek-ai/schemastery': '>=3.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -1883,7 +1899,7 @@ snapshots:
 
   dsh-marktext@https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/f8ebb6de2272edb7ebc4c542a93389bd106e72fb: {}
 
-  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5):
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       zod: 4.4.3
@@ -2099,6 +2115,10 @@ snapshots:
   mdurl@2.1.0: {}
 
   minimalistic-assert@1.0.1: {}
+
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/33a21a559981852f0a8a9b9350439a4c10e8f05f(@deepseek-ai/schemastery@3.18.5):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   ms@2.1.3: {}
 

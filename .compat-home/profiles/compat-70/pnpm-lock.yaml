@@ -20,6 +20,9 @@ importers:
       '@michengai/dsh-skills-manager':
         specifier: github:MichengAI/dsh-skills-manager
         version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/ad17971746023a3daa5e7ffef4ba8ba263e58833
+      '@nagi-ovo/dsh-ads':
+        specifier: github:Nagi-ovo/dsh-ads
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.18.5)(react@19.3.1)
       '@tencent-connect/dsh-qqbot':
         specifier: github:tencent-connect/dsh-qqbot
         version: https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/bd3040b0dc1d06f73d41de8c580f3b0611f3bdef
@@ -188,6 +191,15 @@ packages:
     peerDependenciesMeta:
       '@cfworker/json-schema':
         optional: true
+
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c':
+    resolution: {gitHosted: true, integrity: sha512-r6gtLv8CN4Z12Y8XzC7ty57f5nsHgvdnFHWjIUObARqv2gFYY3Ul/o//3ZpnjelRrVbXyiFzAtDzC7HNwmQbCA==, tarball: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c}
+    version: 0.1.7
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || ^4.2.0-0
+      '@deepseek-ai/dsh-client-locale': ^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0 || ^0.3.0-0
+      '@deepseek-ai/schemastery': ^3.18.1 || ^3.20.0-0
+      react: ^18.2.0 || ^19.0.0
 
   '@roamhq/wrtc-darwin-arm64@0.10.0':
     resolution: {integrity: sha512-vFdi79jWuPHcnUcnuOjTvyKtmY/RI2xRQo9Y6RsIjIlYePN/7LTy00c+Ivrz4prYAPbp0oHscl7PDV64VUqGTQ==}
@@ -1310,6 +1322,11 @@ snapshots:
       zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
+
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.18.5)(react@19.3.1)':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      react: 19.3.1
 
   '@roamhq/wrtc-darwin-arm64@0.10.0':
     optional: true

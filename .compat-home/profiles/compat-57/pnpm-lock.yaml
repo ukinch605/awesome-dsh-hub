@@ -56,6 +56,9 @@ importers:
       dsh-plugin-marketplace:
         specifier: github:bradeGithub/DSH-Plugins-Marketplace
         version: https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/1e72ce48c01b01149c0c65d4b07df6057e386700
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241
       dsh-purge-safe:
         specifier: github:CallMeGuLab/dsh-purge-safe
         version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/29bf73a962891cc2c543077572ebd70078897d69
@@ -638,6 +641,14 @@ packages:
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241:
+    resolution: {gitHosted: true, integrity: sha512-Caortamb7TAeilYxVO8sRsgZljnVZP+kZDCsMzuBlkNBchYAIGYp4s3F9XZxenD22DPxQ73xEP9aXbJ691sVxg==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241}
+    version: 1.1.82
+    engines: {dsh: '>=0.2.0-rc.1 <0.4.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1'
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -1562,6 +1573,8 @@ snapshots:
   dsh-plugin-marketplace@https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/1e72ce48c01b01149c0c65d4b07df6057e386700: {}
 
   dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/29bf73a962891cc2c543077572ebd70078897d69: {}
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241: {}
 
   emoji-regex@8.0.0: {}
 

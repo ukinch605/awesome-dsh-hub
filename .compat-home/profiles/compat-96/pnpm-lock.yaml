@@ -35,6 +35,9 @@ importers:
       '@wenbin_wb/dsh-bridge':
         specifier: github:wenbin-wb/dsh-bridge
         version: https://codeload.github.com/wenbin-wb/dsh-bridge/tar.gz/9c529f526b6fce4eb7a2ceb85ebb0b749f44f928
+      '@xqpsec/dsh-jailbreak':
+        specifier: github:xqpsec/dsh-jailbreak
+        version: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/3b467981f7320c2300e18a7218ccd05e2808c278
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26(react-dom@19.3.1(react@19.3.1))
@@ -1057,6 +1060,12 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-llm':
         optional: true
+
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/3b467981f7320c2300e18a7218ccd05e2808c278':
+    resolution: {gitHosted: true, integrity: sha512-6KZIpoh8jei0rxjqjsfb46V1QcySurCbDXXdXW24LhnwbprVoT3knGU09Tmw/z0ogWJCW7v8JImTxevH6+2kpQ==, tarball: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/3b467981f7320c2300e18a7218ccd05e2808c278}
+    version: 2.1.1
+    engines: {node: '>=20'}
+    hasBin: true
 
   '@xterm/addon-fit@0.10.0':
     resolution: {integrity: sha512-UFYkDm4HUahf2lnEyHvio51TNGiLK66mqP2JoATy7hRZeXaGMRDr00JiSF7m63vR5WKATF605yEggJKsw0JpMQ==}
@@ -3919,6 +3928,8 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
+
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/3b467981f7320c2300e18a7218ccd05e2808c278': {}
 
   '@xterm/addon-fit@0.10.0(@xterm/xterm@5.5.0)':
     dependencies:

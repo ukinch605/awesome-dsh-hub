@@ -34,7 +34,7 @@ importers:
         version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
-        version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26(react-dom@19.3.1(react@19.3.1))
+        version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
       argo-search:
         specifier: github:taxueseek/argo
         version: https://codeload.github.com/taxueseek/argo/tar.gz/cfb71297e5d1cd16880f2c59e3b6f5234a8df30f
@@ -59,6 +59,9 @@ importers:
       dsh-models-config-plugin:
         specifier: github:MarvekG/deepseek-harness-model-config
         version: https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a
+      dsh-plugin-project-mode:
+        specifier: github:Burns1028/moa-plus
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5)
       dsh-skill-mcp-panel:
         specifier: github:Fishquito7/dsh-skill-mcp-panel
         version: https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/bfa97a97c05bd7232942ab45ae4a7e58cee768a1
@@ -609,6 +612,67 @@ packages:
   dsh-models-config-plugin@https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a:
     resolution: {gitHosted: true, integrity: sha512-ni62A+8jLvvqXnK6cC3+4HUsVCUTqriL7s/GKNEa4qSNmkDdq6YQ8vktemXtO88j/3+kn6XzWSen3uz14r0DXQ==, tarball: https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a}
     version: 0.1.0
+
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e:
+    resolution: {gitHosted: true, integrity: sha512-Qf/tTYtyzSmV3ogK8f38mnYQ1UjYE41KhGNDCdYZAvkEWPsiIo9LvCTdpzp/gPPyJbfUhZ0nTHERS8YRF7/yrQ==, tarball: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e}
+    version: 0.3.4
+    engines: {node: '>=24.9.0'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.5
+      '@deepseek-ai/dsh-agent': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-agent-preset-registry': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-gateway': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-remote-access': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-session-controller': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-workspace-controller': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-connection': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-locale': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-chat': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-primitives': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-renderer': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-session': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-tool': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-workspace': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-fs': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-jobs': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-llm': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-sandbox-policy': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-scope': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session-projection': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session-query': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-shell': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-storage': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-storage-domain': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-subagent': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-subprocess': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-system-prompt': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tool-executor-native': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tool-present': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tools': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-typert-protocol': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-working-directory': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/schemastery': ^3.18.5
+      react: ^18.2.0
+      react-dom: ^18.2.0
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-agent-preset-registry':
+        optional: true
+      '@deepseek-ai/dsh-api-remote-access':
+        optional: true
+      '@deepseek-ai/dsh-api-session-controller':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-tool':
+        optional: true
+      '@deepseek-ai/dsh-sandbox-policy':
+        optional: true
+      '@deepseek-ai/dsh-tool-executor-native':
+        optional: true
 
   dsh-skill-mcp-panel@https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/bfa97a97c05bd7232942ab45ae4a7e58cee768a1:
     resolution: {gitHosted: true, integrity: sha512-xqN/Ygpn3fOp64Jfq+iACaNcBFTiyjX5ydDr05CSNGRqSggl5MdxLUGq7wcswgzV51PwoAgctqGbzb+JCNZYhA==, tarball: https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/bfa97a97c05bd7232942ab45ae4a7e58cee768a1}
@@ -1606,9 +1670,9 @@ snapshots:
 
   '@uumit-ai/dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62': {}
 
-  '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26(react-dom@19.3.1(react@19.3.1))':
+  '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26':
     dependencies:
-      serve-sim: 0.1.49(react-dom@19.3.1(react@19.3.1))
+      serve-sim: 0.1.49
     transitivePeerDependencies:
       - '@types/react'
       - bufferutil
@@ -1829,6 +1893,11 @@ snapshots:
     optional: true
 
   dsh-models-config-plugin@https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a: {}
+
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      zod: 4.4.3
 
   dsh-skill-mcp-panel@https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/bfa97a97c05bd7232942ab45ae4a7e58cee768a1:
     dependencies:
@@ -2312,10 +2381,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  serve-sim@0.1.49(react-dom@19.3.1(react@19.3.1)):
+  serve-sim@0.1.49:
     dependencies:
       inspect-webkit: 0.0.5
-      sonner: 2.0.8(react-dom@19.3.1(react@19.3.1))
+      sonner: 2.0.8
       ws: 8.23.0
     transitivePeerDependencies:
       - '@types/react'
@@ -2376,9 +2445,7 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
-  sonner@2.0.8(react-dom@19.3.1(react@19.3.1)):
-    dependencies:
-      react-dom: 19.3.1(react@19.3.1)
+  sonner@2.0.8: {}
 
   space-separated-tokens@2.0.2: {}
 

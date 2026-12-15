@@ -34,10 +34,13 @@ importers:
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524(react@18.3.1)
       dsh-codex-subscription:
         specifier: github:WSL043/dsh-codex-subscription
-        version: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/04bc02840e8fc118d3fc905082a976a5cd6a1413(@deepseek-ai/schemastery@3.18.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/04bc02840e8fc118d3fc905082a976a5cd6a1413(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       dsh-find-plugin:
         specifier: github:awesome-dsh-plugin/dsh-find-plugin
         version: https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/e7a27eb01606e6deccdaacccb8e0cfd992c0bcdc
+      dsh-plugin:
+        specifier: github:dshplugin/dsh-plugin-hub
+        version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/e26376aeecc7f2114eef774e25eb9b4e031b1ce8
       dsh-plugin-genui:
         specifier: github:pengyue-polaron/deepseek-harness-genui
         version: https://codeload.github.com/pengyue-polaron/deepseek-harness-genui/tar.gz/666076819ab2eae0f6f06980e99c013f89fb6b9f(immer@10.1.1)(use-sync-external-store@1.2.0(react@18.3.1))
@@ -714,6 +717,16 @@ packages:
       '@deepseek-ai/dsh-settings':
         optional: true
       '@deepseek-ai/dsh-system-prompt':
+        optional: true
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/e26376aeecc7f2114eef774e25eb9b4e031b1ce8:
+    resolution: {gitHosted: true, integrity: sha512-wjzbgss8BgfqYmPk46uu9H8dfkP3lta8e/eGCkSDn1sGTRqUkM4e1FeXq9bz4VOSsk+zLIHm80QgVaeppS0SMw==, tarball: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/e26376aeecc7f2114eef774e25eb9b4e031b1ce8}
+    version: 2.4.5
+    engines: {node: '>=22.6'}
+    peerDependencies:
+      '@deepseek-ai/cordis': 4.0.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
         optional: true
 
   dsh-skill-mcp-panel@https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/5fa5d87c68ad34337e073f82dc50767ed690eb27:
@@ -1807,7 +1820,7 @@ snapshots:
     optionalDependencies:
       react: 18.3.1
 
-  dsh-codex-subscription@https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/04bc02840e8fc118d3fc905082a976a5cd6a1413(@deepseek-ai/schemastery@3.18.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  dsh-codex-subscription@https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/04bc02840e8fc118d3fc905082a976a5cd6a1413(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@deepseek-ai/schemastery': 3.18.2
       https-proxy-agent: 7.0.6
@@ -1856,6 +1869,8 @@ snapshots:
       - '@types/react'
       - immer
       - use-sync-external-store
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/e26376aeecc7f2114eef774e25eb9b4e031b1ce8: {}
 
   dsh-skill-mcp-panel@https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/5fa5d87c68ad34337e073f82dc50767ed690eb27:
     dependencies:

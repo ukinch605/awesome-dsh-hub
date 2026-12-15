@@ -56,6 +56,9 @@ importers:
       dsh-meme:
         specifier: github:yyh-001/dsh-meme
         version: https://codeload.github.com/yyh-001/dsh-meme/tar.gz/205061ebb7c08e3ce2f879c6ab690fca03a780a6(@types/node@26.6.6)
+      dsh-mobile-plugin:
+        specifier: github:WNLUO/dsh-mobile-plugin
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/8950511173d619fa65cf8a2b699fd7db9d4e065a(@deepseek-ai/schemastery@3.18.5)
       dsh-plugin-bridge:
         specifier: github:Totoro-qaq/dsh-plugin-bridge
         version: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f
@@ -411,6 +414,9 @@ packages:
   '@jitl/quickjs-wasmfile-release-sync@0.31.0':
     resolution: {integrity: sha512-hYduecOByj9AsAfsJhZh5nA6exokmuFC8cls39+lYmTCGY51bgjJJJwReEu7Ff7vBWaQCL6TeDdVlnp2WYz0jw==}
 
+  '@leichtgewicht/ip-codec@2.0.5':
+    resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67':
     resolution: {gitHosted: true, integrity: sha512-jKiKEoI/PLqxzIvXTNZLHQLRqwRdbhp2olGCyerkC07jraJ1Tl4F5I80jgubZVtyYMdIWbFcrrX/io4HuTB5Hg==, tarball: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67}
     version: 0.81.0
@@ -683,6 +689,9 @@ packages:
   bignumber.js@9.3.1:
     resolution: {integrity: sha512-Ko0uX15oIUS7wJ3Rb30Fs6SkVbLmPBAKdlm7q9+ak9bbIeFf0MwuBsQV6z7+X768/cHsfg+WlysDWJcmthjsjQ==}
 
+  bonjour-service@1.4.4:
+    resolution: {integrity: sha512-jCZcVv7eoc4QesRscwEZtSROBen+6LpKAmBIsQYQrsAeVHLyMXWX/t6eIV5KiRZYNUBl8eVqImEEMQ8L5+c/Kw==}
+
   bowser@2.15.0:
     resolution: {integrity: sha512-xic6KSZglg/I4ymp45fdM4GWfYpBK79Fxd/TOvJktlaPgQqqDxvmGwOPZl2V0dyeS3Lj5c180bLhXF43iyAjZQ==}
 
@@ -757,6 +766,10 @@ packages:
 
   dijkstrajs@1.0.3:
     resolution: {integrity: sha512-qiSlmBq9+BCdCA/L46dw8Uy93mloxsPSbwnm5yrKn2vMPiy8KyAskTF6zuV/j5BMsmOGZDPs7KjU+mjb670kfA==}
+
+  dns-packet@5.6.1:
+    resolution: {integrity: sha512-l4gcSouhcgIKRvyy99RNVOgxXiicE+2jZoNmaNmZ6JXiGajBOJAesk1OBlJuM5k2c+eudGdLxDqXuPCKIj6kpw==}
+    engines: {node: '>=6'}
 
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     resolution: {gitHosted: true, integrity: sha512-aXpz1DsFOgd4cUEIeWyTubH9wORj8b/ruLaefeynSwO+M5sp4JOg/RrFj2qya9nKex3jFMdTWVGueZyhpfKDXA==, tarball: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524}
@@ -1037,6 +1050,73 @@ packages:
       '@deepseek-ai/dsh-app-boot':
         optional: true
 
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/8950511173d619fa65cf8a2b699fd7db9d4e065a:
+    resolution: {gitHosted: true, integrity: sha512-Zxfml47iz9aBYtwRbub2q7bW7G5+qOA3gbSWMMvbx3XAnvqpYP0W+T93Ya5E8IgrVMI2Rs0i5pE90Fxy5NmY3g==, tarball: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/8950511173d619fa65cf8a2b699fd7db9d4e065a}
+    version: 0.5.187
+    engines: {dsh: '>=0.2.0-0 || ^0.3.0-alpha.1'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1 || >=4.0.1-rc.1 <4.0.2-0 || >=4.0.5-alpha.1 <4.0.6-0 || >=4.0.6-alpha.1 <4.0.7-0 || >=4.2.0-alpha.1 <4.2.1-0'
+      '@deepseek-ai/dsh-client-locale': ^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1
+      '@deepseek-ai/dsh-settings': ^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1
+      '@deepseek-ai/dsh-tools': ^0.1.1-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1 || ^0.2.3-alpha.1 || ^0.3.0-alpha.1
+      '@deepseek-ai/schemastery': '>=3.18.1 || >=3.18.1-rc.1 <3.18.2-0 || >=3.18.5-alpha.1 <3.18.6-0 || >=3.18.6-alpha.1 <3.18.7-0 || >=3.20.0-alpha.1 <3.20.1-0'
+
+  dsh-mobile-shell-darwin-arm64@0.1.3:
+    resolution: {integrity: sha512-6EveL9lgm2vveVvLkntCP40xsg6Lkr21u9qxNbHNzu4mTAuscoIY/ifVnkoOL3m3NrS/g8NtYixFtkn7Bwa+zw==}
+    cpu: [arm64]
+    os: [darwin]
+
+  dsh-mobile-shell-darwin-x64@0.1.3:
+    resolution: {integrity: sha512-kYWLX7v5R/SX2ZYbnRnznIUFBLrU0uddzLidKIBYmJNIr3whRY0eMW9q1imkhlG2GbrsoLL3KGozVTOHhAthqQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  dsh-mobile-shell-linux-arm64@0.1.3:
+    resolution: {integrity: sha512-aZaKEJTJ1jd3pJWK8+GEuvVUVeRWWoeuKUa1QPTRaloaVfnC4Kx9bCWQdEvDYVvINvHb5wxc4+hi8dFTwQuyHQ==}
+    cpu: [arm64]
+    os: [linux]
+
+  dsh-mobile-shell-linux-x64@0.1.3:
+    resolution: {integrity: sha512-3pwl2jx/pqvtu+Y/TCTsTRdlAp8ZL0Xl9yTz67sxpmY75S7HCGCHgICf9LN4qHKElVBpcOH+5XYaqLCSwRf1jA==}
+    cpu: [x64]
+    os: [linux]
+
+  dsh-mobile-shell-win32-x64@0.1.3:
+    resolution: {integrity: sha512-4TU+O7thr12JJ+Ij70kVTS5j28xgy9g9zcwSBNwj5o75IRLa6/hpjS3KY+93i1xVBmJgYD/y7hW4yQXlLO2qkw==}
+    cpu: [x64]
+    os: [win32]
+
+  dsh-mobile-tailcat-darwin-arm64@1.1.12:
+    resolution: {integrity: sha512-bZpfAf1ZsfgZJ/IXVdqoVbvwxZvqg3lX3mZ+wPz/zXOeJp8dHjwMOBRdd6+OFCOWGpcVaq9k7G4LQpw/GwxoFQ==}
+    cpu: [arm64]
+    os: [darwin]
+
+  dsh-mobile-tailcat-darwin-x64@1.1.12:
+    resolution: {integrity: sha512-Wu3Pn17EuNB/zAjrxSsHnoHBg6GlGkKjKwGSVqZBPF9qN48mgz9TTjbnemGCM+A2Xq3aq9i2oza5rw7URTEijQ==}
+    cpu: [x64]
+    os: [darwin]
+
+  dsh-mobile-tailcat-linux-arm64@1.1.12:
+    resolution: {integrity: sha512-o2KdN43CDAL5UY5rJ5yDOkTVFchavFOVTST6/X0UkAPr5NrWsCz/nNJReABEaSkPwiV5Yy5qskRSL31vMugvrg==}
+    cpu: [arm64]
+    os: [linux]
+
+  dsh-mobile-tailcat-linux-x64@1.1.12:
+    resolution: {integrity: sha512-wjzfYAYfC3D/Vy4YoaMJJ/BIjGMwm2Emdwys62AW/wBvHGpvHeVo5511g/NTq5NVcG7QmDlFWJqwA5PTWsxyIA==}
+    cpu: [x64]
+    os: [linux]
+
+  dsh-mobile-tailcat-win32-arm64@1.1.12:
+    resolution: {integrity: sha512-W30eROrhz+Qky2KIZwduuacFkbkUJRvQ9c20av6mhCLJcCEomZW14MIdFLbsmMdN++Rx2DrQoq/srlTux+EVqA==}
+    cpu: [arm64]
+    os: [win32]
+
+  dsh-mobile-tailcat-win32-x64@1.1.12:
+    resolution: {integrity: sha512-AnaBduDJoz9ptf4QCKxi2TiWdfJilu8xeSV+D00tsjVO7ANS6MurA6WO6ffE0eXc2sUkTDoAahjFd33bAIlNVw==}
+    cpu: [x64]
+    os: [win32]
+
   dsh-plugin-bridge@https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f:
     resolution: {gitHosted: true, integrity: sha512-K3BU4ATx8puo8bFGkTijoFIK+btQMiBvA6qCFUY56fHIMMUv6eX832Ti12GimSqGzvKFMVnh3RKNiigXAq/UZg==, tarball: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f}
     version: 0.5.2
@@ -1146,6 +1226,9 @@ packages:
     resolution: {integrity: sha512-GDhU9ntwuKyGXdZBUgTIe+vXnWj0fppUEtMDL0+idd5Sta8TGpHssn/eusA9mrPr9qNDym6SxAYZjNvCn/9RBg==}
     engines: {node: '>= 10.17.0'}
     hasBin: true
+
+  fast-deep-equal@3.1.3:
+    resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
   fast-fifo@1.3.2:
     resolution: {integrity: sha512-/d9sfos4yxzpwkDkuN7k2SqFKtYNmCTzgfEpz82x34IM9/zc8KGxQoXg1liNC/izpRM/MBdt44Nmx41ZWqk+FQ==}
@@ -1273,6 +1356,10 @@ packages:
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
+
+  multicast-dns@7.2.5:
+    resolution: {integrity: sha512-2eznPJP8z2BFLX50tf0LuODrpINqP1RVIm/CObbTcBRITQgmC/TjcREF1NeTBzIcR5XO/ukWo+YHOjBbFwIupg==}
+    hasBin: true
 
   netmask@2.1.1:
     resolution: {integrity: sha512-eonl3sLUha+S1GzTPxychyhnUzKyeQkZ7jLjKrBagJgPla13F+uQ71HgpFefyHgqrjEbCPkDArxYsjY8/+gLKA==}
@@ -1501,6 +1588,9 @@ packages:
   text-decoder@1.2.7:
     resolution: {integrity: sha512-vlLytXkeP4xvEq2otHeJfSQIRyWxo/oZGEbXrtEEF9Hnmrdly59sUbzZ/QgyWuLYHctCHxFF4tRQZNQ9k60ExQ==}
 
+  thunky@1.1.0:
+    resolution: {integrity: sha512-eHY7nBftgThBqOyHGVN+l8gF0BucP09fMo0oO/Lb0w1OF80dJv+lDVpXG60WMQvkcxAkNybKsrEIE3ZtKGmPrA==}
+
   ts-algebra@2.0.0:
     resolution: {integrity: sha512-FPAhNPFMrkwz76P7cdjdmiShwMynZYN6SgOujD1urY4oNm80Ou9oMdmbR45LotcKOXoy7wSmHkRFE6Mxbrhefw==}
 
@@ -1570,6 +1660,18 @@ packages:
 
   ws@8.22.1:
     resolution: {integrity: sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -2009,6 +2111,8 @@ snapshots:
     dependencies:
       '@jitl/quickjs-ffi-types': 0.31.0
 
+  '@leichtgewicht/ip-codec@2.0.5': {}
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(zod@4.6.7)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -2266,6 +2370,11 @@ snapshots:
 
   bignumber.js@9.3.1: {}
 
+  bonjour-service@1.4.4:
+    dependencies:
+      fast-deep-equal: 3.1.3
+      multicast-dns: 7.2.5
+
   bowser@2.15.0: {}
 
   buffer-crc32@0.2.13: {}
@@ -2322,6 +2431,10 @@ snapshots:
   devtools-protocol@0.0.1608973: {}
 
   dijkstrajs@1.0.3: {}
+
+  dns-packet@5.6.1:
+    dependencies:
+      '@leichtgewicht/ip-codec': 2.0.5
 
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     dependencies:
@@ -2471,6 +2584,61 @@ snapshots:
       yaml: 2.9.1
       zod: 4.6.7
 
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/8950511173d619fa65cf8a2b699fd7db9d4e065a(@deepseek-ai/schemastery@3.18.5):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      bonjour-service: 1.4.4
+      qrcode: 1.5.4
+      ws: 8.23.1
+    optionalDependencies:
+      dsh-mobile-shell-darwin-arm64: 0.1.3
+      dsh-mobile-shell-darwin-x64: 0.1.3
+      dsh-mobile-shell-linux-arm64: 0.1.3
+      dsh-mobile-shell-linux-x64: 0.1.3
+      dsh-mobile-shell-win32-x64: 0.1.3
+      dsh-mobile-tailcat-darwin-arm64: 1.1.12
+      dsh-mobile-tailcat-darwin-x64: 1.1.12
+      dsh-mobile-tailcat-linux-arm64: 1.1.12
+      dsh-mobile-tailcat-linux-x64: 1.1.12
+      dsh-mobile-tailcat-win32-arm64: 1.1.12
+      dsh-mobile-tailcat-win32-x64: 1.1.12
+    transitivePeerDependencies:
+      - bufferutil
+      - utf-8-validate
+
+  dsh-mobile-shell-darwin-arm64@0.1.3:
+    optional: true
+
+  dsh-mobile-shell-darwin-x64@0.1.3:
+    optional: true
+
+  dsh-mobile-shell-linux-arm64@0.1.3:
+    optional: true
+
+  dsh-mobile-shell-linux-x64@0.1.3:
+    optional: true
+
+  dsh-mobile-shell-win32-x64@0.1.3:
+    optional: true
+
+  dsh-mobile-tailcat-darwin-arm64@1.1.12:
+    optional: true
+
+  dsh-mobile-tailcat-darwin-x64@1.1.12:
+    optional: true
+
+  dsh-mobile-tailcat-linux-arm64@1.1.12:
+    optional: true
+
+  dsh-mobile-tailcat-linux-x64@1.1.12:
+    optional: true
+
+  dsh-mobile-tailcat-win32-arm64@1.1.12:
+    optional: true
+
+  dsh-mobile-tailcat-win32-x64@1.1.12:
+    optional: true
+
   dsh-plugin-bridge@https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -2524,6 +2692,8 @@ snapshots:
       '@types/yauzl': 2.10.3
     transitivePeerDependencies:
       - supports-color
+
+  fast-deep-equal@3.1.3: {}
 
   fast-fifo@1.3.2: {}
 
@@ -2676,6 +2846,11 @@ snapshots:
   mitt@3.0.1: {}
 
   ms@2.1.3: {}
+
+  multicast-dns@7.2.5:
+    dependencies:
+      dns-packet: 5.6.1
+      thunky: 1.1.0
 
   netmask@2.1.1: {}
 
@@ -2961,6 +3136,8 @@ snapshots:
     transitivePeerDependencies:
       - react-native-b4a
 
+  thunky@1.1.0: {}
+
   ts-algebra@2.0.0: {}
 
   tslib@2.9.1: {}
@@ -3010,6 +3187,8 @@ snapshots:
   ws@8.22.0: {}
 
   ws@8.22.1: {}
+
+  ws@8.23.1: {}
 
   y18n@4.0.3: {}
 
