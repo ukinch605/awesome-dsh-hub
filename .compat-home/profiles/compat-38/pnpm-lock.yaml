@@ -32,6 +32,9 @@ importers:
       dsh-api-relay-audit:
         specifier: github:toby-bridges/api-relay-audit
         version: https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59
+      dsh-bili-scroll:
+        specifier: github:c1overzz/dsh-bili-scroll
+        version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/cf07b7fe504a26117bd44719751a54affc94ae44
@@ -816,6 +819,19 @@ packages:
       '@deepseek-ai/dsh-llm': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
       '@deepseek-ai/dsh-settings': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
       '@deepseek-ai/dsh-subprocess': 0.1.0-rc.6 || 0.1.7-rc.2 || 0.2.0-rc.2
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    resolution: {gitHosted: true, integrity: sha512-onXUMAa2c8Xu/Z4gbhAmJV4HpE2CruvtjaG2MG8Yk9wTNc4k6mFqlVsD76S9ZU+LUIiD+IGwHOmJ+cBztO+XWA==, tarball: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975}
+    version: 2.5.3
+    engines: {dsh: '>=0.1.7-rc.1', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/schemastery': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/cf07b7fe504a26117bd44719751a54affc94ae44:
     resolution: {gitHosted: true, integrity: sha512-iXxuoxtr/RKzkf8pJsg+bZAa60NLVJZ/BPek1hknHc1ho8zxDPgs+vRck795fmWsNqj4U14VKwjUpXAkB5wXWg==, tarball: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/cf07b7fe504a26117bd44719751a54affc94ae44}
@@ -2193,6 +2209,10 @@ snapshots:
   diff@9.0.0: {}
 
   dsh-api-relay-audit@https://codeload.github.com/toby-bridges/api-relay-audit/tar.gz/3af7126a34d099f65031c6e3af63b302a843fe59: {}
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/cf07b7fe504a26117bd44719751a54affc94ae44: {}
 

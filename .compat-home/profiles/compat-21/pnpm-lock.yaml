@@ -32,6 +32,9 @@ importers:
       dsh-at-file:
         specifier: github:FSMargoo/dsh-at-file
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524
+      dsh-pocket:
+        specifier: github:shaobeichen/dsh-pocket
+        version: https://codeload.github.com/shaobeichen/dsh-pocket/tar.gz/28b910e1e7a392a5412eb937481d4f1a7a47bfa8
       dsh-windows-mcp:
         specifier: github:helloHub1212/dsh-windows-mcp
         version: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/d4636a82e5fe6d2f5f8a2940b64de10ad8befc32
@@ -549,6 +552,14 @@ packages:
       '@deepseek-ai/dsh-app-boot':
         optional: true
 
+  dsh-pocket@https://codeload.github.com/shaobeichen/dsh-pocket/tar.gz/28b910e1e7a392a5412eb937481d4f1a7a47bfa8:
+    resolution: {gitHosted: true, integrity: sha512-dLMGZc29m/GOkjdsuif6R2IOiYuiAhl2eswMnlVIhkwOLSYqnjoWtK5IR/56Lc+Z0gow57tfZsrkO/wG7qe9LA==, tarball: https://codeload.github.com/shaobeichen/dsh-pocket/tar.gz/28b910e1e7a392a5412eb937481d4f1a7a47bfa8}
+    version: 2.13.4
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+
   dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/d4636a82e5fe6d2f5f8a2940b64de10ad8befc32:
     resolution: {gitHosted: true, integrity: sha512-NgW40MhAXAAxDEJrIoLTAW1f0C1ZqK9iMfbrhzSe2HBFI5MteaPTNuElhK5YHQUN8zWTxenx86IhI2cvI8XQIw==, tarball: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/d4636a82e5fe6d2f5f8a2940b64de10ad8befc32}
     version: 0.2.13
@@ -944,6 +955,10 @@ snapshots:
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.5.4
+
+  dsh-pocket@https://codeload.github.com/shaobeichen/dsh-pocket/tar.gz/28b910e1e7a392a5412eb937481d4f1a7a47bfa8:
+    dependencies:
+      qrcode: 1.5.4
 
   dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/d4636a82e5fe6d2f5f8a2940b64de10ad8befc32: {}
 
