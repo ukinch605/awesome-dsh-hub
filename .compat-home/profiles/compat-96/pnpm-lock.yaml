@@ -80,6 +80,9 @@ importers:
       dsh-skin-market:
         specifier: github:kingOfSoySauce/dsh-skin-market
         version: https://codeload.github.com/kingOfSoySauce/dsh-skin-market/tar.gz/f2eeda3d278fbb8f3e3f2d5ae3509ecf3c357d90(react-dom@19.3.1(react@19.3.1))
+      misakanet:
+        specifier: github:Ikalus1988/MisakaNet
+        version: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/2ce6316cc3302960251319e57c6a892ee99e6516(@deepseek-ai/schemastery@3.19.0)
       open-sea-skin:
         specifier: github:d-dev0101/open-sea-skin
         version: https://codeload.github.com/d-dev0101/open-sea-skin/tar.gz/d111bce1a7bec63ae4696cc1e81476924c96304c
@@ -2162,6 +2165,19 @@ packages:
 
   minimalistic-assert@1.0.1:
     resolution: {integrity: sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==}
+
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/2ce6316cc3302960251319e57c6a892ee99e6516:
+    resolution: {gitHosted: true, integrity: sha512-hnDqrflkPbB8vRewKegqk1zWVOshjCJugMGdJjk/lS7yva9cLZxYVT8uAnHTfPb13vE59pjohE8r5A2cTw/KUQ==, tarball: https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/2ce6316cc3302960251319e57c6a892ee99e6516}
+    version: 3.30.0
+    engines: {node: '>=20.0.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.1.0-rc.8 <0.2.0 || >=0.1.5-rc.1 <0.2.0 || >=0.1.7-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0'
+      '@deepseek-ai/schemastery': '>=3.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -4941,6 +4957,10 @@ snapshots:
       mime-db: 1.54.0
 
   minimalistic-assert@1.0.1: {}
+
+  misakanet@https://codeload.github.com/Ikalus1988/MisakaNet/tar.gz/2ce6316cc3302960251319e57c6a892ee99e6516(@deepseek-ai/schemastery@3.19.0):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   ms@2.1.3: {}
 

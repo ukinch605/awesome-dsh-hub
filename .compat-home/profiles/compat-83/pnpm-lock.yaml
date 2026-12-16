@@ -41,6 +41,9 @@ importers:
       dsh-codex-subscription:
         specifier: github:WSL043/dsh-codex-subscription
         version: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/05690e4045030bf8d4a85dbd5049d866ea6cd014(zod@4.6.7)
+      dsh-dafeiyu:
+        specifier: github:QCYTSN/dsh-dafeiyu
+        version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a
       dsh-ego-browser:
         specifier: github:Fisfzy/dsh-ego-browser
         version: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80
@@ -1612,6 +1615,15 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-subagent-codex':
         optional: true
+
+  dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a:
+    resolution: {gitHosted: true, integrity: sha512-hIZyZNS1nYtLlYEEtz0P120y10RS0j4TfdZuG882xIRN7z++jvdrhXlOFkNDzKkgh302b3I2ycF6/DTota05Sg==, tarball: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a}
+    version: 0.1.23
+    engines: {node: '>=22.19'}
+    bundledDependencies:
+      - '@deepseek-ai/cosmokit'
+      - '@deepseek-ai/schemastery'
+      - '@standard-schema/spec'
 
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
     resolution: {gitHosted: true, integrity: sha512-9NSqTMKTfvZcmZ1vdRC9t0gmksJkKuWYhoIfiVe5Gc9X8PrqLuwTWDUDqC73JPpqv4D5Pll7jAwJvqQ5dn1Gdw==, tarball: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80}
@@ -4347,6 +4359,8 @@ snapshots:
       - supports-color
       - utf-8-validate
       - zod
+
+  dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a: {}
 
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
     dependencies:
