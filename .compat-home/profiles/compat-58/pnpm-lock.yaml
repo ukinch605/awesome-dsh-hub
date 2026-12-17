@@ -29,6 +29,9 @@ importers:
       '@zseven-w/dsh-game-studio':
         specifier: github:ZSeven-W/dsh-game-studio
         version: https://codeload.github.com/ZSeven-W/dsh-game-studio/tar.gz/7d7630bfe1320327befb766501559893540ca782
+      agy-staff:
+        specifier: github:keli-wen/agy-staff
+        version: https://codeload.github.com/keli-wen/agy-staff/tar.gz/16b9b418853ae24f814ee121048c6df6fcda1db6
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf
@@ -61,7 +64,7 @@ importers:
         version: https://codeload.github.com/seriousz158/dsh-memory/tar.gz/f7b03757f8bf546d3c007f8e9a074a847b681d3d
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
-        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/d0221b5c799d2dd44a0de9a479fc67c63eb6ffcd(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/d0221b5c799d2dd44a0de9a479fc67c63eb6ffcd
       dsh-plugin-bridge:
         specifier: github:Totoro-qaq/dsh-plugin-bridge
         version: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f
@@ -662,6 +665,11 @@ packages:
   agent-base@9.0.0:
     resolution: {integrity: sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==}
     engines: {node: '>= 20'}
+
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/16b9b418853ae24f814ee121048c6df6fcda1db6:
+    resolution: {gitHosted: true, integrity: sha512-KgbRFZ00usPTQzS+uaeMp+zjVnyMsrBXJ765N7qcdezR6SS935sfzHC68i6RE5ZHrzBID51TzJN4GNZ9uFA0Bg==, tarball: https://codeload.github.com/keli-wen/agy-staff/tar.gz/16b9b418853ae24f814ee121048c6df6fcda1db6}
+    version: 0.9.3
+    engines: {opencode: '>=1.18.34 <2'}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -2684,6 +2692,8 @@ snapshots:
 
   agent-base@9.0.0: {}
 
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/16b9b418853ae24f814ee121048c6df6fcda1db6: {}
+
   ansi-regex@5.0.1: {}
 
   ansi-styles@4.3.0:
@@ -2926,7 +2936,7 @@ snapshots:
       yaml: 2.9.1
       zod: 4.6.7
 
-  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/d0221b5c799d2dd44a0de9a479fc67c63eb6ffcd(@deepseek-ai/schemastery@3.18.5):
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/d0221b5c799d2dd44a0de9a479fc67c63eb6ffcd:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       bonjour-service: 1.4.4

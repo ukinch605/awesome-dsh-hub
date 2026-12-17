@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@anionex/dsh-vision-toolkit':
         specifier: github:Anionex/dsh-vision-toolkit
-        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03
       '@deepseek-ai/dsh-plugin-console':
         specifier: github:Noob-stupid/dsh-plugin-hub
         version: '@noob-stupid/dsh-plugin-console@https://codeload.github.com/Noob-stupid/dsh-plugin-hub/tar.gz/a22488ef5f32b34d060c1840740dcaf331addf4d'
@@ -59,6 +59,9 @@ importers:
       dsh-memory-evolve:
         specifier: github:csyangwen/dsh-memory-evolve
         version: https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/44b6b3eb65a1d50ceba0afb2c13acdd4a8b81423
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241
       dsh-startup-screen:
         specifier: github:6shenhonghong9/dsh-startup-screen
         version: https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420
@@ -788,6 +791,14 @@ packages:
       '@deepseek-ai/dsh-app-boot':
         optional: true
 
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241:
+    resolution: {gitHosted: true, integrity: sha512-Caortamb7TAeilYxVO8sRsgZljnVZP+kZDCsMzuBlkNBchYAIGYp4s3F9XZxenD22DPxQ73xEP9aXbJ691sVxg==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241}
+    version: 1.1.82
+    engines: {dsh: '>=0.2.0-rc.1 <0.4.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1'
+
   dsh-startup-screen@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420:
     resolution: {gitHosted: true, integrity: sha512-0uL6Y+/rZN7avVqMc0Sp1zcwM4tVUE09H8lV3f3zUuSiPte71dyb18QDVyZ3HdHpfRGdXAdf3RcQ+5CGcsdZig==, tarball: https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420}
     version: 1.3.1
@@ -1121,7 +1132,7 @@ packages:
 
 snapshots:
 
-  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03(@deepseek-ai/schemastery@3.18.5)':
+  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/1490743f3b394589257b4568d2c4753f2c088d03':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       saxes: 6.0.0
@@ -1737,6 +1748,8 @@ snapshots:
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.4.3
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241: {}
 
   dsh-startup-screen@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420: {}
 
