@@ -59,6 +59,9 @@ importers:
       dsh-damage-pulse:
         specifier: github:wssfk12138/dsh-damage-pulse
         version: https://codeload.github.com/wssfk12138/dsh-damage-pulse/tar.gz/b1b6f57b20dfec28cecc7612fd47ae445e0f4ef3
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/db7f543f31fb20ee0d0bdd0a54b8a8b36c6e4d46
       dsh-drawai:
         specifier: github:fourzkw/dsh-drawai
         version: https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/f6ca4f47d1a6f5f38f6a514a5480ae20d8844573
@@ -1116,6 +1119,16 @@ packages:
       react: ^18.2.0
       zod: ^4.4.3
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/db7f543f31fb20ee0d0bdd0a54b8a8b36c6e4d46:
+    resolution: {gitHosted: true, integrity: sha512-BRMefYFqWiwudzCqwQDPGF7duAwu+U06LRsE1fdA6iPuAsJGuB73XHAUY9l5xFt1CkOx1GaBUm2QZMok6y5TOw==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/db7f543f31fb20ee0d0bdd0a54b8a8b36c6e4d46}
+    version: 0.10.7
+    engines: {dsh: '>=0.2.1-rc.1 <0.4.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
+
   dsh-drawai@https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/f6ca4f47d1a6f5f38f6a514a5480ae20d8844573:
     resolution: {gitHosted: true, integrity: sha512-XcM1bmD9hQWi1odOd6lq4oZeuHQ0sosVB/VAuyhAC6KV08G2mESv5Uo/+nDs9Ij++SAGooGC9j2bLdZ34YweDw==, tarball: https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/f6ca4f47d1a6f5f38f6a514a5480ae20d8844573}
     version: 0.4.8
@@ -1837,6 +1850,10 @@ packages:
   undici@6.29.2:
     resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
 
   webdriver-bidi-protocol@0.4.1:
     resolution: {integrity: sha512-ARrjNjtWRRs2w4Tk7nqrf2gBI0QXWuOmMCx2hU+1jUt6d00MjMxURrhxhGbrsoiZKJrhTSTzbIrc554iKI10qw==}
@@ -2651,6 +2668,11 @@ snapshots:
       quickjs-emscripten: 0.31.0
       zod: 4.6.7
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/db7f543f31fb20ee0d0bdd0a54b8a8b36c6e4d46:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.6.7
+
   dsh-drawai@https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/f6ca4f47d1a6f5f38f6a514a5480ae20d8844573:
     dependencies:
       '@babel/parser': 7.28.5
@@ -3276,6 +3298,8 @@ snapshots:
   undici-types@8.9.0: {}
 
   undici@6.29.2: {}
+
+  undici@8.14.1: {}
 
   webdriver-bidi-protocol@0.4.1: {}
 

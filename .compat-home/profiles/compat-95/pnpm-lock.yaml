@@ -68,6 +68,9 @@ importers:
       dsh-craft-anything:
         specifier: github:Fanqi89/dsh-craft-anything
         version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
+      dsh-fish-memory:
+        specifier: github:Yuuyuko-uu/dsh-fish-memory
+        version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
         version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/3edd0f23b7b644f4d2d7d4100ba64ddf628e1f1f
@@ -754,6 +757,19 @@ packages:
       '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-mcp-client':
+        optional: true
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e:
+    resolution: {gitHosted: true, integrity: sha512-FzHVNf6zU3f6k0KxaV3OAgz4ufZvDxWhl6Fa1x7/dq+9yGA0P5wGdpL5i+NQ+BEmNJoxcyh7hTKVZMWhosBA9Q==, tarball: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e}
+    version: 1.6.9
+    engines: {dsh: '>=0.2.1-rc.2', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-llm': '*'
+      '@deepseek-ai/dsh-tools': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-tools':
         optional: true
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/3edd0f23b7b644f4d2d7d4100ba64ddf628e1f1f:
@@ -1886,6 +1902,8 @@ snapshots:
       '@deepseek-ai/schemastery': 3.18.5
 
   dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
+
+  dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/04e8389f11ec605d63752f7193ca92f8297a2a1e: {}
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/3edd0f23b7b644f4d2d7d4100ba64ddf628e1f1f:
     optionalDependencies:
