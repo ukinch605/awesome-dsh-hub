@@ -45,8 +45,8 @@ importers:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a
       dsh-ego-browser:
-        specifier: github:Fisfzy/dsh-ego-browser
-        version: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80
+        specifier: github:omdsh-dev/dsh-ego-browser
+        version: https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/bf9bcc4fe218715312439f3741bd758a05e152f6(react@19.2.8)
       dsh-fish-memory:
         specifier: github:Yuuyuko-uu/dsh-fish-memory
         version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543
@@ -1625,10 +1625,10 @@ packages:
       - '@deepseek-ai/schemastery'
       - '@standard-schema/spec'
 
-  dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
-    resolution: {gitHosted: true, integrity: sha512-9NSqTMKTfvZcmZ1vdRC9t0gmksJkKuWYhoIfiVe5Gc9X8PrqLuwTWDUDqC73JPpqv4D5Pll7jAwJvqQ5dn1Gdw==, tarball: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80}
-    version: 0.15.1
-    engines: {node: '>=22'}
+  dsh-ego-browser@https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/bf9bcc4fe218715312439f3741bd758a05e152f6:
+    resolution: {gitHosted: true, integrity: sha512-LGXp/mAYiiBjp/RwQptKBbFqoUc9x9CigFu9IpQBteRZOUCOReyBdbbQtCGt027hdraAUtPAV8mZGP5ltr+u9A==, tarball: https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/bf9bcc4fe218715312439f3741bd758a05e152f6}
+    version: 0.17.3
+    engines: {dsh: '>=0.1.2-rc.1', node: '>=22'}
     peerDependencies:
       '@deepseek-ai/dsh-client-locale': '>=0.1.2-rc.1'
       '@deepseek-ai/dsh-client-store': '>=0.1.2-rc.1'
@@ -1637,6 +1637,7 @@ packages:
       '@deepseek-ai/dsh-settings': '>=0.1.2-rc.1'
       '@deepseek-ai/dsh-tools': '>=0.1.2-rc.1'
       '@deepseek-ai/dsh-typert-protocol': '>=0.2.2-rc.1'
+      react: ^18.2.0
       schemastery: ^3.18.0
     peerDependenciesMeta:
       '@deepseek-ai/dsh-client-locale':
@@ -1652,6 +1653,8 @@ packages:
       '@deepseek-ai/dsh-tools':
         optional: true
       '@deepseek-ai/dsh-typert-protocol':
+        optional: true
+      react:
         optional: true
       schemastery:
         optional: true
@@ -4362,12 +4365,12 @@ snapshots:
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a: {}
 
-  dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/6feb26b5157e82e5d2e31d77149d86cd8e555c80:
+  dsh-ego-browser@https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/bf9bcc4fe218715312439f3741bd758a05e152f6(react@19.2.8):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       schemastery: 3.18.0
     optionalDependencies:
-      react: 18.3.1
+      react: 19.2.8
 
   dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543: {}
 
