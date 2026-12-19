@@ -2,7 +2,7 @@
 
 ![GitHub stars](https://img.shields.io/github/stars/ukinch605/awesome-dsh-hub)
 ![License](https://img.shields.io/github/license/ukinch605/awesome-dsh-hub)
-![Plugins](https://img.shields.io/badge/plugins-34351-4dabf7)
+![Plugins](https://img.shields.io/badge/plugins-34445-4dabf7)
 ![Last updated](https://img.shields.io/badge/last%20updated-2026--12--19-orange)
 
 > An auto-maintained, awesome-style directory of the DeepSeek Harness (`dsh`) plugin ecosystem: machine-readable registry, bilingual catalogs and a searchable site. Everything is a Plugin. 🐋
@@ -13,29 +13,29 @@
 
 | Metric | Value |
 | --- | ---: |
-| Plugins | **34351** |
-| Monitored repos | 40731 |
-| Total stars | 532,385 |
-| Last updated | 2026-12-19 09:41:40.449 UTC |
+| Plugins | **34445** |
+| Monitored repos | 40818 |
+| Total stars | 533,187 |
+| Last updated | 2026-12-19 15:13:55.209 UTC |
 
 ### Categories
 
-Web UI 5539 · Agent Capabilities 13110 · Coding & Engineering 2514 · Messaging & Notifications 1463 · Vision & Multimodal 2438 · Browser & Web 1636 · Skins & Fun 914 · Files & Data 4713 · Dev Tools & Tutorials 796 · Bundles & Distros 909 · Ecosystem Projects 319
+Web UI 5560 · Agent Capabilities 13141 · Coding & Engineering 2517 · Messaging & Notifications 1465 · Vision & Multimodal 2444 · Browser & Web 1646 · Skins & Fun 916 · Files & Data 4728 · Dev Tools & Tutorials 796 · Bundles & Distros 913 · Ecosystem Projects 319
 
 ### Top 10 Plugins
 
 | # | Plugin | Stars | Type | Description |
 | --- | --- | ---: | --- | --- |
-| 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 99,787 | Agent Capabilities | Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等… |
-| 2 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,763 | Coding & Engineering | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how a… |
-| 3 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,538 | Browser & Web | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / Ap… |
-| 4 | [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 20,201 | Agent Capabilities | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管… |
-| 5 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 15,072 | Agent Capabilities | The plugin market inside DeepSeek Harness — browse, search,… |
-| 6 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 11,102 | Messaging & Notifications | OpenRouter for agent tools. Join community here: https://di… |
-| 7 | [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,859 | Dev Tools & Tutorials | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSee… |
-| 8 | [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 10,181 | Browser & Web | 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWal… |
-| 9 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 9,203 | Coding & Engineering | DSH's officially top-recommended TUI plugin — high performa… |
-| 10 | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 7,683 | Web UI | DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。Q… |
+| 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 99,894 | Files & Data | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限… |
+| 2 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,784 | Coding & Engineering | 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how a… |
+| 3 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,551 | Browser & Web | Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / Ap… |
+| 4 | [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 20,286 | Agent Capabilities | dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管… |
+| 5 | [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 15,093 | Agent Capabilities | The plugin market inside DeepSeek Harness — browse, search,… |
+| 6 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 11,110 | Messaging & Notifications | OpenRouter for agent tools. Join community here: https://di… |
+| 7 | [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | 10,862 | Dev Tools & Tutorials | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSee… |
+| 8 | [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 10,219 | Browser & Web | 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWal… |
+| 9 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 9,213 | Coding & Engineering | DSH's officially top-recommended TUI plugin — high performa… |
+| 10 | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 7,687 | Web UI | DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。Q… |
 
 ## Quick Start
 
