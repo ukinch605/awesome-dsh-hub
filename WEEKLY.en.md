@@ -1,6 +1,6 @@
-# 🐋 awesome-dsh-hub Weekly #18 (2026-12-06 ~ 2026-12-13)
+# 🐋 awesome-dsh-hub Weekly #19 (2026-12-13 ~ 2026-12-20)
 
-<!-- WEEK_END: 2026-12-13 -->
+<!-- WEEK_END: 2026-12-20 -->
 
 
 
@@ -9,63 +9,63 @@
 ## Overview
 
 - New plugins: **1000**
-- Total plugins: **32700** (monitoring 32700 repos)
+- Total plugins: **34585** (monitoring 34585 repos)
 
 ## New Plugins This Week
 
 | Plugin | Stars | Description |
 | --- | ---: | --- |
-| [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | 853 | 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。 |
-| [Dataojitori/horon](https://github.com/Dataojitori/horon) | 248 | A self-evolving brain for your AI. Teach it how you work, and let it take over your job. |
-| [Meredith2328/dsh-sticky-note](https://github.com/Meredith2328/dsh-sticky-note) | 48 | 左下角便签：随手记点子/感想/TODO，实时保存到归档目录，清单+悬浮归档 |
-| [FtShare-Lab/SuperKLine](https://github.com/FtShare-Lab/SuperKLine) | 41 | 面向 DeepSeek Harness 和 Codex 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。 |
-| [YaoQC-Ai/dsh-temporal-memory](https://github.com/YaoQC-Ai/dsh-temporal-memory) | 20 | Temporal layered memory plugin for DeepSeek Harness (DSH): dual timestamps, day recall, corrections, and selective injection. |
-| [JoeyTrribbiani/sip-protocol](https://github.com/JoeyTrribbiani/sip-protocol) | 9 | SIP (Secure Inter-agent Protocol) — Agent间端到端加密通道：三重DH/ChaCha20-Poly1305/Rekey/防重放 \| 与RFC 3261 VoIP SIP无关 |
-| [SamuelChung2010/dsh-better-chat](https://github.com/SamuelChung2010/dsh-better-chat) | 9 | 为 DeepSeek Harness 提供类似 ChatGPT 的原生聊天体验，支持联网搜索、深度思考、附件解析、会话管理、长期记忆、跨 AI 记忆迁移、DeepSeek 聊天记录导入，以及 Chat / Agent 双模式切换与一键任务交接。 |
-| [ming1zhou88/minemap-skills](https://github.com/ming1zhou88/minemap-skills) | 5 | minemap 3d  skills--version 4.0 |
-| [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) | 5 | 面向原神「千星奇域」创作者的 AI 辅助开发插件 |
-| [pscly/dsh-api](https://github.com/pscly/dsh-api) | 4 | DSH 接入 New API 中转站：站点账号密码登录即自动建令牌、同步模型与价格，额度/用量/充值/诊断集中在一个面板（面向 New API v1.0.0+） |
-| [kaipuyun/dsh-ucap-kb](https://github.com/kaipuyun/dsh-ucap-kb) | 3 | 为 DeepSeek Harness 提供开普云知识库接入与语义检索能力，实现企业私域知识的无缝浏览与高效召回。 |
-| [nazharmooduto37-hue/dsh-kezhou](https://github.com/nazharmooduto37-hue/dsh-kezhou) | 3 | 刻舟求剑 · DeepSeek Harness 插件：划词弹出解析/提问浮层，答案不进对话上下文 |
-| [abaabashark/Git-Save-Point](https://github.com/abaabashark/Git-Save-Point) | 3 | 不会 Git 也能用的 Git 可视化插件：AI 改代码前自动备份，改乱了一键退回，存档/回档/开副本全是点按钮；想学时随时切到真实 git 命令。DeepSeek Harness 插件。 |
-| [Aletech-Solutions/dsh-generative](https://github.com/Aletech-Solutions/dsh-generative) | 3 | Local-GPU generative studio for the dsh web UI: images, video with sound, music, voice and 3D from your own ComfyUI server |
-| [tjyyy3/dsh-playground](https://github.com/tjyyy3/dsh-playground) | 3 | Bohrium Playground workbench plugin for DeepSeek Harness (DSH): browse challenges, dispatch tasks through a workspace controller or subagents, and track submissions and scores. |
-| [ste1lifex/dsh-fam-pet](https://github.com/ste1lifex/dsh-fam-pet) | 3 | DeepSeek Harness 桌宠插件：梵·醺儿（《酒鬼女神的酒诡》非官方同人作品）— 随会话上下文变化的透明动画桌宠 |
-| [SmileXie/dsh-rt-translation](https://github.com/SmileXie/dsh-rt-translation) | 3 | Realtime system-audio translation subtitles for DeepSeek Harness: on-device speech recognition, streaming LLM translation, and a draggable always-on-top subtitle window |
-| [FelixJiashengFu/pdf-atelier](https://github.com/FelixJiashengFu/pdf-atelier) | 3 | plugin: beautifully art-directed PDFs whose palette, type and cover art follow the document's subject, with LaTeX, figures and charts built in. |
-| [hanjc24/dsh-thu-learn](https://github.com/hanjc24/dsh-thu-learn) | 2 | deepseek harness插件，让agent访问网络学堂 |
-| [shinji00222/collective-intelligence](https://github.com/shinji00222/collective-intelligence) | 2 | 群体智能 · Collective Intelligence for DeepSeek Harness |
+| [howtomakeaname/dsh-cua-turbo](https://github.com/howtomakeaname/dsh-cua-turbo) | 152 | DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window. |
+| [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | 120 | See and correct the AI's understanding during long conversations, then check results against the same intent. |
+| [angel291592/dsh-myintent](https://github.com/angel291592/dsh-myintent) | 120 | See and correct the AI's understanding during long conversations, then check results against the same intent. |
+| [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) | 95 | 将你的DeepSeek Harenss变成一个专业级的从设计方案到建模到仿真的工程Agent，并且完全免费。（只支持原版dsh，不支持第三方改版Agent，如DSH go)                       Turn your DeepSeek Harness into a professional-grade engineering agent for coverage design, |
+| [gtt116/enikk](https://github.com/gtt116/enikk) | 79 | Open-source Windows Computer Use Agent. Use the built-in agent to automate any app, or run Enikk as a desktop service so Codex / Claude Code can operate your PC via the CLI + Skill. |
+| [JingYu-er/dsh-firmware](https://github.com/JingYu-er/dsh-firmware) | 44 | DSH 插件：面向多芯片的固件开发全流程工具（当前支持 STM32）——环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测 \| DSH plugin: an end-to-end firmware development toolkit for multiple MCU families (STM32 supported today) — environment checks, .io |
+| [3dgiordano/agent-plugins](https://github.com/3dgiordano/agent-plugins) | 14 | Cognitive scaffolding for coding agents |
+| [yangxu52/dsh-niu-shell](https://github.com/yangxu52/dsh-niu-shell) | 14 | A `niu` tool backed by a bundled Niubash runtime. Provide a Windows x64 native niu Bash execution tool for DeepSeek Harness (DSH). |
+| [Shimoxi2008/dsh-whale-welcome-splash](https://github.com/Shimoxi2008/dsh-whale-welcome-splash) | 11 |  |
+| [agent-shells/powershell-skills](https://github.com/agent-shells/powershell-skills) | 10 | PowerShell skills and guardrails for reliable Windows command execution by AI agents, with Codex and Claude Code adapters. |
+| [Y8962314/dsh-draw-meme](https://github.com/Y8962314/dsh-draw-meme) | 8 | DeepSeek Harness 插件：让大肥鱼自己画表情包，本地完成除写提示此词外不需要额外消耗token，性能要求低 |
+| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | 6 | 人与 AI 的第二大脑：语料 · 记忆 · 知识库 · 职能进化 · AI 军团项目治理。A second-brain & project-governance plugin for DeepSeek Harness (DSH): persistent memory, corpus, knowledge vault and human-governed AI teams. |
+| [CM-Silence/dsh-mo-anything](https://github.com/CM-Silence/dsh-mo-anything) | 5 | DeepSeek Harness plugin for image, audio, and video generation |
+| [1807763192ni/dsh-kugou-decrypt](https://github.com/1807763192ni/dsh-kugou-decrypt) | 4 | 酷狗音乐加密文件离线解密插件（DeepSeek Harness）：.kgg / .kgm / .kgma / .kge / .vpr / .mgg / .mflac / .qmc* → FLAC/MP3/OGG，.krc → LRC。设置页 + 模型工具 + 独立 CLI，纯 Node 零依赖。 |
+| [fubai-fenzhi/dsh-capability-index](https://github.com/fubai-fenzhi/dsh-capability-index) | 4 | Capability index for DSH: one tool plus one on-demand skill that list installed plugin tools and skills by suite, so an agent picks the right plugin + skill combination. |
+| [hollow-flow/dsh-auto-thinking](https://github.com/hollow-flow/dsh-auto-thinking) | 4 | Zero-dependency, KV-cache-safe adaptive reasoning_effort router & anti-overthinking kit for DeepSeek V4.1, DSH, and OpenAI-compatible coding agents. |
+| [Ashe1y/ez-dsh-prompt-optimizer](https://github.com/Ashe1y/ez-dsh-prompt-optimizer) | 3 | DSH 提示词优化插件 |
+| [Guozifan7/dsh-a-stock-ticker](https://github.com/Guozifan7/dsh-a-stock-ticker) | 3 | DSH Windows 插件｜支持 DSH Windows 桌面版（DeepSeek Harness for Windows）｜左上角竖向轮播的 A 股实时行情条，悬浮看 A 股大盘成交与实时资金流向、外围指数与纳指期货、行业指数，点个股看同花顺式盘中分时图与日K/周K/月K，支持名称搜索与刷新频率设置 |
+| [cheklov-spec/hybrid-vault](https://github.com/cheklov-spec/hybrid-vault) | 3 | Change how chat handles secrets, not how people work. Hybrid Vault helps keep API keys out of AI conversations and chat history when you paste MCP configurations. Built for enterprise teams and indivi |
+| [PerryLink/dsh-intelligence-workbench](https://github.com/PerryLink/dsh-intelligence-workbench) | 3 | Industry and investment research workbench for DeepSeek Harness. |
 
 ## Top Gainers
 
 | Plugin | Before | After | Gain |
 | --- | ---: | ---: | ---: |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,040 | 97,909 | +2,869 |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 15,772 | 17,631 | +1,859 |
-| [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 1,486 | 2,749 | +1,263 |
-| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 8,963 | 9,489 | +526 |
-| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 39,845 | 40,367 | +522 |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 31,720 | 32,199 | +479 |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,407 | 10,839 | +432 |
-| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 6,616 | 7,018 | +402 |
-| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 14,244 | 14,635 | +391 |
-| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 276 | 593 | +317 |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 17,631 | 20,412 | +2,781 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 97,909 | 100,075 | +2,166 |
+| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 9,489 | 10,257 | +768 |
+| [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | 2 | 612 | +610 |
+| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 14,635 | 15,121 | +486 |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,367 | 40,824 | +457 |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,199 | 32,565 | +366 |
+| [helloHub1212/dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 3,646 | 3,973 | +327 |
+| [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 4,584 | 4,898 | +314 |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,839 | 11,140 | +301 |
 
 ## Category Changes
 
 | Category | Before | After | Change |
 | --- | ---: | ---: | ---: |
-| Web UI | 5027 | 5244 | +217 |
-| Agent Capabilities | 12071 | 12515 | +444 |
-| Coding & Engineering | 2295 | 2395 | +100 |
-| Messaging & Notifications | 1362 | 1411 | +49 |
-| Vision & Multimodal | 2203 | 2307 | +104 |
-| Browser & Web | 1543 | 1578 | +35 |
-| Skins & Fun | 832 | 863 | +31 |
-| Files & Data | 4300 | 4490 | +190 |
-| Dev Tools & Tutorials | 718 | 752 | +34 |
-| Bundles & Distros | 824 | 851 | +27 |
-| Ecosystem Projects | 286 | 294 | +8 |
+| Web UI | 5244 | 5592 | +348 |
+| Agent Capabilities | 12515 | 13194 | +679 |
+| Coding & Engineering | 2395 | 2529 | +134 |
+| Messaging & Notifications | 1411 | 1469 | +58 |
+| Vision & Multimodal | 2307 | 2455 | +148 |
+| Browser & Web | 1578 | 1656 | +78 |
+| Skins & Fun | 863 | 918 | +55 |
+| Files & Data | 4490 | 4737 | +247 |
+| Dev Tools & Tutorials | 752 | 798 | +46 |
+| Bundles & Distros | 851 | 917 | +66 |
+| Ecosystem Projects | 294 | 320 | +26 |
 
 ## Top 10 Changes
 
