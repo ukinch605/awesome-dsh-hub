@@ -19,7 +19,7 @@ importers:
         version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
       '@ljwei-stak/dsh-model-route-bot':
         specifier: github:Alice-Marx/dsh-model-router
-        version: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/fca4b288d434500fee6ee5d11f84996a798c3baa(@aws-sdk/credential-provider-node@3.973.0)(@deepseek-ai/schemastery@3.18.5)(@smithy/signature-v4@5.7.6)(zod@4.6.6)
+        version: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/fca4b288d434500fee6ee5d11f84996a798c3baa(@aws-sdk/credential-provider-node@3.973.0)(@smithy/signature-v4@5.7.6)(zod@4.6.6)
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
         version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd
@@ -59,6 +59,9 @@ importers:
       dsh-plugin-bridge:
         specifier: github:Totoro-qaq/dsh-plugin-bridge
         version: https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f
+      dsh-purge:
+        specifier: github:ZXEB/dsh-purge
+        version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/6a3861197bec4fa3d1de0b2a79eeb9ad168f74fe
       dsh-reasoning-effort:
         specifier: github:HanaAyane/dsh-reasoning-effort
         version: '@ayanehana/dsh-reasoning-effort@https://codeload.github.com/HanaAyane/dsh-reasoning-effort/tar.gz/c3ccd549a46f6a8be6a0404d91f587f497f9f786'
@@ -743,6 +746,14 @@ packages:
       react:
         optional: true
 
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/6a3861197bec4fa3d1de0b2a79eeb9ad168f74fe:
+    resolution: {gitHosted: true, integrity: sha512-fiZlZOddigf2y5ZIvp8gTFQn9uB3dhquvU4gNrCqncQH/wki+UCxISegtdQDD7evH+6RTnRNKnCFJ2vHrdRoow==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/6a3861197bec4fa3d1de0b2a79eeb9ad168f74fe}
+    version: 1.1.85
+    engines: {dsh: '>=0.2.0-rc.1 <0.4.0', node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1'
+
   dsh-share@https://codeload.github.com/hellodigua/dsh-share/tar.gz/b5212ef748ac56aeb4d56c6f8a86be836921114f:
     resolution: {gitHosted: true, integrity: sha512-2vjX7C6nw5fxInrnSfYa5o5b8kdJD/6H5mBYprsDPMQ+Ju2LXcRADbBiPF6b/8C8bHkEvbNUl4YCTqnVaST5OQ==, tarball: https://codeload.github.com/hellodigua/dsh-share/tar.gz/b5212ef748ac56aeb4d56c6f8a86be836921114f}
     version: 0.5.0
@@ -1392,7 +1403,7 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/fca4b288d434500fee6ee5d11f84996a798c3baa(@aws-sdk/credential-provider-node@3.973.0)(@deepseek-ai/schemastery@3.18.5)(@smithy/signature-v4@5.7.6)(zod@4.6.6)':
+  '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/fca4b288d434500fee6ee5d11f84996a798c3baa(@aws-sdk/credential-provider-node@3.973.0)(@smithy/signature-v4@5.7.6)(zod@4.6.6)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.973.0)(@smithy/signature-v4@5.7.6)(undici@7.30.2)(ws@8.22.1)(zod@4.6.6)
@@ -1630,6 +1641,8 @@ snapshots:
   dsh-plugin-bridge@https://codeload.github.com/Totoro-qaq/dsh-plugin-bridge/tar.gz/f6b064482445960ab4c69a41c11191fccbe7216f:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/6a3861197bec4fa3d1de0b2a79eeb9ad168f74fe: {}
 
   dsh-share@https://codeload.github.com/hellodigua/dsh-share/tar.gz/b5212ef748ac56aeb4d56c6f8a86be836921114f: {}
 

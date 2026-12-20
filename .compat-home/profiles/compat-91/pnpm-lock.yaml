@@ -32,6 +32,9 @@ importers:
       '@uumit-ai/dsh-uumit-remote':
         specifier: github:uumit-ai/dsh-uumit-remote
         version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62
+      '@xqpsec/dsh-jailbreak':
+        specifier: github:xqpsec/dsh-jailbreak
+        version: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/caa955f7ffc8cfff8fae5bc7e6c91999df5c5394
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
@@ -61,7 +64,7 @@ importers:
         version: https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
-        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e
       dsh-skill-mcp-panel:
         specifier: github:Fishquito7/dsh-skill-mcp-panel
         version: https://codeload.github.com/Fishquito7/dsh-skill-mcp-panel/tar.gz/bfa97a97c05bd7232942ab45ae4a7e58cee768a1
@@ -253,6 +256,12 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-i7t3yM6blOzxN3b8SdKfyTOiVFgrAHnKyvCyt+BhNObYWer+aZ1jR8BJgQUol4ucLUvjyRPVoTJRGGKXjjPDBw==, tarball: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62}
     version: 0.1.0-beta.5
     engines: {node: ^22.19.0 || >=24.0.0}
+
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/caa955f7ffc8cfff8fae5bc7e6c91999df5c5394':
+    resolution: {gitHosted: true, integrity: sha512-DLTgIjbVin0zy5sQAoy82ZGU8+g56XUwjSkbPbb1sKUMccj1cxtKWnpfmUuK2ZE+sLwXZms5y2PD9WdGaZIfnw==, tarball: https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/caa955f7ffc8cfff8fae5bc7e6c91999df5c5394}
+    version: 2.1.1
+    engines: {node: '>=20'}
+    hasBin: true
 
   '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26':
     resolution: {gitHosted: true, integrity: sha512-6WXgTsXUJA18M+ncTuiUPBcKivbhJQTkyK0o6k4oaWJ66q5SdhIOhg+b26wRIYNO2VMfEmLgVmdqADACiLW8zg==, tarball: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26}
@@ -1670,6 +1679,8 @@ snapshots:
 
   '@uumit-ai/dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/be5065aaf85300491b415618bdb6dae478e07f62': {}
 
+  '@xqpsec/dsh-jailbreak@https://codeload.github.com/xqpsec/dsh-jailbreak/tar.gz/caa955f7ffc8cfff8fae5bc7e6c91999df5c5394': {}
+
   '@zseven-w/dsh-ios@https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26':
     dependencies:
       serve-sim: 0.1.49
@@ -1894,7 +1905,7 @@ snapshots:
 
   dsh-models-config-plugin@https://codeload.github.com/MarvekG/deepseek-harness-model-config/tar.gz/bb736aaf17fc1803b5751cf3832ec036ca5a8d1a: {}
 
-  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e(@deepseek-ai/schemastery@3.18.5):
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/444c6616f6732129c0078c1836a02762ce26a01e:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       zod: 4.4.3

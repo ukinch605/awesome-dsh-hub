@@ -38,6 +38,9 @@ importers:
       deepseek-plugin-store:
         specifier: github:Ericwong5021/deepseek-plugin-store
         version: https://codeload.github.com/Ericwong5021/deepseek-plugin-store/tar.gz/514cc93d88ecd18af86ab8f631403b636d69282e
+      dsh-agent-compare:
+        specifier: github:lijiaqi-AI-Product-Manager/dsh-agent-compare
+        version: https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/7d4679347f7a8876b8ccb5473e6615069aa043bb(react@19.3.1)
       dsh-at-file:
         specifier: github:FSMargoo/dsh-at-file
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524(react@19.3.1)
@@ -1244,6 +1247,49 @@ packages:
   domutils@3.2.2:
     resolution: {integrity: sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==}
 
+  dsh-agent-compare@https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/7d4679347f7a8876b8ccb5473e6615069aa043bb:
+    resolution: {gitHosted: true, integrity: sha512-Pl3x+iAlyrFs1mR0RfsXnpSk9IjO0SmJMjJ/KC1G7j7wLP7GS/q7i0318Igrd3IgwMJ7ArQlJZJsW+5gUSj/Zw==, tarball: https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/7d4679347f7a8876b8ccb5473e6615069aa043bb}
+    version: 4.1.0
+    engines: {dsh: '>=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2 || =0.3.0-rc.3 || =0.3.0-rc.4', node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.5
+      '@deepseek-ai/dsh-agent': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-chat': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-host-webserver': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-llm': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-sandbox': ^0.2.1-rc.3
+      '@deepseek-ai/dsh-subprocess': ^0.2.1-rc.3
+      '@deepseek-ai/dsh-tools': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-win32-process': ^0.2.1-rc.3
+      react: ^18.3.1 || ^19.3.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-agent':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-chat':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-conversation':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-slots':
+        optional: true
+      '@deepseek-ai/dsh-host-webserver':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-sandbox':
+        optional: true
+      '@deepseek-ai/dsh-subprocess':
+        optional: true
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/dsh-win32-process':
+        optional: true
+      react:
+        optional: true
+
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     resolution: {gitHosted: true, integrity: sha512-aXpz1DsFOgd4cUEIeWyTubH9wORj8b/ruLaefeynSwO+M5sp4JOg/RrFj2qya9nKex3jFMdTWVGueZyhpfKDXA==, tarball: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524}
     version: 0.7.0
@@ -1872,6 +1918,11 @@ packages:
 
   performance-now@2.1.0:
     resolution: {integrity: sha512-7EAHlyLHI56VEIdK57uwHdHKIaAGbnXPiw0yWbarQZOKaKpvUIgW0jWRVLiatnM+XXlSwsanIBH/hzGMJulMow==}
+
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
+    engines: {node: '>=20'}
+    hasBin: true
 
   points-on-curve@0.2.0:
     resolution: {integrity: sha512-0mYKnYYe9ZcqMCWhUjItv/oHjvgEsfKvnUTg8sAtnHr3GVy7rGkXCb6d5cSyqrWqL4k81b9CPg3urd+T7aop3A==}
@@ -3438,6 +3489,11 @@ snapshots:
       domelementtype: 2.3.0
       domhandler: 5.0.3
 
+  dsh-agent-compare@https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/7d4679347f7a8876b8ccb5473e6615069aa043bb(react@19.3.1):
+    optionalDependencies:
+      playwright-core: 1.66.1
+      react: 19.3.1
+
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524(react@19.3.1):
     dependencies:
       zod: 4.4.3
@@ -3843,6 +3899,9 @@ snapshots:
   path-data-parser@0.1.0: {}
 
   performance-now@2.1.0:
+    optional: true
+
+  playwright-core@1.66.1:
     optional: true
 
   points-on-curve@0.2.0: {}
