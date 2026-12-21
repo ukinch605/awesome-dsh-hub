@@ -14,6 +14,9 @@ importers:
       '@leon___/dsh-client-liang-intensity-skin':
         specifier: github:kingOfSoySauce/dsh-liang-skin
         version: https://codeload.github.com/kingOfSoySauce/dsh-liang-skin/tar.gz/f6c90d173c67112217a5adecea71d14d8bc9063d
+      '@model-go/dsh-modelgo-provider':
+        specifier: github:modelgo/dsh-modelgo-provider
+        version: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/79686994090cbb4ecc52aeb09410ee190753386b(@deepseek-ai/schemastery@3.18.5)
       '@oh-dsh/desktop':
         specifier: github:hust-open-atom-club/oh-dsh
         version: https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa
@@ -288,6 +291,28 @@ packages:
   '@leon___/dsh-client-liang-intensity-skin@https://codeload.github.com/kingOfSoySauce/dsh-liang-skin/tar.gz/f6c90d173c67112217a5adecea71d14d8bc9063d':
     resolution: {gitHosted: true, integrity: sha512-VY9afQVPW8mmoVP7qPLrB77AbZONovkNJ1ysWLyHUVDhdOe5TNF8HgibBmq6a6bza/ab3+HtWIxqa+rrDGjmSA==, tarball: https://codeload.github.com/kingOfSoySauce/dsh-liang-skin/tar.gz/f6c90d173c67112217a5adecea71d14d8bc9063d}
     version: 0.1.12
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/79686994090cbb4ecc52aeb09410ee190753386b':
+    resolution: {gitHosted: true, integrity: sha512-TwPpo4qttm+aJEAVuSwL0z3ih8Ia138vybTrZZyfnoHuRsEEluwJPDnP7g8azSVJ090bcATK99zfdd9Ktj0FPA==, tarball: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/79686994090cbb4ecc52aeb09410ee190753386b}
+    version: 0.7.0
+    engines: {dsh: '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0', node: '>=22.19.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0'
+      '@deepseek-ai/schemastery': ^3.18.1
+      '@earendil-works/pi-ai': '>=1.0.0 <2.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
+        optional: true
 
   '@modelcontextprotocol/sdk@1.32.2':
     resolution: {integrity: sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==}
@@ -1865,6 +1890,10 @@ snapshots:
     optional: true
 
   '@leon___/dsh-client-liang-intensity-skin@https://codeload.github.com/kingOfSoySauce/dsh-liang-skin/tar.gz/f6c90d173c67112217a5adecea71d14d8bc9063d': {}
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/79686994090cbb4ecc52aeb09410ee190753386b(@deepseek-ai/schemastery@3.18.5)':
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
 
   '@modelcontextprotocol/sdk@1.32.2':
     dependencies:

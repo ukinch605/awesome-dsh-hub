@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@anysearch/anysearch-dsh':
+        specifier: github:anysearch-team/anysearch-dsh
+        version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618
       '@dhicoc/dsh-reverse-skill':
         specifier: github:dhicoc/dsh-reverse-skill
         version: https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/a4da9b7ec4b01d2516596213b14769945f071b7f
@@ -106,6 +109,19 @@ importers:
         version: https://codeload.github.com/theBigGavin/marketingdashboard/tar.gz/2d71054d76bb78b82ddb7818af4bdff49a6179a7
 
 packages:
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618':
+    resolution: {gitHosted: true, integrity: sha512-vKF7dxztsY283BzNSrW40lPKD+1Svor8v75OqPvapNC59K9yycrtp5Xv5QrfJ6k0ju6Hz8qqSGQLqoZ0ZD9yIA==, tarball: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618}
+    version: 0.2.0
+    engines: {node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '*'
+      '@deepseek-ai/dsh-credentials': '*'
+      '@deepseek-ai/dsh-system-prompt': '*'
+      '@deepseek-ai/dsh-tool-web': '*'
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/dsh-typert-protocol': '*'
+      '@deepseek-ai/dsh-web': '*'
 
   '@ayanehana/dsh-reasoning-effort@https://codeload.github.com/HanaAyane/dsh-reasoning-effort/tar.gz/c3ccd549a46f6a8be6a0404d91f587f497f9f786':
     resolution: {gitHosted: true, integrity: sha512-r8m4K4SAxvioyN/4I80HhwvMHdzOu0TnJXBeP68tDz1pSYor8KgBi+38Pqb5BHRKceICHXK8yrE1sDC+7HhDSw==, tarball: https://codeload.github.com/HanaAyane/dsh-reasoning-effort/tar.gz/c3ccd549a46f6a8be6a0404d91f587f497f9f786}
@@ -1440,6 +1456,10 @@ packages:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   '@ayanehana/dsh-reasoning-effort@https://codeload.github.com/HanaAyane/dsh-reasoning-effort/tar.gz/c3ccd549a46f6a8be6a0404d91f587f497f9f786':
     dependencies:
