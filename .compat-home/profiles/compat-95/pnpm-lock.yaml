@@ -62,6 +62,9 @@ importers:
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
+      dsh-agent-compare:
+        specifier: github:lijiaqi-AI-Product-Manager/dsh-agent-compare
+        version: https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/030a235a54469a7f5d3733caaaeac1359a3d8cb8
       dsh-at-file:
         specifier: github:FSMargoo/dsh-at-file
         version: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524
@@ -745,6 +748,49 @@ packages:
     resolution: {integrity: sha512-ilXFf9Moz47ABjFpDiA5s1w9lpb4EFSp7+5iiJSbfyYDM+bpZdAgLlSr7fW4aXhVe/E+F6QCv0EvRVFEd5CsWg==}
     engines: {node: '>=10'}
 
+  dsh-agent-compare@https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/030a235a54469a7f5d3733caaaeac1359a3d8cb8:
+    resolution: {gitHosted: true, integrity: sha512-viVQ3snv+Vwvbng0/JFGs1JjnStqbMLl4k2TzVirAiH7t0y5PZTt6uPA0SgMERbc9DlJROqBbD/SRgSvvRvjUQ==, tarball: https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/030a235a54469a7f5d3733caaaeac1359a3d8cb8}
+    version: 4.1.0
+    engines: {dsh: '>=0.2.1-rc.3 <0.3.0-0 || =0.3.0-rc.1 || =0.3.0-rc.2 || =0.3.0-rc.3 || =0.3.0-rc.4', node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.5
+      '@deepseek-ai/dsh-agent': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-chat': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-host-webserver': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-llm': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-sandbox': ^0.2.1-rc.3
+      '@deepseek-ai/dsh-subprocess': ^0.2.1-rc.3
+      '@deepseek-ai/dsh-tools': ^0.2.1-rc.1
+      '@deepseek-ai/dsh-win32-process': ^0.2.1-rc.3
+      react: ^18.3.1 || ^19.3.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-agent':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-chat':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-conversation':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-slots':
+        optional: true
+      '@deepseek-ai/dsh-host-webserver':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-sandbox':
+        optional: true
+      '@deepseek-ai/dsh-subprocess':
+        optional: true
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/dsh-win32-process':
+        optional: true
+      react:
+        optional: true
+
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     resolution: {gitHosted: true, integrity: sha512-aXpz1DsFOgd4cUEIeWyTubH9wORj8b/ruLaefeynSwO+M5sp4JOg/RrFj2qya9nKex3jFMdTWVGueZyhpfKDXA==, tarball: https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524}
     version: 0.7.0
@@ -1219,6 +1265,11 @@ packages:
 
   partial-json@0.1.7:
     resolution: {integrity: sha512-Njv/59hHaokb/hRUjce3Hdv12wd60MtM9Z5Olmn+nehe0QDAsRtRbJPvJ0Z91TusF0SuZRIvnM+S4l6EIP8leA==}
+
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
+    engines: {node: '>=20'}
+    hasBin: true
 
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
@@ -1954,6 +2005,10 @@ snapshots:
       xml: 1.0.1
       xml-js: 1.6.11
 
+  dsh-agent-compare@https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/030a235a54469a7f5d3733caaaeac1359a3d8cb8:
+    optionalDependencies:
+      playwright-core: 1.66.1
+
   dsh-at-file@https://codeload.github.com/FSMargoo/dsh-at-file/tar.gz/da602d1a8f1b417b8a1d8d4059e0f4cb1c353524:
     dependencies:
       zod: 4.6.7
@@ -2248,6 +2303,9 @@ snapshots:
   pako@1.0.11: {}
 
   partial-json@0.1.7: {}
+
+  playwright-core@1.66.1:
+    optional: true
 
   process-nextick-args@2.0.1: {}
 

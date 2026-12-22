@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@anysearch/anysearch-dsh':
+        specifier: github:anysearch-team/anysearch-dsh
+        version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618
       '@dhicoc/dsh-reverse-skill':
         specifier: github:dhicoc/dsh-reverse-skill
         version: https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/a4da9b7ec4b01d2516596213b14769945f071b7f
@@ -28,7 +31,7 @@ importers:
         version: https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa
       '@tencent-connect/dsh-qqbot':
         specifier: github:tencent-connect/dsh-qqbot
-        version: https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/0f84f1f5610cfae8a24ea3c9ac2a280ac8e762a7(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/0f84f1f5610cfae8a24ea3c9ac2a280ac8e762a7
       '@uumit-ai/dsh-uumit-remote':
         specifier: github:uumit-ai/dsh-uumit-remote
         version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/9e64809f6db492f5eff4381cb90ddbbb7164c215
@@ -115,6 +118,19 @@ packages:
     peerDependenciesMeta:
       zod:
         optional: true
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618':
+    resolution: {gitHosted: true, integrity: sha512-vKF7dxztsY283BzNSrW40lPKD+1Svor8v75OqPvapNC59K9yycrtp5Xv5QrfJ6k0ju6Hz8qqSGQLqoZ0ZD9yIA==, tarball: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618}
+    version: 0.2.0
+    engines: {node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '*'
+      '@deepseek-ai/dsh-credentials': '*'
+      '@deepseek-ai/dsh-system-prompt': '*'
+      '@deepseek-ai/dsh-tool-web': '*'
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/dsh-typert-protocol': '*'
+      '@deepseek-ai/dsh-web': '*'
 
   '@aws-crypto/sha256-browser@5.2.0':
     resolution: {integrity: sha512-AXfN/lGotSQwu6HNcEsIASo7kWXZ5HYWvfOmSNKDsEqC4OashTp8alTmaz+F7TC2L083SFv5RdB+qU3Vs1kZqw==}
@@ -2689,6 +2705,10 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/feaf2e003bacd06d00e80421ae13bcc2decc3618':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+
   '@aws-crypto/sha256-browser@5.2.0':
     dependencies:
       '@aws-crypto/sha256-js': 5.2.0
@@ -3623,7 +3643,7 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@tencent-connect/dsh-qqbot@https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/0f84f1f5610cfae8a24ea3c9ac2a280ac8e762a7(@deepseek-ai/schemastery@3.19.0)':
+  '@tencent-connect/dsh-qqbot@https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/0f84f1f5610cfae8a24ea3c9ac2a280ac8e762a7':
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       '@tencent-connect/qqbot-connector': 1.2.0

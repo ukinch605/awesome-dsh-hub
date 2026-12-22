@@ -56,6 +56,9 @@ importers:
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/98c65f897972203f1ca82ef90b7e68aa52b90018
       dsh-drawai:
         specifier: github:fourzkw/dsh-drawai
         version: https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/e672a7a780f97861696c1722768d30c09ea6e660
@@ -1115,6 +1118,16 @@ packages:
       - '@deepseek-ai/schemastery'
       - '@standard-schema/spec'
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/98c65f897972203f1ca82ef90b7e68aa52b90018:
+    resolution: {gitHosted: true, integrity: sha512-D6ktRWiW8f2uZwEaxmNOXn/7cx0z7mqX85yUXMOSYXrzC+N8o/g6TjviusTeqcc1GWB1BgZ5Uc9lmguIZO1ZTg==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/98c65f897972203f1ca82ef90b7e68aa52b90018}
+    version: 0.10.7
+    engines: {dsh: '>=0.2.1-rc.1 <0.4.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
+
   dsh-drawai@https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/e672a7a780f97861696c1722768d30c09ea6e660:
     resolution: {gitHosted: true, integrity: sha512-UHVCbGPbkwpHefFOI5yORJakT7LbRrhjAk0ZMouAsVa0gOek1U5ZM50vuj2mkauQ55ykWu5NrqqtBJUsXynmsA==, tarball: https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/e672a7a780f97861696c1722768d30c09ea6e660}
     version: 0.4.9
@@ -1951,6 +1964,10 @@ packages:
 
   undici@8.12.3:
     resolution: {integrity: sha512-+fdndUTwBP86cVjihTp21hZHo7d6oj1c/47XPA3lL8mM0XHs+C4EkcjmgRsFnFk2f/UONGDy9ItBItmXsLOQHw==}
+    engines: {node: '>=22.19.0'}
+
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
     engines: {node: '>=22.19.0'}
 
   universalify@2.0.1:
@@ -2979,6 +2996,11 @@ snapshots:
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a: {}
 
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/98c65f897972203f1ca82ef90b7e68aa52b90018:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.4.3
+
   dsh-drawai@https://codeload.github.com/fourzkw/dsh-drawai/tar.gz/e672a7a780f97861696c1722768d30c09ea6e660:
     dependencies:
       '@babel/parser': 7.28.5
@@ -3710,6 +3732,8 @@ snapshots:
   undici@6.29.2: {}
 
   undici@8.12.3: {}
+
+  undici@8.14.1: {}
 
   universalify@2.0.1: {}
 

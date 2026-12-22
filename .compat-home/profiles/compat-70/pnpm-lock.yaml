@@ -20,9 +20,12 @@ importers:
       '@michengai/dsh-skills-manager':
         specifier: github:MichengAI/dsh-skills-manager
         version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/ad17971746023a3daa5e7ffef4ba8ba263e58833
+      '@mnemon-dev/dsh-mnemon':
+        specifier: github:mnemon-dev/mnemon
+        version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/556404e66b0532d25dd53c3b78de702820bbf90a(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.18.5)(react@19.3.1)
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c
       '@tencent-connect/dsh-qqbot':
         specifier: github:tencent-connect/dsh-qqbot
         version: https://codeload.github.com/tencent-connect/dsh-qqbot/tar.gz/bd3040b0dc1d06f73d41de8c580f3b0611f3bdef
@@ -181,6 +184,11 @@ packages:
       '@deepseek-ai/dsh-web-app': '>=0.2.2-rc.1 <0.3.0-0'
       react: ^18.2.0
       react-dom: ^18.2.0
+
+  '@mnemon-dev/dsh-mnemon@https://codeload.github.com/mnemon-dev/mnemon/tar.gz/556404e66b0532d25dd53c3b78de702820bbf90a':
+    resolution: {gitHosted: true, integrity: sha512-1bwL2XhzWfAgEdXcbaP4v+s0QOUWcKZtb2G0Q38pOaAZ+6l0fAr2J0hXyS6h4omAMr4nj50g5rvhfrXEKqWZ2Q==, tarball: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/556404e66b0532d25dd53c3b78de702820bbf90a}
+    version: 0.1.0
+    engines: {node: '>=20'}
 
   '@modelcontextprotocol/sdk@1.32.2':
     resolution: {integrity: sha512-SWsVtH/0vULSQStoZ6xxH2K09Li8fXYTMC64ZeogCdpZ3XSi1eCPOByV1OpuJxuI3OcmHhosDWYyii07tpPsLw==}
@@ -675,6 +683,164 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-OfAkRTJhL+kqs4DHkkftfdvP6FJnnqb2TPDk8iuVeTo8xgUGvzRW467xmpgJw6mkzyNP70ElnzH3+nlzUYw91g==, tarball: https://codeload.github.com/woniuniuniu/dsh-media-desk/tar.gz/fc237f3388d048f51c3145cfd411dbb80ba2b388}
     version: 2.6.2
     engines: {dsh: '>=0.2.1-rc.5 <0.3.0', node: '>=20'}
+
+  dsh-mnemon-provider-byterover@0.5.13:
+    resolution: {integrity: sha512-287T2ITRYh8uuV7IMlOHXBkgJ7KxqbvuVPBeV6oQHkxUr70pA7KhlFc3HfbP2UdyQJ9eASAmLY1XSsMMnosE7w==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-hindsight@0.5.11:
+    resolution: {integrity: sha512-NzCtMf74iImjzU4p3euXa0Y/08SqtXVhtuDg/ltzrdb6PVCuCKQ/I/R5qRF9WnUBpOy1pgNEpETIh/xXJkF21g==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-holographic@0.5.12:
+    resolution: {integrity: sha512-nrZmvOVg2/xCMuarZCdR9DL00r3mysioOGdZh6XiqR/CuzuYhVNd/DN/xQLmSe+3c3uA3QiSG2Uc7UMngY0IZA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-honcho@0.5.8:
+    resolution: {integrity: sha512-r/0lkPkBdoeNQhY8HBqZFDksmVwAvsPNl7AzEbZvWEg5/bTCdC1KehaPzaYOUGpPTx+axowLS2scUpUVEjXXAg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-mem0@0.5.8:
+    resolution: {integrity: sha512-IusT76FWpzvQUhThJASDBABquz/a2hHpI46uRDHyCRH4CL8RLTtAAo/FxvGXurLyYaIZ8EOjfkN9L61s35oTBA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-mnemon-native@0.5.13:
+    resolution: {integrity: sha512-0VZgq4DHR5uM0u3dokGQnF0K7MkIvd8XJMYqK+Klco8gEN4+EbVL3gCVm3X7BDSTRNQijZ47a+pKn06LrD0lqg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-openviking@0.5.14:
+    resolution: {integrity: sha512-pv07cWWOrOHZBc7/GIY9+2ZvuKYhdHMjv4rDaCLkDTteRT52QVlL2OkbzapnQfJG7e5JAsS41aJdAQS86PGECQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-retaindb@0.5.10:
+    resolution: {integrity: sha512-rv8/zUJ5AyxW3/K1TqUM1YFCKoIF7yBitVc9M+n0rkvQm61TSo/mYsavElGSfAUvmRuYV1sO/J+8cDlbuekPOg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-supermemory@0.5.9:
+    resolution: {integrity: sha512-EP8xzC6XmAvAgYVTTej+WYPSZmou+Wa5Fqyr5WGa/8aVXOokELHU405q6HtRnlpfRxJZeA3WIwtO7rG/vzIaiw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-source-documents@0.6.13:
+    resolution: {integrity: sha512-xRHxr+Yy5FHeg9ekXxgk9PpxL52ASU1Kiz7L4qkGhNMESts1VYRcjFzVaGLJzzmBm+gGx/gUZBaMEXX46EofqA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.40
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-source-memory-spaces@0.5.42:
+    resolution: {integrity: sha512-9NcPhxmYFfLCB8Kvoz0a2qfMHphI9rC+/8UILoLujRByDdCcj0A9WfOXMWXiJIkr491M316pMfcGMXMZwW+71g==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.19
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-source-runtime@0.5.30:
+    resolution: {integrity: sha512-uwF2W0AibMuuR/BZ0aHtniq5qXk7m5tFRKrGledDwv24NJQI1JPeu6FdDdvuOxSVT9LuubEnUvyjLi+TgHTnsw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-source-skills@0.6.3:
+    resolution: {integrity: sha512-ESlmvbQr4h1NsvyVXVMGeY5+wG6hLlOnK+D0dyTWxDVVD6ftC7t6OIzLMekRWsQBmXxPzaSrWi70vHzuSu8DDg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.37
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-strategy-auto-capture@0.5.10:
+    resolution: {integrity: sha512-GjefXYA/3xqAzX6WQLec7pXs3/3NwyfPteo5qlRqfWkVNZDtfP43WKVjwprzScSTNh6zrGTiFpp2wyzfrBj32g==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17
+
+  dsh-mnemon-strategy-default-three-tier@0.5.21:
+    resolution: {integrity: sha512-4D7WfyYuVkBbzxj9ZbQ3QO7K+sMl5cTLXkJMbfzLNvt2bLneGKHDcz96pXYEifryPoohBS9/opwe+0LQ9Y/Wyg==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43
+
+  dsh-mnemon-strategy-general@0.5.8:
+    resolution: {integrity: sha512-Dzoxy3pjQzF1Lf/b5V4x/WBY7GI5FdKHj+pd7PJ47kIEuYBkXl5uJAJlp/4Yx9keNzsiyNpOzysgYyDNyerzaA==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43
+
+  dsh-mnemon-strategy-light-context@0.5.10:
+    resolution: {integrity: sha512-lYxOwnaVfrJcBZNfA+rh4j79sfIMKUENnuoLGxOK85ugTCAbPnGBNZu8H0FIhW6zbDqtFICSTcnQL+5ISH1T2g==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17
+
+  dsh-mnemon-strategy-scoped@0.5.10:
+    resolution: {integrity: sha512-LFArIfQr7nznxoLTIqoHawp0RQwNBK7i5QM0jmyv3Z80VEmoFJhMQiJr560b3DrItNS8nWZIJXj186joUPlbUw==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17
+
+  dsh-mnemon@0.5.72:
+    resolution: {integrity: sha512-JONTW5p9Kh78BTwWPWz7juRHqNZw3Gnf+thBC18kjfhxBk/XzkSUxvBWFPvq6lLMzSDEygkBfZPqOOY5m77+Pw==}
+    engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0', node: '>=20'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.4 || >=4.2.0-alpha.1 <5.0.0-0
+      '@deepseek-ai/dsh-app-boot': '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0'
+      '@deepseek-ai/dsh-typert-protocol': '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0'
+      react: ^18.2.0 || ^19.0.0
+      react-dom: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-app-boot':
+        optional: true
+      '@deepseek-ai/dsh-typert-protocol':
+        optional: true
 
   dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86:
     resolution: {gitHosted: true, integrity: sha512-/nQgQxYQ7b980RhQ5WHGRbiQBeQdwR+VzZ6U4t2x5fw1px1bMRWj/t7CWgFuQ93euReFSzWh7kWf07nTKTow6Q==, tarball: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86}
@@ -1247,6 +1413,11 @@ packages:
     engines: {node: '>= 14.6'}
     hasBin: true
 
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
+    hasBin: true
+
   yargs-parser@18.1.3:
     resolution: {integrity: sha512-o50j0JeToy/4K6OZcaQmW6lyXXKhq7csREXcDwk2omFPJEwUNOVtJKvmDr9EI1fAJZUyZcRF7kxGBWmRXudrCQ==}
     engines: {node: '>=6'}
@@ -1301,6 +1472,16 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
+  '@mnemon-dev/dsh-mnemon@https://codeload.github.com/mnemon-dev/mnemon/tar.gz/556404e66b0532d25dd53c3b78de702820bbf90a(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    transitivePeerDependencies:
+      - '@deepseek-ai/cordis'
+      - '@deepseek-ai/dsh-app-boot'
+      - '@deepseek-ai/dsh-typert-protocol'
+      - react
+      - react-dom
+
   '@modelcontextprotocol/sdk@1.32.2':
     dependencies:
       '@hono/node-server': 2.1.5(hono@4.13.14)
@@ -1323,7 +1504,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.18.5)(react@19.3.1)':
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       react: 19.3.1
@@ -1690,6 +1871,118 @@ snapshots:
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/0243a77451a2ffa97a43114c6b39232544704101: {}
 
   dsh-media-desk@https://codeload.github.com/woniuniuniu/dsh-media-desk/tar.gz/fc237f3388d048f51c3145cfd411dbb80ba2b388: {}
+
+  dsh-mnemon-provider-byterover@0.5.13(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-hindsight@0.5.11(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-holographic@0.5.12(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-honcho@0.5.8(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-mem0@0.5.8(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-mnemon-native@0.5.13(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-openviking@0.5.14(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-retaindb@0.5.10(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-provider-supermemory@0.5.9(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-source-documents@0.6.13(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      react: 19.3.1
+
+  dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      react: 19.3.1
+
+  dsh-mnemon-source-runtime@0.5.30(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+    optionalDependencies:
+      react: 19.3.1
+
+  dsh-mnemon-source-skills@0.6.3(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      yaml: 2.9.1
+    optionalDependencies:
+      react: 19.3.1
+
+  dsh-mnemon-strategy-auto-capture@0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-strategy-default-three-tier@0.5.21(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-strategy-general@0.5.8(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-strategy-light-context@0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon-strategy-scoped@0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+    dependencies:
+      dsh-mnemon: 0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+
+  dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+    dependencies:
+      '@deepseek-ai/cosmokit': 1.8.6
+      '@deepseek-ai/schemastery': 3.18.5
+      dsh-mnemon-provider-byterover: 0.5.13(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-hindsight: 0.5.11(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-holographic: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-honcho: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-mem0: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-mnemon-native: 0.5.13(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-openviking: 0.5.14(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-retaindb: 0.5.10(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-provider-supermemory: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-source-documents: 0.6.13(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      dsh-mnemon-source-memory-spaces: 0.5.42(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      dsh-mnemon-source-runtime: 0.5.30(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      dsh-mnemon-source-skills: 0.6.3(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      dsh-mnemon-strategy-auto-capture: 0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-strategy-default-three-tier: 0.5.21(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-strategy-general: 0.5.8(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-strategy-light-context: 0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      dsh-mnemon-strategy-scoped: 0.5.10(dsh-mnemon@0.5.72(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      fflate: 0.8.3
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      yaml: 2.9.1
+      zod: 4.6.7
 
   dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/98e3cf74cd07a96db0ed5f00ddd7b59b7a440f86: {}
 
@@ -2242,6 +2535,8 @@ snapshots:
   y18n@4.0.3: {}
 
   yaml@2.8.1: {}
+
+  yaml@2.9.1: {}
 
   yargs-parser@18.1.3:
     dependencies:
