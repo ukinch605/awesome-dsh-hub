@@ -20,6 +20,9 @@ importers:
       '@graysilver/dsh-evolve-modes':
         specifier: github:GraySilver/dsh-evolve-modes
         version: https://codeload.github.com/GraySilver/dsh-evolve-modes/tar.gz/1b8753fc905e440cedc06e78a20176398a8b2aff
+      '@liustack/modsearch':
+        specifier: github:liustack/modsearch
+        version: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060
       '@ljwei-stak/dsh-model-route-bot':
         specifier: github:Alice-Marx/dsh-model-router
         version: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/141d2ca5bd80497298f7e8777cdb8c8640e75084(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(zod@4.4.3)
@@ -64,7 +67,7 @@ importers:
         version: https://codeload.github.com/csyangwen/dsh-memory-evolve/tar.gz/44b6b3eb65a1d50ceba0afb2c13acdd4a8b81423
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
-        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7a623847742a112a3035195dc4bba22d7ff3df60(@deepseek-ai/schemastery@3.18.5)
+        version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7a623847742a112a3035195dc4bba22d7ff3df60
       dsh-purge:
         specifier: github:ZXEB/dsh-purge
         version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/29b8e957c469ce102a7ceadddf76a8fb4c35c241
@@ -290,6 +293,12 @@ packages:
 
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
+
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    resolution: {gitHosted: true, integrity: sha512-jpmG1DCBJXdd9xHFd7fo8kKrw39HW8IMoLU762FTP8VAYMyW/8gvUTQOHd9pedpe7wleMGV3j5ZXBiQmqgdp8A==, tarball: https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060}
+    version: 5.10.17
+    engines: {node: '>=22.13'}
+    hasBin: true
 
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67':
     resolution: {gitHosted: true, integrity: sha512-jKiKEoI/PLqxzIvXTNZLHQLRqwRdbhp2olGCyerkC07jraJ1Tl4F5I80jgubZVtyYMdIWbFcrrX/io4HuTB5Hg==, tarball: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67}
@@ -572,6 +581,10 @@ packages:
 
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
+
+  commander@13.1.0:
+    resolution: {integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==}
+    engines: {node: '>=18'}
 
   cosmokit@1.8.1:
     resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
@@ -1540,6 +1553,11 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/4adb573bfb3332dc05da89debb26ba52fd86d060':
+    dependencies:
+      commander: 13.1.0
+      undici: 7.30.2
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/025076f43d488f159cc2e3ec2a421ec3f26a5f67(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(zod@4.4.3)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -1772,6 +1790,8 @@ snapshots:
 
   color-name@1.1.4: {}
 
+  commander@13.1.0: {}
+
   cosmokit@1.8.1: {}
 
   data-uri-to-buffer@4.0.1: {}
@@ -1910,7 +1930,7 @@ snapshots:
       yaml: 2.9.1
       zod: 4.4.3
 
-  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7a623847742a112a3035195dc4bba22d7ff3df60(@deepseek-ai/schemastery@3.18.5):
+  dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/7a623847742a112a3035195dc4bba22d7ff3df60:
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
       bonjour-service: 1.4.4

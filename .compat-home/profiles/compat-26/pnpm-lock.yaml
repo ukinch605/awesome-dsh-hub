@@ -35,6 +35,9 @@ importers:
       dsh-deja:
         specifier: github:vshulcz/deja-vu
         version: https://codeload.github.com/vshulcz/deja-vu/tar.gz/cee303684664924f5fcf622bb15a61ee4f5fa7bf
+      dsh-free-search:
+        specifier: github:DDDMUC/dsh-free-search
+        version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/5b9eef650f8d22402d4992c62556af53a30b3cd2(@deepseek-ai/schemastery@3.18.5)(react@18.3.1)
       dsh-harmony-next:
         specifier: github:linhay/harmony-next.skills
         version: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/880420ccaede758845daa3e86154c4e02e6f2249
@@ -549,6 +552,41 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-/Ntex/fPCxgW/8Sfo/naETlwHD87mhwI9j2yJyF121ZeZ/m5yFV0434+35uxr32vOaEZvHDi+gLkXK0sxXMHUg==, tarball: https://codeload.github.com/vshulcz/deja-vu/tar.gz/cee303684664924f5fcf622bb15a61ee4f5fa7bf}
     version: 0.24.0
     engines: {node: '>=18'}
+
+  dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/5b9eef650f8d22402d4992c62556af53a30b3cd2:
+    resolution: {gitHosted: true, integrity: sha512-f2nyJf0lbWMIXT2z9K0H0o0D0CtX+j0ECAXWI70Fw4v24ZcrvUudGF7qd/2XIvo1dxkJlk5DDbrbwLgxVp6Vaw==, tarball: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/5b9eef650f8d22402d4992c62556af53a30b3cd2}
+    version: 1.4.7
+    engines: {dsh: '>=0.2.1-rc.2 <0.4.0-0', node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+      '@deepseek-ai/dsh-client-ui-commands': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/dsh-client-ui-plugin-manager': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/dsh-client-ui-renderer': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/dsh-settings': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/dsh-tools': ^0.1.7-rc.1 || ^0.2.0-rc.1 || ^0.3.0-0
+      '@deepseek-ai/schemastery': '>=3.18.4 <4'
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-commands':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-plugin-manager':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-renderer':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-sidebar-right':
+        optional: true
+      '@deepseek-ai/dsh-settings':
+        optional: true
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      react:
+        optional: true
 
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/880420ccaede758845daa3e86154c4e02e6f2249:
     resolution: {gitHosted: true, integrity: sha512-E1LkQtH6JO3XE6fg1v2d0R/FWVtJrc0z+3NhvARbg5XE2glXjCFGq4q7YhV6r39iUTv8gYw+sj3yCxnohmE+pw==, tarball: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/880420ccaede758845daa3e86154c4e02e6f2249}
@@ -1557,6 +1595,11 @@ snapshots:
   dsh-deja@https://codeload.github.com/vshulcz/deja-vu/tar.gz/cee303684664924f5fcf622bb15a61ee4f5fa7bf:
     dependencies:
       '@vshulcz/deja-vu': 0.24.0
+
+  dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/5b9eef650f8d22402d4992c62556af53a30b3cd2(@deepseek-ai/schemastery@3.18.5)(react@18.3.1):
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      react: 18.3.1
 
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/880420ccaede758845daa3e86154c4e02e6f2249: {}
 

@@ -38,6 +38,9 @@ importers:
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/47f8cda175ed3bf73162fa3dc47a4c0d3874a542
+      dsh-bili-scroll:
+        specifier: github:c1overzz/dsh-bili-scroll
+        version: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
         version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/61fc0cc23474be40c072af2c8bf2f99701ecf519
@@ -1203,6 +1206,19 @@ packages:
 
   dijkstrajs@1.0.3:
     resolution: {integrity: sha512-qiSlmBq9+BCdCA/L46dw8Uy93mloxsPSbwnm5yrKn2vMPiy8KyAskTF6zuV/j5BMsmOGZDPs7KjU+mjb670kfA==}
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    resolution: {gitHosted: true, integrity: sha512-onXUMAa2c8Xu/Z4gbhAmJV4HpE2CruvtjaG2MG8Yk9wTNc4k6mFqlVsD76S9ZU+LUIiD+IGwHOmJ+cBztO+XWA==, tarball: https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975}
+    version: 2.5.3
+    engines: {dsh: '>=0.1.7-rc.1', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/schemastery': '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/61fc0cc23474be40c072af2c8bf2f99701ecf519:
     resolution: {gitHosted: true, integrity: sha512-vDGiVWERoFuu1f1cUqxJ6TEpGAnDtLulxvBlC0EymXsMBpo+h07M3Pn/6mQx86+ckbvryuB923DXy2Onz3E5lQ==, tarball: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/61fc0cc23474be40c072af2c8bf2f99701ecf519}
@@ -3225,6 +3241,10 @@ snapshots:
   diff@9.0.0: {}
 
   dijkstrajs@1.0.3: {}
+
+  dsh-bili-scroll@https://codeload.github.com/c1overzz/dsh-bili-scroll/tar.gz/9af983215cfe82117dff870b0d38021e53d18975:
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/61fc0cc23474be40c072af2c8bf2f99701ecf519:
     optionalDependencies:
