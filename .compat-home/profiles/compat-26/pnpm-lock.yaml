@@ -47,6 +47,9 @@ importers:
       dsh-toy:
         specifier: github:c3ll256/dsh-toy
         version: https://codeload.github.com/c3ll256/dsh-toy/tar.gz/51b582507aa8aad8332e1a5b5a0bc2ae607f4860
+      dsh-uumit-remote:
+        specifier: github:uumit-ai/dsh-uumit-remote
+        version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/a05a1bd2abfada24429161c344d0a5df144fbead
       eac-design-world:
         specifier: github:Ebony-Vinyl/EAC-design-world
         version: https://codeload.github.com/Ebony-Vinyl/EAC-design-world/tar.gz/5ec98987fb93b1ff4f17cbe3e567e1a3bcbee4d5
@@ -610,6 +613,11 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-tools':
         optional: true
+
+  dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/a05a1bd2abfada24429161c344d0a5df144fbead:
+    resolution: {gitHosted: true, integrity: sha512-d2vfz8Kgb2NMmN1itLzVEXWZmQnPbrvBfbsfdQrtzU6ZZXLMme/R2OMvBK/c0Jk+YPZauaAwd9ozp8BZIGenWw==, tarball: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/a05a1bd2abfada24429161c344d0a5df144fbead}
+    version: 0.2.5
+    engines: {dsh: '>=0.2.1-rc.2', node: ^22.19.0 || >=24.0.0}
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -1612,6 +1620,8 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
+
+  dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/a05a1bd2abfada24429161c344d0a5df144fbead: {}
 
   dunder-proto@1.0.1:
     dependencies:

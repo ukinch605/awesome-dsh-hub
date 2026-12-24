@@ -20,6 +20,9 @@ importers:
       '@mnemon-dev/dsh-mnemon':
         specifier: github:mnemon-dev/mnemon
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/d739477aba3a5425d14e8a4a785cccd70ad9dedf
+      '@model-go/dsh-modelgo-provider':
+        specifier: github:modelgo/dsh-modelgo-provider
+        version: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/1fccb20a1292fc259677d9e09c36307f0a6cf430(@deepseek-ai/schemastery@3.20.1)
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
         version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd
@@ -541,6 +544,28 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-piXjgqDioKjvjPYjiaoJc7ezlCthmSsOeRLiG9B5QyC9gPmGG+KLfkgChkxEnn2U9l2LhZkWR02vEEI/ifDEWQ==, tarball: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/d739477aba3a5425d14e8a4a785cccd70ad9dedf}
     version: 0.1.0
     engines: {node: '>=20'}
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/1fccb20a1292fc259677d9e09c36307f0a6cf430':
+    resolution: {gitHosted: true, integrity: sha512-va7u3xgg+pXx4ZTSTp7wP/1OH9DKsnQ8jJT+8C056OJAfGqshieTjr4mSBeh3yica9IRm/kfX/fFEEpk5XE19g==, tarball: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/1fccb20a1292fc259677d9e09c36307f0a6cf430}
+    version: 0.13.0
+    engines: {dsh: '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0', node: '>=22.19.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/schemastery': ^3.18.1 || ~3.20.2-alpha.3
+      '@earendil-works/pi-ai': '>=1.0.0 <2.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
+        optional: true
 
   '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd':
     resolution: {gitHosted: true, integrity: sha512-43vkZ985oJtBMPqsgPHUSD5gT/a/f9WtNyU45yNAnMy1op7qCjbO7yGBNV7jklU89kUpuS4GRWqY0+0Y8+z8fA==, tarball: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd}
@@ -2590,6 +2615,10 @@ snapshots:
       - '@deepseek-ai/dsh-typert-protocol'
       - react
       - react-dom
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/1fccb20a1292fc259677d9e09c36307f0a6cf430(@deepseek-ai/schemastery@3.20.1)':
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.20.1
 
   '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd':
     dependencies:
