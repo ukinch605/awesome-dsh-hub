@@ -47,6 +47,9 @@ importers:
       dsh-dafeiyu:
         specifier: github:QCYTSN/dsh-dafeiyu
         version: https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a
+      dsh-dl-server:
+        specifier: github:Jestions-dev/dsh-download-server
+        version: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/6204e53677fc7110ec89e4f7ec641e548c134a16
       dsh-fish-memory:
         specifier: github:Yuuyuko-uu/dsh-fish-memory
         version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543
@@ -661,6 +664,16 @@ packages:
       - '@deepseek-ai/cosmokit'
       - '@deepseek-ai/schemastery'
       - '@standard-schema/spec'
+
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/6204e53677fc7110ec89e4f7ec641e548c134a16:
+    resolution: {gitHosted: true, integrity: sha512-WJ7aKBapgzpaD9I2i6Sy3hPmZoQXoZt2umyEJS5pih6Wru0k4A+Lww142RWRvG2xvRV8zx/i7/1sMXXoZB07yA==, tarball: https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/6204e53677fc7110ec89e4f7ec641e548c134a16}
+    version: 0.10.9
+    engines: {dsh: '>=0.2.1-rc.1 <0.4.0-0', node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/dsh-storage-domain': '>=0.2.0-rc.1 <0.3.0-0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-storage-domain':
+        optional: true
 
   dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543:
     resolution: {gitHosted: true, integrity: sha512-wc7GCgIEKxehjBTYuTilY5MhMK/+0NU/m5bv3nH4fVJks5heM1Ih67sPlkiWQVkPQmC8VLsO/mKkdYv8RXEcKQ==, tarball: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543}
@@ -1363,6 +1376,10 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
+
   unpipe@1.0.0:
     resolution: {integrity: sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==}
     engines: {node: '>= 0.8'}
@@ -1865,6 +1882,11 @@ snapshots:
       '@deepseek-ai/schemastery': 3.18.5
 
   dsh-dafeiyu@https://codeload.github.com/QCYTSN/dsh-dafeiyu/tar.gz/084323845ab82b68d5388d5c638bec09d8544a8a: {}
+
+  dsh-dl-server@https://codeload.github.com/Jestions-dev/dsh-download-server/tar.gz/6204e53677fc7110ec89e4f7ec641e548c134a16:
+    dependencies:
+      undici: 8.14.1
+      zod: 4.6.7
 
   dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543: {}
 
@@ -2506,6 +2528,8 @@ snapshots:
       mime-types: 3.0.2
 
   undici-types@6.21.0: {}
+
+  undici@8.14.1: {}
 
   unpipe@1.0.0: {}
 
