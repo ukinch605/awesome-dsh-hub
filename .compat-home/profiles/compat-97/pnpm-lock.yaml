@@ -68,6 +68,9 @@ importers:
       dsh-computer-use-win:
         specifier: github:Yu-tao-Li/dsh-computer-use-win
         version: https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/ea51c87614d51864aa15ceee7c7287d148d9f5de
+      dsh-craft-anything:
+        specifier: github:Fanqi89/dsh-craft-anything
+        version: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0
       dsh-custom-skin:
         specifier: github:SLin-code/dsh-custom-skin
         version: https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633
@@ -895,6 +898,16 @@ packages:
     hasBin: true
     peerDependencies:
       '@deepseek-ai/dsh-mcp-client': '>=0.1.0 <0.3.0 || 0.1.0-rc.2 || 0.1.0-rc.6 || 0.1.0-rc.7 || 0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.2-rc.1'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-mcp-client':
+        optional: true
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0:
+    resolution: {gitHosted: true, integrity: sha512-vkEXSqnpx56/IpL2/MDL7kvq6kJHS5zansr936o8DQ3/QvlySKIG4FU1FwE3XWV0DUim14lveJMp+Jpv29eCqg==, tarball: https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0}
+    version: 0.7.3
+    engines: {dsh: '>=0.2.1-rc.2'}
+    peerDependencies:
+      '@deepseek-ai/dsh-mcp-client': '>=0.2.0-rc.2'
     peerDependenciesMeta:
       '@deepseek-ai/dsh-mcp-client':
         optional: true
@@ -2454,6 +2467,8 @@ snapshots:
   dsh-computer-use-win@https://codeload.github.com/Yu-tao-Li/dsh-computer-use-win/tar.gz/ea51c87614d51864aa15ceee7c7287d148d9f5de:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.18.5
+
+  dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
 
   dsh-custom-skin@https://codeload.github.com/SLin-code/dsh-custom-skin/tar.gz/03d3117fa426d14df4e7a58248adfce094e94633:
     dependencies:

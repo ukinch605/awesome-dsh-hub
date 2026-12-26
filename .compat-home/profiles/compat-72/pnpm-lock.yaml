@@ -47,6 +47,9 @@ importers:
       dsh-claude-style:
         specifier: github:Nwflower/dsh-claude-style
         version: https://codeload.github.com/Nwflower/dsh-claude-style/tar.gz/47db9594b31cd190caead705b96960c8c7eafa8a
+      dsh-cost-meter:
+        specifier: github:Han-1413141/dsh-cost-meter
+        version: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/6a3bbf437e4d4c4f405efdfcbfef1366e9632c03
       dsh-ego-browser:
         specifier: github:Fisfzy/dsh-ego-browser
         version: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/72f40ae97db4f6ae458afdf2d5aa5b6679d825b0
@@ -408,6 +411,11 @@ packages:
   accepts@2.0.0:
     resolution: {integrity: sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng==}
     engines: {node: '>= 0.6'}
+
+  acorn@8.15.0:
+    resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
+    engines: {node: '>=0.4.0'}
+    hasBin: true
 
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
@@ -825,6 +833,16 @@ packages:
     peerDependenciesMeta:
       '@deepseek-ai/dsh-client-ui-primitives':
         optional: true
+
+  dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/6a3bbf437e4d4c4f405efdfcbfef1366e9632c03:
+    resolution: {gitHosted: true, integrity: sha512-ZMFblcTsFclkeypoNaxffe7GRA2MwAhSHqL7YGSeZfS+aCyKCnkvXVUIyObz8jhbOaKZ3LfIfXOYLcaszNF3Yg==, tarball: https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/6a3bbf437e4d4c4f405efdfcbfef1366e9632c03}
+    version: 1.9.130
+    engines: {node: '>=20'}
+    os: [darwin, linux, win32]
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.0.0-0 || >=0.2.0-0 || >=0.2.1-0 || >=0.2.2-0 || >=0.2.3-0 || >=0.3.0-0 || >=0.4.0-0'
+      '@deepseek-ai/dsh-home-paths': '>=0.0.0-0 || >=0.2.0-0 || >=0.2.1-0 || >=0.2.2-0 || >=0.2.3-0 || >=0.3.0-0 || >=0.4.0-0'
 
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/72f40ae97db4f6ae458afdf2d5aa5b6679d825b0:
     resolution: {gitHosted: true, integrity: sha512-RSSdmc8FBqaOpJ2yDsQ9Oqfi6f8hCrULCE3Gzx/2GqLMHzcrYyZXdgKuS6hcFvMgzOg/PntBEgI66Q6y6w5vTQ==, tarball: https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/72f40ae97db4f6ae458afdf2d5aa5b6679d825b0}
@@ -1574,6 +1592,11 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
+    engines: {node: '>=20'}
+    hasBin: true
+
   playwright@1.64.1:
     resolution: {integrity: sha512-HCrVhHr5QQuwYoswEUGTb7gGp522yflbv/ST8nF4sFWGuLjQCt17Q/EubpGGSNKYn1tsTCPZxqHhHCfVURu7UA==}
     engines: {node: '>=20'}
@@ -2209,6 +2232,8 @@ snapshots:
       mime-types: 3.0.2
       negotiator: 1.1.0
 
+  acorn@8.15.0: {}
+
   agent-base@7.1.4: {}
 
   ajv-formats@3.0.1:
@@ -2563,6 +2588,11 @@ snapshots:
       '@deepseek-ai/schemastery': 3.18.5
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
+
+  dsh-cost-meter@https://codeload.github.com/Han-1413141/dsh-cost-meter/tar.gz/6a3bbf437e4d4c4f405efdfcbfef1366e9632c03:
+    dependencies:
+      acorn: 8.15.0
+      playwright-core: 1.66.1
 
   dsh-ego-browser@https://codeload.github.com/Fisfzy/dsh-ego-browser/tar.gz/72f40ae97db4f6ae458afdf2d5aa5b6679d825b0:
     dependencies:
@@ -3164,6 +3194,8 @@ snapshots:
   pkce-challenge@5.0.1: {}
 
   playwright-core@1.64.1: {}
+
+  playwright-core@1.66.1: {}
 
   playwright@1.64.1:
     dependencies:

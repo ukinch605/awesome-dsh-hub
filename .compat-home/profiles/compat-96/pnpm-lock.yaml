@@ -71,6 +71,9 @@ importers:
       dsh-jev-decision-model:
         specifier: github:Devin-AXIS/jev-dsh-decision
         version: https://codeload.github.com/Devin-AXIS/jev-dsh-decision/tar.gz/adc88caa9bf174d367e79a5f254c7936bcef088e
+      dsh-plugin:
+        specifier: github:dshplugin/dsh-plugin-hub
+        version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
         version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e
@@ -1761,6 +1764,16 @@ packages:
       '@deepseek-ai/dsh-sandbox-policy':
         optional: true
       '@deepseek-ai/dsh-tool-executor-native':
+        optional: true
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f:
+    resolution: {gitHosted: true, integrity: sha512-bDsS/Oeap9iZGQofGRxaArHEZ0+/b9PEuD2MFNB6qIXVsDdsmF+xZRSFShmiJ5LWrHXYszeQuOApePFNsBraqw==, tarball: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f}
+    version: 2.6.0
+    engines: {node: '>=22.6'}
+    peerDependencies:
+      '@deepseek-ai/cordis': 4.0.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
         optional: true
 
   dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/f979852c55d3eecfce7c7f359f3d2c84cc610f86:
@@ -4520,6 +4533,8 @@ snapshots:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f: {}
 
   dsh-purge@https://codeload.github.com/ZXEB/dsh-purge/tar.gz/f979852c55d3eecfce7c7f359f3d2c84cc610f86: {}
 

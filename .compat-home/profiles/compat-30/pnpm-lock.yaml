@@ -26,6 +26,9 @@ importers:
       brooks-lint:
         specifier: github:hyhmrright/brooks-lint
         version: https://codeload.github.com/hyhmrright/brooks-lint/tar.gz/5e2d4b92e8e11a0af7e0da6fc074a13b3cf9288c
+      cc-safety-net:
+        specifier: github:kenryu42/cc-safety-net
+        version: https://codeload.github.com/kenryu42/cc-safety-net/tar.gz/1b62a6b1e245235ad3139bed54772a79074722de
       ds-harness-remote:
         specifier: github:liguobao/ds-harness-remote
         version: https://codeload.github.com/liguobao/ds-harness-remote/tar.gz/9e4ea99f52e91f8681177f54cbbb0eacc7c13b34
@@ -257,6 +260,20 @@ packages:
   camelcase@5.3.1:
     resolution: {integrity: sha512-L28STB170nwWS63UjtlEOE3dldQApaJXZkOI1uMFfzf3rRuPegHaHesyee+YxQ+W6SvRDQV6UrdOdRiR153wJg==}
     engines: {node: '>=6'}
+
+  cc-safety-net@https://codeload.github.com/kenryu42/cc-safety-net/tar.gz/1b62a6b1e245235ad3139bed54772a79074722de:
+    resolution: {gitHosted: true, integrity: sha512-xcR/yy2/HfjaLc6+Q04RnhK3EHINwjsv0UZFc2jzt0JAfRnWcm05pWxlw7B+KeRS8tLfEOgmdOLjoADBZQ/aIA==, tarball: https://codeload.github.com/kenryu42/cc-safety-net/tar.gz/1b62a6b1e245235ad3139bed54772a79074722de}
+    version: 2.12.0
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      '@opencode-ai/plugin': ^1.18.29
+      '@opencode/plugin': ^2.0.6
+    peerDependenciesMeta:
+      '@opencode-ai/plugin':
+        optional: true
+      '@opencode/plugin':
+        optional: true
 
   chownr@3.0.0:
     resolution: {integrity: sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==}
@@ -889,6 +906,8 @@ snapshots:
       - supports-color
 
   camelcase@5.3.1: {}
+
+  cc-safety-net@https://codeload.github.com/kenryu42/cc-safety-net/tar.gz/1b62a6b1e245235ad3139bed54772a79074722de: {}
 
   chownr@3.0.0: {}
 

@@ -14,6 +14,9 @@ importers:
       '@anysearch/anysearch-dsh':
         specifier: github:anysearch-team/anysearch-dsh
         version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/d20ab97727b36b4341977e53d7c9b7d2e93d3d03
+      '@liustack/modsearch':
+        specifier: github:liustack/modsearch
+        version: https://codeload.github.com/liustack/modsearch/tar.gz/2858b132c3686994b61db89d3ac448a2358a9edf
       '@ljwei-stak/dsh-model-router':
         specifier: github:Alice-Marx/dsh-model-router
         version: '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/ada670532ea8b8b269c05a373ac3fdf28f85af16(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(zod@4.6.7)'
@@ -336,6 +339,12 @@ packages:
 
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
+
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/2858b132c3686994b61db89d3ac448a2358a9edf':
+    resolution: {gitHosted: true, integrity: sha512-ftl6Un1/B77v3Bbs/5t2hFBOqrEtyUU9urK657U/W14e8XBYES+gGC6Lu+M+1DJEO2qNi2qvey2QnhwofBVqvQ==, tarball: https://codeload.github.com/liustack/modsearch/tar.gz/2858b132c3686994b61db89d3ac448a2358a9edf}
+    version: 5.10.19
+    engines: {node: '>=22.13'}
+    hasBin: true
 
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/ada670532ea8b8b269c05a373ac3fdf28f85af16':
     resolution: {gitHosted: true, integrity: sha512-jgCcFD1RtjO19uf7/G2HS02/Fa98H47mchr2cG9R1r24N3id0G9Pqyq+5Sss9yaxJMORAGrBpcSSJPCvQ5DkHw==, tarball: https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/ada670532ea8b8b269c05a373ac3fdf28f85af16}
@@ -735,6 +744,10 @@ packages:
 
   comma-separated-tokens@2.0.3:
     resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==}
+
+  commander@13.1.0:
+    resolution: {integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==}
+    engines: {node: '>=18'}
 
   commander@15.0.0:
     resolution: {integrity: sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==}
@@ -2398,6 +2411,11 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
+  '@liustack/modsearch@https://codeload.github.com/liustack/modsearch/tar.gz/2858b132c3686994b61db89d3ac448a2358a9edf':
+    dependencies:
+      commander: 13.1.0
+      undici: 7.30.2
+
   '@ljwei-stak/dsh-model-route-bot@https://codeload.github.com/Alice-Marx/dsh-model-router/tar.gz/ada670532ea8b8b269c05a373ac3fdf28f85af16(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(zod@4.6.7)':
     dependencies:
       '@deepseek-ai/schemastery': 3.18.5
@@ -2751,6 +2769,8 @@ snapshots:
   color-name@1.1.4: {}
 
   comma-separated-tokens@2.0.3: {}
+
+  commander@13.1.0: {}
 
   commander@15.0.0: {}
 
