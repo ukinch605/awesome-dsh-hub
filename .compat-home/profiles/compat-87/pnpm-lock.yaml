@@ -68,6 +68,9 @@ importers:
       dsh-skin-market:
         specifier: github:kingOfSoySauce/dsh-skin-market
         version: https://codeload.github.com/kingOfSoySauce/dsh-skin-market/tar.gz/f2eeda3d278fbb8f3e3f2d5ae3509ecf3c357d90(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      dsh-video-storyboard:
+        specifier: github:SAOS-3624/dsh-video-storyboard
+        version: https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/3d9e74df8d9d567b4dcfd2833238d6f8402ea05d
       dsh-xdpool:
         specifier: github:XDTrees/dsh-xdpool
         version: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe
@@ -1293,6 +1296,17 @@ packages:
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+
+  dsh-video-storyboard@https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/3d9e74df8d9d567b4dcfd2833238d6f8402ea05d:
+    resolution: {gitHosted: true, integrity: sha512-+zxAFOaCCNqFyfqSSNgLbkcNTNyhIBjhd2cnKUOV0mvd0VE5yeHFZRp/gcEQVsN2W7YXTy8VU34F3NOMmpq48g==, tarball: https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/3d9e74df8d9d567b4dcfd2833238d6f8402ea05d}
+    version: 0.9.0
+    engines: {node: '>=20'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-tools': '>=0.1.0-rc.7'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-tools':
+        optional: true
 
   dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe:
     resolution: {gitHosted: true, integrity: sha512-lvyd3eRuPktfD74mBFELBnRVkxCLuZVY4l8eK5s/ajYysnONCCVis10VkBmcRWJhoFaV/8wZzDzUuTLgqxZaXQ==, tarball: https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe}
@@ -2992,6 +3006,8 @@ snapshots:
     transitivePeerDependencies:
       - react
       - react-dom
+
+  dsh-video-storyboard@https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/3d9e74df8d9d567b4dcfd2833238d6f8402ea05d: {}
 
   dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe:
     optionalDependencies:

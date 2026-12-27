@@ -26,6 +26,9 @@ importers:
       '@michengai/dsh-skills-manager':
         specifier: github:MichengAI/dsh-skills-manager
         version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/c8c8ea1b7f21ed3c0497d1753094e2f86c99f583
+      '@nagi-ovo/dsh-ads':
+        specifier: github:Nagi-ovo/dsh-ads
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.19.0)
       '@oh-dsh/desktop':
         specifier: github:hust-open-atom-club/oh-dsh
         version: https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa
@@ -827,6 +830,15 @@ packages:
   '@modelcontextprotocol/server@2.4.0':
     resolution: {integrity: sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==}
     engines: {node: '>=20'}
+
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c':
+    resolution: {gitHosted: true, integrity: sha512-r6gtLv8CN4Z12Y8XzC7ty57f5nsHgvdnFHWjIUObARqv2gFYY3Ul/o//3ZpnjelRrVbXyiFzAtDzC7HNwmQbCA==, tarball: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c}
+    version: 0.1.7
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || ^4.2.0-0
+      '@deepseek-ai/dsh-client-locale': ^0.1.0-rc.6 || ^0.2.0-rc.1 || ^0.2.1-0 || ^0.2.2-0 || ^0.3.0-0
+      '@deepseek-ai/schemastery': ^3.18.1 || ^3.20.0-0
+      react: ^18.2.0 || ^19.0.0
 
   '@oh-dsh/desktop@https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa':
     resolution: {gitHosted: true, integrity: sha512-R3fSfJei4LAkxs/7qF8Si2wN3icKxwF7Zp05Q7o+HR24NXg4JJvPrQeeCzaotsAOIBcH9LRoGNI/PJRPhFXOfg==, tarball: https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa}
@@ -3486,6 +3498,10 @@ snapshots:
     dependencies:
       '@modelcontextprotocol/core': 2.4.0
       zod: 4.6.7
+
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.19.0)':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   '@oh-dsh/desktop@https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa':
     dependencies:

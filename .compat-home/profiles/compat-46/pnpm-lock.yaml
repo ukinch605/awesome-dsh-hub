@@ -29,6 +29,9 @@ importers:
       '@mnemon-dev/dsh-mnemon':
         specifier: github:mnemon-dev/mnemon
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/ccc8ace2d21aa4667535c58910fe953f3bbe764a
+      '@model-go/dsh-modelgo-provider':
+        specifier: github:modelgo/dsh-modelgo-provider
+        version: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/058a6bb920f0ea4179030ff5a0c18680d0cfdb9c(@deepseek-ai/schemastery@3.18.5)(@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6))
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
         version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/b201f76e3b4e6648f853079f97371ef77a52f9dd
@@ -423,6 +426,28 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-JlJNtT7x0wCrTza5N4L7bWg/4GEqMc181n6jaVorVcCa6os03ZGgS/NbuFeDCD5fxeGHRuGPy2tD4+1bvHOigA==, tarball: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/ccc8ace2d21aa4667535c58910fe953f3bbe764a}
     version: 0.1.0
     engines: {node: '>=20'}
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/058a6bb920f0ea4179030ff5a0c18680d0cfdb9c':
+    resolution: {gitHosted: true, integrity: sha512-m1oM9tgTQ9x7RwxwJfQHIXlXH2ncHwAsG20rL8oZQWgejJPkHO1d4QCXVHKH1w5FtcKjfFuUyAa47NJOLGXSNA==, tarball: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/058a6bb920f0ea4179030ff5a0c18680d0cfdb9c}
+    version: 0.14.1
+    engines: {dsh: '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0', node: '>=22.19.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/schemastery': ^3.18.1 || ~3.20.2-alpha.3
+      '@earendil-works/pi-ai': '>=1.0.0 <2.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
+        optional: true
 
   '@modelcontextprotocol/core@2.4.0':
     resolution: {integrity: sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==}
@@ -2089,6 +2114,32 @@ snapshots:
       - ws
       - zod
 
+  '@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6)':
+    dependencies:
+      '@anthropic-ai/sdk': 0.129.0(zod@4.6.6)
+      '@aws-sdk/client-bedrock-runtime': 3.1127.0
+      '@earendil-works/pi-telemetry': 1.3.0
+      '@google/genai': 2.21.0
+      '@smithy/node-http-handler': 4.12.1
+      http-proxy-agent: 9.1.0
+      https-proxy-agent: 9.1.0
+      openai: 7.19.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6)
+      partial-json: 0.1.7
+      typebox: 1.3.27
+    transitivePeerDependencies:
+      - '@aws-sdk/credential-provider-node'
+      - '@modelcontextprotocol/sdk'
+      - '@smithy/hash-node'
+      - '@smithy/signature-v4'
+      - bufferutil
+      - kerberos
+      - supports-color
+      - undici
+      - utf-8-validate
+      - ws
+      - zod
+    optional: true
+
   '@earendil-works/pi-telemetry@1.3.0': {}
 
   '@google/genai@2.21.0':
@@ -2192,6 +2243,11 @@ snapshots:
       - '@deepseek-ai/dsh-typert-protocol'
       - react
       - react-dom
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/058a6bb920f0ea4179030ff5a0c18680d0cfdb9c(@deepseek-ai/schemastery@3.18.5)(@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6))':
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6)
 
   '@modelcontextprotocol/core@2.4.0':
     dependencies:
@@ -2894,6 +2950,15 @@ snapshots:
       undici: 7.30.2
       ws: 8.22.1
       zod: 4.6.6
+
+  openai@7.19.0(@aws-sdk/credential-provider-node@3.972.97)(@smithy/signature-v4@5.7.5)(undici@8.10.0)(ws@8.23.0)(zod@4.6.6):
+    optionalDependencies:
+      '@aws-sdk/credential-provider-node': 3.972.97
+      '@smithy/signature-v4': 5.7.5
+      undici: 8.10.0
+      ws: 8.23.0
+      zod: 4.6.6
+    optional: true
 
   p-limit@2.3.0:
     dependencies:

@@ -86,6 +86,9 @@ importers:
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
         version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f
+      dsh-plugin:
+        specifier: github:dshplugin/dsh-plugin-hub
+        version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f
       dsh-science:
         specifier: github:biociao/dsh-science
         version: https://codeload.github.com/biociao/dsh-science/tar.gz/23767ab2f8d7bcf84a0820daa4c6ae79549da000
@@ -1017,6 +1020,16 @@ packages:
   dsh-model-tier@0.1.0:
     resolution: {integrity: sha512-xLfvANHei1KT5GL32EazIx6rbs4vVy+zCdaAQokIM9IX5gQWRAtnKH0BAR56zTr8wKACwjwyroo4GEanvd7IDg==}
     engines: {node: '>=18'}
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f:
+    resolution: {gitHosted: true, integrity: sha512-bDsS/Oeap9iZGQofGRxaArHEZ0+/b9PEuD2MFNB6qIXVsDdsmF+xZRSFShmiJ5LWrHXYszeQuOApePFNsBraqw==, tarball: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f}
+    version: 2.6.0
+    engines: {node: '>=22.6'}
+    peerDependencies:
+      '@deepseek-ai/cordis': 4.0.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
 
   dsh-science@https://codeload.github.com/biociao/dsh-science/tar.gz/23767ab2f8d7bcf84a0820daa4c6ae79549da000:
     resolution: {gitHosted: true, integrity: sha512-k5vIN+STbhM21dERDNfUu10E+HL7rV+2QwgLH4JHaGQriT/FiztTFmVwMuVHjWF/rPR8YY99tVnNnD8dE9TUYA==, tarball: https://codeload.github.com/biociao/dsh-science/tar.gz/23767ab2f8d7bcf84a0820daa4c6ae79549da000}
@@ -2545,6 +2558,8 @@ snapshots:
     optional: true
 
   dsh-model-tier@0.1.0: {}
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/a945fccb1ae6a60eb48f216eaa5e45b9dfcc8b2f: {}
 
   dsh-science@https://codeload.github.com/biociao/dsh-science/tar.gz/23767ab2f8d7bcf84a0820daa4c6ae79549da000:
     dependencies:
