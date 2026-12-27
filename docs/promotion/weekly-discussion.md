@@ -2,9 +2,9 @@
 
 > 自动生成的周报草稿，发布到 GitHub Discussions 前可自行删改。
 
-# 🐋 awesome-dsh-hub 周报 #19（2026-12-13 ~ 2026-12-20）
+# 🐋 awesome-dsh-hub 周报 #20（2026-12-20 ~ 2026-12-27）
 
-<!-- WEEK_END: 2026-12-20 -->
+<!-- WEEK_END: 2026-12-27 -->
 
 
 
@@ -13,67 +13,67 @@
 ## 本周概览
 
 - 新增插件：**1000**
-- 收录总数：**34585**（监测 34585 仓库）
+- 收录总数：**36443**（监测 36443 仓库）
 
 ## 本周新增插件
 
 | 插件 | Stars | 说明 |
 | --- | ---: | --- |
-| [howtomakeaname/dsh-cua-turbo](https://github.com/howtomakeaname/dsh-cua-turbo) | 152 | DSH plugin for faster computer use in DeepSeek Harness. Stream commands and batch actions in an authorized window. |
-| [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | 120 | See and correct the AI's understanding during long conversations, then check results against the same intent. |
-| [angel291592/dsh-myintent](https://github.com/angel291592/dsh-myintent) | 120 | See and correct the AI's understanding during long conversations, then check results against the same intent. |
-| [fyjgtddco/DSH-SW-and-CAD](https://github.com/fyjgtddco/DSH-SW-and-CAD) | 95 | 将你的DeepSeek Harenss变成一个专业级的从设计方案到建模到仿真的工程Agent，并且完全免费。（只支持原版dsh，不支持第三方改版Agent，如DSH go)                       Turn your DeepSeek Harness into a professional-grade engineering agent for coverage design, |
-| [gtt116/enikk](https://github.com/gtt116/enikk) | 79 | Open-source Windows Computer Use Agent. Use the built-in agent to automate any app, or run Enikk as a desktop service so Codex / Claude Code can operate your PC via the CLI + Skill. |
-| [JingYu-er/dsh-firmware](https://github.com/JingYu-er/dsh-firmware) | 44 | DSH 插件：面向多芯片的固件开发全流程工具（当前支持 STM32）——环境探测、.ioc 配置、工程生成、编译、烧录、调试与实时观测 \| DSH plugin: an end-to-end firmware development toolkit for multiple MCU families (STM32 supported today) — environment checks, .io |
-| [3dgiordano/agent-plugins](https://github.com/3dgiordano/agent-plugins) | 14 | Cognitive scaffolding for coding agents |
-| [yangxu52/dsh-niu-shell](https://github.com/yangxu52/dsh-niu-shell) | 14 | A `niu` tool backed by a bundled Niubash runtime. Provide a Windows x64 native niu Bash execution tool for DeepSeek Harness (DSH). |
-| [Shimoxi2008/dsh-whale-welcome-splash](https://github.com/Shimoxi2008/dsh-whale-welcome-splash) | 11 |  |
-| [agent-shells/powershell-skills](https://github.com/agent-shells/powershell-skills) | 10 | PowerShell skills and guardrails for reliable Windows command execution by AI agents, with Codex and Claude Code adapters. |
-| [Y8962314/dsh-draw-meme](https://github.com/Y8962314/dsh-draw-meme) | 8 | DeepSeek Harness 插件：让大肥鱼自己画表情包，本地完成除写提示此词外不需要额外消耗token，性能要求低 |
-| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | 6 | 人与 AI 的第二大脑：语料 · 记忆 · 知识库 · 职能进化 · AI 军团项目治理。A second-brain & project-governance plugin for DeepSeek Harness (DSH): persistent memory, corpus, knowledge vault and human-governed AI teams. |
-| [CM-Silence/dsh-mo-anything](https://github.com/CM-Silence/dsh-mo-anything) | 5 | DeepSeek Harness plugin for image, audio, and video generation |
-| [1807763192ni/dsh-kugou-decrypt](https://github.com/1807763192ni/dsh-kugou-decrypt) | 4 | 酷狗音乐加密文件离线解密插件（DeepSeek Harness）：.kgg / .kgm / .kgma / .kge / .vpr / .mgg / .mflac / .qmc* → FLAC/MP3/OGG，.krc → LRC。设置页 + 模型工具 + 独立 CLI，纯 Node 零依赖。 |
-| [fubai-fenzhi/dsh-capability-index](https://github.com/fubai-fenzhi/dsh-capability-index) | 4 | Capability index for DSH: one tool plus one on-demand skill that list installed plugin tools and skills by suite, so an agent picks the right plugin + skill combination. |
-| [hollow-flow/dsh-auto-thinking](https://github.com/hollow-flow/dsh-auto-thinking) | 4 | Zero-dependency, KV-cache-safe adaptive reasoning_effort router & anti-overthinking kit for DeepSeek V4.1, DSH, and OpenAI-compatible coding agents. |
-| [Ashe1y/ez-dsh-prompt-optimizer](https://github.com/Ashe1y/ez-dsh-prompt-optimizer) | 3 | DSH 提示词优化插件 |
-| [Guozifan7/dsh-a-stock-ticker](https://github.com/Guozifan7/dsh-a-stock-ticker) | 3 | DSH Windows 插件｜支持 DSH Windows 桌面版（DeepSeek Harness for Windows）｜左上角竖向轮播的 A 股实时行情条，悬浮看 A 股大盘成交与实时资金流向、外围指数与纳指期货、行业指数，点个股看同花顺式盘中分时图与日K/周K/月K，支持名称搜索与刷新频率设置 |
-| [cheklov-spec/hybrid-vault](https://github.com/cheklov-spec/hybrid-vault) | 3 | Change how chat handles secrets, not how people work. Hybrid Vault helps keep API keys out of AI conversations and chat history when you paste MCP configurations. Built for enterprise teams and indivi |
-| [PerryLink/dsh-intelligence-workbench](https://github.com/PerryLink/dsh-intelligence-workbench) | 3 | Industry and investment research workbench for DeepSeek Harness. |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 9,848 | 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code |
+| [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | 1,225 | AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captio |
+| [ParsonByte/DSH-DamPing](https://github.com/ParsonByte/DSH-DamPing) | 98 | DamPing (星澜) is a DeepSeek Harness UI and context workbench plugin with model and reasoning controls, agent teamwork, prompt optimization, automatic context compaction, custom backgrounds, and local u |
+| [PersistentJZH/dsh-cobot](https://github.com/PersistentJZH/dsh-cobot) | 78 | DSH CoBot brings long-term memory, proactive follow-ups and coordinated bot teams to DeepSeek Harness. 在 DeepSeek Harness 中管理长期记忆、主动跟进和多 Bot 协作，跨工作区调度任务，并从手机查看进度。 |
+| [yutoys/dsh-blue-whale-maid](https://github.com/yutoys/dsh-blue-whale-maid) | 9 | DeepSeek Harness Web 桌宠插件：任务状态提醒、交互动画与费用估算。Blue Whale Maid companion with task notifications and cost estimates. |
+| [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) | 7 | Zero-dependency Windows alternative to OpenAI Skydive. Run Codex, Gemini (Antigravity/CLI), DeepSeek Harness (DSH) & Claude in zero-mouse background mode + split-screen AI lanes, with a flashing black |
+| [IIN-EC-Lab-of-BUPT/lab-study](https://github.com/IIN-EC-Lab-of-BUPT/lab-study) | 7 | 装进 Claude Code / Codex 的学习插件：先说、再讲、再检验，三档难度，跨会话掌握账本 |
+| [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | 7 | Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 |
+| [Leawind/dsh-minecraft-dev](https://github.com/Leawind/dsh-minecraft-dev) | 6 | 一个面向 Minecraft 模组开发的 DeepSeek Harness Agent 预设 |
+| [Cong0707/dsh-lubric](https://github.com/Cong0707/dsh-lubric) | 6 | Acceleration layer for DeepSeek Harness session loading. On-disk format unchanged. |
+| [Darvinini-Xray/dsh-plugin-trace](https://github.com/Darvinini-Xray/dsh-plugin-trace) | 5 | DeepSeek Harness (DSH) 插件诊断工具 · 追踪插件开关、定位启动报错、对比升级前后日志。Offline plugin diagnostics for DSH with a browser demo and Windows app. |
+| [aliangAI-Lab/jingsao](https://github.com/aliangAI-Lab/jingsao) | 5 | 鲸扫：让鲸鱼娘帮你清 C 盘的 DeepSeek Harness 插件。先扫描、你点头、可还原。 |
+| [siriustl/dsh-novelai-atelier](https://github.com/siriustl/dsh-novelai-atelier) | 5 | 在 DeepSeek Harness 里用 NovelAI V5 和 V4.5 画图。生图、换装和局部重绘都能用中文对话完成，也可以在右侧工作台手动调整。 |
+| [full-work-plugins/effectcraft-plugin](https://github.com/full-work-plugins/effectcraft-plugin) | 5 | Build editable motion-graphics compositions with layers, keyframes, and alpha renders. |
+| [full-work-plugins/photocraft-plugin](https://github.com/full-work-plugins/photocraft-plugin) | 5 | Build editable layered posters and composites, then export PSD or flat images. |
+| [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) | 4 | DeepSeek Harness 的多 Agent 协作文档中心：编程纪律由代码强制——先读文档、动手前认领、交付带证据。共享端口/磁盘/缓存只留一份带留痕的权威值。Docs hub for DeepSeek Harness with code-enforced discipline gates and a versioned source of truth for shared resource |
+| [haikuist/pressure-repair](https://github.com/haikuist/pressure-repair) | 4 | Agent feedback-repair layer: turn user dissatisfaction into one evidence-based, minimal-scope repair instead of a blind rewrite. Experimental. |
+| [hui23-debug/dsh-background-progress](https://github.com/hui23-debug/dsh-background-progress) | 4 | DeepSeek Harness plugin: live background-job progress, account balance and conversation spend estimate, plus an opt-in auto-resume Host plugin. |
+| [haikuist/EchoBack](https://github.com/haikuist/EchoBack) | 4 | EchoBack: you corrected your AI agent three times; the fourth time it does it again. Corrections become human-approved rules that echo back when they matter. Local, zero-LLM-cost. |
+| [Datus-ai/dosi-plugins](https://github.com/Datus-ai/dosi-plugins) | 4 | Dosi semantic layer plugins for coding agents (Claude Code, Codex, DeepSeek Harness, Gemini CLI): metrics, lineage and ontology over your warehouse. |
 
 ## Star 飙升榜
 
 | 插件 | 上周 | 本周 | 增长 |
 | --- | ---: | ---: | ---: |
-| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 17,631 | 20,412 | +2,781 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 97,909 | 100,075 | +2,166 |
-| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 9,489 | 10,257 | +768 |
-| [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | 2 | 612 | +610 |
-| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 14,635 | 15,121 | +486 |
-| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,367 | 40,824 | +457 |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 32,199 | 32,565 | +366 |
-| [helloHub1212/dsh-windows-mcp](https://github.com/helloHub1212/dsh-windows-mcp) | 3,646 | 3,973 | +327 |
-| [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 4,584 | 4,898 | +314 |
-| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,839 | 11,140 | +301 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 100,075 | 102,288 | +2,213 |
+| [uumit-ai/dsh-uumit-remote](https://github.com/uumit-ai/dsh-uumit-remote) | 545 | 2,568 | +2,023 |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 20,412 | 22,287 | +1,875 |
+| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 10,257 | 11,008 | +751 |
+| [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | 612 | 1,329 | +717 |
+| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 9,236 | 9,808 | +572 |
+| [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 40,824 | 41,340 | +516 |
+| [sleepy-zone/sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) | 249 | 758 | +509 |
+| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | 15,121 | 15,557 | +436 |
+| [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 3,004 | 3,375 | +371 |
 
 ## 分类变化
 
 | 分类 | 上周 | 本周 | 变化 |
 | --- | ---: | ---: | ---: |
-| Web UI 增强 | 5244 | 5592 | +348 |
-| Agent 能力 | 12515 | 13194 | +679 |
-| 编码开发 | 2395 | 2529 | +134 |
-| 消息通讯 | 1411 | 1469 | +58 |
-| 视觉与多模态 | 2307 | 2455 | +148 |
-| 浏览器与网络 | 1578 | 1656 | +78 |
-| 皮肤与娱乐 | 863 | 918 | +55 |
-| 文件与数据 | 4490 | 4737 | +247 |
-| 开发工具与教程 | 752 | 798 | +46 |
-| 合集与发行版 | 851 | 917 | +66 |
-| 生态项目 | 294 | 320 | +26 |
+| Web UI 增强 | 5592 | 5896 | +304 |
+| Agent 能力 | 13194 | 13846 | +652 |
+| 编码开发 | 2529 | 2664 | +135 |
+| 消息通讯 | 1469 | 1540 | +71 |
+| 视觉与多模态 | 2455 | 2578 | +123 |
+| 浏览器与网络 | 1656 | 1736 | +80 |
+| 皮肤与娱乐 | 918 | 979 | +61 |
+| 文件与数据 | 4737 | 5054 | +317 |
+| 开发工具与教程 | 798 | 853 | +55 |
+| 合集与发行版 | 917 | 959 | +42 |
+| 生态项目 | 320 | 338 | +18 |
 
 ## Top 10 变动
 
-—
+- DeadInternetStudios/100x-engineer-skill（#9，10,388⭐）
 
 ---
 
