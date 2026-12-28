@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T09:46:49.143Z",
+  "generatedAt": "2026-12-28T20:20:28.090Z",
   "semantics": "shadow-plugin-dependent-data-v3",
   "authoritative": false,
   "compatibilitySemantics": "legacy-repo-install-probe-root-only",
@@ -791,7 +791,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/HunYiSage/dsh-purge/tar.gz/4c3369a945701598275dcabbe958b7b815570ed5  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-3 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-3/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:50:51.978Z",
+        "checkedAt": "2026-12-28T17:08:15.512Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -850,10 +850,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "installed",
-        "reason": null,
+        "status": "blocked",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-7 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-7/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:21.630Z",
+        "checkedAt": "2026-12-28T17:08:35.800Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -2027,9 +2027,9 @@
       },
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-better-sidebar@https://codeload.github.com/omdsh-dev/DSH-better-sidebar/tar.gz/2ccb02c5e6444c52c9be0d3d26d140dea20b0e29\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-16 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-16/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-better-sidebar@https://codeload.github.com/omdsh-dev/DSH-better-sidebar/tar.gz/ede7f7dc2fe9ea822af932f53b7f925e0de3c03d\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-16 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-16/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:36.353Z",
+        "checkedAt": "2026-12-28T17:09:04.803Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -3121,6 +3121,13 @@
     {
       "pluginId": "dshp_028db377b6945df6075a",
       "githubRepoId": "1341575185",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_028f1093e84ec0e0edf1",
+      "githubRepoId": "1514905320",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -5023,6 +5030,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_040b5b4e611ebfe2fd39",
+      "githubRepoId": "1515294192",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_040c76616a014a22b5f8",
       "githubRepoId": "1496334879",
       "packagePath": "package.json",
@@ -5219,6 +5233,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_042f91c2953c2ffd14ab",
+      "githubRepoId": "1515018016",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_042fb551311cab84915d",
       "githubRepoId": "1441130396",
       "packagePath": "package.json",
@@ -5358,9 +5379,9 @@
       },
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-78 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-78/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-77 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-77/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:37.459Z",
+        "checkedAt": "2026-12-28T17:17:45.039Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -6298,6 +6319,13 @@
     {
       "pluginId": "dshp_0509b7d1301b0c8c2586",
       "githubRepoId": "1450807761",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_0509c3803d7d901b520f",
+      "githubRepoId": "1515243312",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -8705,7 +8733,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-47 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-47/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:00.423Z",
+        "checkedAt": "2026-12-28T17:13:27.032Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -9014,6 +9042,13 @@
       "pluginId": "dshp_07357783254273a796b2",
       "githubRepoId": "1465712635",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_0735915f60d6f18b181f",
+      "githubRepoId": "1515047894",
+      "packagePath": "packages/harness/package.json",
       "override": null,
       "compatibility": null
     },
@@ -9418,7 +9453,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/af7cd22d5b3faec540e883239c55bde1620f718a  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-2 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-2/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:50:50.214Z",
+        "checkedAt": "2026-12-28T17:08:14.327Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -9822,6 +9857,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_07ce09939edc399a14ec",
+      "githubRepoId": "1514941821",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_07ced1bffd8e51318f92",
       "githubRepoId": "1437920794",
       "packagePath": "package.json",
@@ -10087,9 +10129,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-87 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-87/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/shuguang1994/project-blueprint/tar.gz/26588c08ab37f02d4c3440ef0b7b1929351cddb6  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-88 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-88/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:32.932Z",
+        "checkedAt": "2026-12-28T17:18:29.617Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -10509,6 +10551,13 @@
     {
       "pluginId": "dshp_0848b300792ae8764590",
       "githubRepoId": "1447868579",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_08494af373558c271de2",
+      "githubRepoId": "1511044591",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -11089,7 +11138,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/4c3369a945701598275dcabbe958b7b815570ed5  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-29 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-29/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:03.438Z",
+        "checkedAt": "2026-12-28T17:11:37.215Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -11339,6 +11388,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_08f19a2d9606b9390150",
+      "githubRepoId": "1515130096",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_08f28bd4fe68be5390cc",
       "githubRepoId": "1483192265",
       "packagePath": "package.json",
@@ -11506,9 +11562,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.51.0, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/090fe27640f7da30ba776ff52469412ad9e24ad0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-96 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-96/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-95 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-95/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:13.731Z",
+        "checkedAt": "2026-12-28T17:19:49.267Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -14544,13 +14600,6 @@
       "compatibility": null
     },
     {
-      "pluginId": "dshp_0b89bc78b017a7d1957b",
-      "githubRepoId": "1482086361",
-      "packagePath": "package.json",
-      "override": null,
-      "compatibility": null
-    },
-    {
       "pluginId": "dshp_0b89c988506b0ccb8d0a",
       "githubRepoId": "1513815904",
       "packagePath": "package.json",
@@ -16114,6 +16163,13 @@
     {
       "pluginId": "dshp_0cd19ad1f4d9a7d12692",
       "githubRepoId": "1462765754",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_0cd1c9a5ff8063c05361",
+      "githubRepoId": "1515228182",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -19711,7 +19767,7 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@deepseek-harness-tui/dsh-tui@https://codeload.github.com/ccch1mneyyy/dsh-TUI/tar.gz/e16ced9341547e0b86fc311a2f73187ca36cafe6\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-9 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-9/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:27.142Z",
+        "checkedAt": "2026-12-28T17:08:52.647Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -20179,7 +20235,7 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-univer-office@https://codeload.github.com/dream-num/dsh-univer-office/tar.gz/601c0d0bbc5507a7a24ec840916c6ceee8d2cacd\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-73 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-73/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:57:16.977Z",
+        "checkedAt": "2026-12-28T17:16:25.616Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -21237,6 +21293,13 @@
       "pluginId": "dshp_10cfe856b904cc263f50",
       "githubRepoId": "1386481478",
       "packagePath": "spikes/embedded-chat/plugin/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_10d197d89e77a59e9d15",
+      "githubRepoId": "1515271103",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -23040,6 +23103,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_12472abbac6e51e09bc4",
+      "githubRepoId": "1514935869",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_1248111206dce728e0b6",
       "githubRepoId": "1471776028",
       "packagePath": "package.json",
@@ -23658,13 +23728,6 @@
     {
       "pluginId": "dshp_12a95fe360ef8c1aa940",
       "githubRepoId": "1440996289",
-      "packagePath": "package.json",
-      "override": null,
-      "compatibility": null
-    },
-    {
-      "pluginId": "dshp_12a96cd42f87d9a39dfe",
-      "githubRepoId": "1510926673",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -26114,7 +26177,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:01.024Z",
+        "checkedAt": "2026-12-28T17:11:32.944Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -28772,6 +28835,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_16ba0b0f4ead6f26d53a",
+      "githubRepoId": "1483706741",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_16bd6d569f1b3c314b83",
       "githubRepoId": "1341722497",
       "packagePath": "package.json",
@@ -30039,6 +30109,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_17b1ba7bbfe6c42ef474",
+      "githubRepoId": "1515240841",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_17b378f880eaded56324",
       "githubRepoId": "1352320649",
       "packagePath": "package.json",
@@ -30469,6 +30546,13 @@
       "pluginId": "dshp_1802f25e3694a0b8f93e",
       "githubRepoId": "1510052535",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_18034a4e352c0894dd46",
+      "githubRepoId": "1513764945",
+      "packagePath": "integrations/dsh/weatherping-mcp/package.json",
       "override": null,
       "compatibility": null
     },
@@ -31760,9 +31844,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-60 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-60/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-59 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-59/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:24.728Z",
+        "checkedAt": "2026-12-28T17:14:44.941Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -32692,7 +32776,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-5 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-5/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:27.437Z",
+        "checkedAt": "2026-12-28T17:08:52.354Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -33788,9 +33872,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-44 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-44/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-45 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-45/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:48.136Z",
+        "checkedAt": "2026-12-28T17:13:13.744Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -34021,6 +34105,13 @@
     {
       "pluginId": "dshp_1af7b6d3a61a17bb2f69",
       "githubRepoId": "1470080563",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_1af91a23cca26b78e77b",
+      "githubRepoId": "1514619430",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -34993,7 +35084,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-86 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-86/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:57.218Z",
+        "checkedAt": "2026-12-28T17:18:07.418Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -35225,6 +35316,13 @@
       "pluginId": "dshp_1bf6df00deaab6efe4c4",
       "githubRepoId": "1514055704",
       "packagePath": "marketingskills/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_1bf731c273f2b1f7b77c",
+      "githubRepoId": "1514688065",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -35808,10 +35906,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "blocked",
-        "reason": "      \tWanted: sha512-++V3weacubb/9FMUJMzh80HgznMxTbdtPR7nW/C3r6vvUMmhatkfDM+wjNgbFjPstfMhLMlmmtnfqlNQbzK+Yw==       \tActual: sha512-4b8v5uqtv8LlXPFTjwkx7bJ0BL1Wm7CbJLTUEl5F72Lq3G5FHdpRPXIVKE6nO2wHRmNFzoMXux+uuBvWVEq7jg==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-75 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-75/pnpm-workspace.yaml, then re-run",
+        "status": "installed",
+        "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:30.967Z",
+        "checkedAt": "2026-12-28T17:17:41.104Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -38609,6 +38707,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_1ec99106a50b7cd44fe6",
+      "githubRepoId": "1515134542",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_1ec9d7643ad9184b25a7",
       "githubRepoId": "1461603959",
       "packagePath": "packages/langfuse/package.json",
@@ -41243,6 +41348,13 @@
     {
       "pluginId": "dshp_20de83127d3eedadf346",
       "githubRepoId": "1435349772",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_20de95aea69e4c1000d9",
+      "githubRepoId": "1514980151",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -45212,6 +45324,13 @@
     {
       "pluginId": "dshp_2408c099b82a2b4dfee1",
       "githubRepoId": "1465096706",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_240c5a7f5bbbd7d221d2",
+      "githubRepoId": "1515172261",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -50433,7 +50552,7 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@dsh-external/dsh-super-injector@https://codeload.github.com/yjh051108/dsh-routing-suite/tar.gz/195273352f23bff7f9023ebe2ec0cdbdf9c98f10\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-13 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-13/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:31.704Z",
+        "checkedAt": "2026-12-28T17:08:58.345Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -51083,7 +51202,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-79 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-79/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:37.396Z",
+        "checkedAt": "2026-12-28T17:17:46.352Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -53678,6 +53797,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_2ab260eb5bebbd24c4de",
+      "githubRepoId": "1514963089",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_2ab2f06628597d87dddc",
       "githubRepoId": "1496541429",
       "packagePath": "package.json",
@@ -54503,9 +54629,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/bfbd8601903c47db06d87d3086d364e9c0abb0dd  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-80 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-80/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-78 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-78/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:39.645Z",
+        "checkedAt": "2026-12-28T17:17:47.189Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -56225,6 +56351,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_2cb48870efd6a1d4c1db",
+      "githubRepoId": "1515242012",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_2cb513a415fc89e47985",
       "githubRepoId": "1446594361",
       "packagePath": "package.json",
@@ -56748,10 +56881,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "blocked",
-        "reason": "      \tWanted: sha512-o5wR/i65Lr65ZYUy0lYk2XOZxSq/3v5d2K9yjzT6hgKYBywKCdJEbdZEi5hOv/7dygzmNfVQh4sgrQ1S+c5+uw==       \tActual: sha512-mHp65oamcP64GW9xMdbN1yei7+ugOAnwqfKCDtq8vDsxaROq5WWujP8D5kmpPUH0o1UGIvLrLZqQUj+FHeDJjA==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-98 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-98/pnpm-workspace.yaml, then re-run",
+        "status": "installed",
+        "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:01:31.136Z",
+        "checkedAt": "2026-12-28T17:19:55.310Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -56870,6 +57003,13 @@
     {
       "pluginId": "dshp_2d366d451954556a2705",
       "githubRepoId": "1507160965",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_2d367adab0ac70698598",
+      "githubRepoId": "1515539085",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -57235,6 +57375,13 @@
       "pluginId": "dshp_2d82512bade4836ab1e4",
       "githubRepoId": "1346837878",
       "packagePath": "dsh-claude-agent/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_2d825e1e4c00fe4507ff",
+      "githubRepoId": "1514255027",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -58389,6 +58536,13 @@
     {
       "pluginId": "dshp_2e6add1e8844b216cdc7",
       "githubRepoId": "1467669458",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_2e6c6ac62eb853e767d5",
+      "githubRepoId": "1515343664",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -60101,9 +60255,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: core-js@3.51.0, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/86214ae12bd815b88502a8fa513b2a38d51e5ced   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-99 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-99/pnpm-workspace.yaml, then re-run",
+        "reason": "      \tWanted: sha512-o5wR/i65Lr65ZYUy0lYk2XOZxSq/3v5d2K9yjzT6hgKYBywKCdJEbdZEi5hOv/7dygzmNfVQh4sgrQ1S+c5+uw==       \tActual: sha512-mHp65oamcP64GW9xMdbN1yei7+ugOAnwqfKCDtq8vDsxaROq5WWujP8D5kmpPUH0o1UGIvLrLZqQUj+FHeDJjA==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-98 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-98/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:35.935Z",
+        "checkedAt": "2026-12-28T17:21:06.697Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -60597,9 +60751,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/shuguang1994/project-blueprint/tar.gz/26588c08ab37f02d4c3440ef0b7b1929351cddb6  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-88 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-88/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: esbuild@0.25.12   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-89 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-89/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:14.925Z",
+        "checkedAt": "2026-12-28T17:18:32.248Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -61100,9 +61254,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "      \tWanted: sha512-bqPSme7kFQ/+T4zYmqfwOQKQCzmLykGW/H3Ql/SC7O6Mn35UkvRwPCqhXI5IjTLkNPiSI6PvhBmdQIRNzhc+HA==       \tActual: sha512-i3kejvk0DIbQeXCSdfb1BKJG1c/uImgltCW76+rD5ryx5ZzzmpIrgx03aXGlMifK9V3sTKnOhx4lX3xVKgeHNw==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-61 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-61/pnpm-workspace.yaml, then re-run",
+        "reason": "      \tWanted: sha512-Fs0Zlu0BLPUy+UuYK3qxADGYG9qYcibRGmAKkL9+LK7dHhUj9U6YHML5LI452jI93OjvEDh0kTbwsjY0EGLY0Q==       \tActual: sha512-wD0/sHn7m5Z/V3vIDwJxYF6F4a9xlv7OVbaVDV5rEMxjmiO+4Rh73tdwRO/wQC52asfD8iC7e2X9m9/+PSQxgg==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-62 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-62/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:46.180Z",
+        "checkedAt": "2026-12-28T17:16:03.737Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -61481,6 +61635,13 @@
       "pluginId": "dshp_30d257fbda04e2784855",
       "githubRepoId": "1335128020",
       "packagePath": "plugins/dsh-img2img-config/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_30d3ca2ebcb390d6624c",
+      "githubRepoId": "1515468521",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -66574,6 +66735,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_34e86c6aa3349bdefc8d",
+      "githubRepoId": "1515240934",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_34e87dc4e7510edc6fc0",
       "githubRepoId": "1457600681",
       "packagePath": "package.json",
@@ -66678,9 +66846,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-image-gen@https://codeload.github.com/shanliuling/dsh-image-gen/tar.gz/f326c369b5a1322f2e83ec125a477d254f867be3\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-31 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-31/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-image-gen@https://codeload.github.com/shanliuling/dsh-image-gen/tar.gz/ddc96a906ccfb32790d4f89fab35dd5f9027a032\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-31 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-31/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:07.242Z",
+        "checkedAt": "2026-12-28T17:11:50.549Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -67310,6 +67478,13 @@
     {
       "pluginId": "dshp_35726fe4dd0ec1ccef5b",
       "githubRepoId": "1483592754",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_357320f482af9c29bf1c",
+      "githubRepoId": "1508228730",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -68193,6 +68368,13 @@
       "pluginId": "dshp_362788ee011f75b27438",
       "githubRepoId": "1434001513",
       "packagePath": ".portable-check/dsh-qwen-connect/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_3627f04b51fbe5edb705",
+      "githubRepoId": "1515061325",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -69352,6 +69534,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_3717d9c1488cb8187d79",
+      "githubRepoId": "1515553169",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_3718accc7457762b8bb0",
       "githubRepoId": "1380016020",
       "packagePath": "package.json",
@@ -69730,6 +69919,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_375b6b0a808c52e219fc",
+      "githubRepoId": "1515010814",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_375d6ef7f84084354a72",
       "githubRepoId": "1447949258",
       "packagePath": "package.json",
@@ -69822,7 +70018,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-68 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-68/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:57.933Z",
+        "checkedAt": "2026-12-28T17:16:13.465Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -70093,6 +70289,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_37aa9b4020070fd216f8",
+      "githubRepoId": "1515098605",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_37ada28873a263a155ef",
       "githubRepoId": "1478003012",
       "packagePath": "package.json",
@@ -70130,6 +70333,13 @@
     {
       "pluginId": "dshp_37b446ca1c3c3663969c",
       "githubRepoId": "1349751263",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_37b6a00d82f118700df4",
+      "githubRepoId": "1515551024",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -71150,6 +71360,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_389aaedc4cfd6ee1aa9e",
+      "githubRepoId": "1515228798",
+      "packagePath": "packages/harness/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_389d90222d276276421a",
       "githubRepoId": "1492039804",
       "packagePath": "package.json",
@@ -71284,7 +71501,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:36.234Z",
+        "checkedAt": "2026-12-28T17:12:52.099Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -71990,7 +72207,7 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-qwen-studio@https://codeload.github.com/kingcharleslzy-ai/DSH-Spicy/tar.gz/c7505df04c042eff60e54d035242b3719f46c094\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-51 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-51/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:18.542Z",
+        "checkedAt": "2026-12-28T17:13:36.727Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -72333,6 +72550,13 @@
     {
       "pluginId": "dshp_3986e53dad99db5413a7",
       "githubRepoId": "1456749338",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_398707500fd97d64fdc8",
+      "githubRepoId": "1514989889",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -74291,6 +74515,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_3b13a454ae88cb5a3b05",
+      "githubRepoId": "1515531110",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_3b14291a855dbcee9b0b",
       "githubRepoId": "1348203508",
       "packagePath": "package.json",
@@ -75873,6 +76104,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_3c710952a14e8c0d52c0",
+      "githubRepoId": "1500913729",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_3c720c44c5333d03bfa7",
       "githubRepoId": "1340821983",
       "packagePath": "package.json",
@@ -75980,6 +76218,13 @@
     {
       "pluginId": "dshp_3c837100f3d72f5e44fb",
       "githubRepoId": "1503279136",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_3c83935c0f4025523cc1",
+      "githubRepoId": "1515360243",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -76499,6 +76744,13 @@
       "pluginId": "dshp_3cdcf9faa841da999cc4",
       "githubRepoId": "1428213833",
       "packagePath": "status-plugin/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_3ce44a3d987b2ad3e8ac",
+      "githubRepoId": "1515461146",
+      "packagePath": "plugin/package.json",
       "override": null,
       "compatibility": null
     },
@@ -77763,6 +78015,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_3df0d7e17de1d8d6709c",
+      "githubRepoId": "1515081208",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_3df0e1f086d5d0f82c91",
       "githubRepoId": "1352597754",
       "packagePath": "core/runtime-investigate/package.json",
@@ -78762,10 +79021,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/fc6e787dda5cfbc48c342cf427831b403239b866  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-28 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-28/pnpm-workspace.yaml, then re-run",
+        "status": "installed",
+        "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:02.379Z",
+        "checkedAt": "2026-12-28T17:10:47.086Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -80982,6 +81241,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_408859fb4b2aba50d961",
+      "githubRepoId": "1515181556",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_40892e13f5b648f26000",
       "githubRepoId": "1333887267",
       "packagePath": "package.json",
@@ -81314,6 +81580,13 @@
       "pluginId": "dshp_40c34c8fddc076cefccb",
       "githubRepoId": "1439910744",
       "packagePath": "test/fixtures/verify-exports-no-dot/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_40c396f54f6c63b69df7",
+      "githubRepoId": "1515204012",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -81767,7 +82040,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:51.311Z",
+        "checkedAt": "2026-12-28T17:10:40.856Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -83676,6 +83949,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_428d90203304ad7e3faa",
+      "githubRepoId": "1515339709",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_428ec0025e324991d8e7",
       "githubRepoId": "1470506813",
       "packagePath": "package.json",
@@ -84426,7 +84706,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:50:56.109Z",
+        "checkedAt": "2026-12-28T17:08:21.029Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -85139,7 +85419,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:35.524Z",
+        "checkedAt": "2026-12-28T17:12:28.229Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -86474,6 +86754,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_44cc7c8215a2522316c2",
+      "githubRepoId": "1515380350",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_44ce0f7a4ea0955100ef",
       "githubRepoId": "1333930904",
       "packagePath": "package.json",
@@ -87016,6 +87303,13 @@
       "pluginId": "dshp_453e69d330ca9e4009fa",
       "githubRepoId": "1355618827",
       "packagePath": "packages/dshb/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_453fae72f6869e1fcb73",
+      "githubRepoId": "1511460834",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -89547,6 +89841,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_4748ff45ad5b205900ad",
+      "githubRepoId": "1515313019",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_4749d627a62cb1127c0a",
       "githubRepoId": "1336045529",
       "packagePath": "package.json",
@@ -90143,7 +90444,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-56 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-56/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:11.734Z",
+        "checkedAt": "2026-12-28T17:14:28.030Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -91521,7 +91822,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:57:15.283Z",
+        "checkedAt": "2026-12-28T17:16:24.986Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -91711,6 +92012,13 @@
       "pluginId": "dshp_490671e9240eb917ca35",
       "githubRepoId": "1414483855",
       "packagePath": "dsh-fishball-instance/integration/hosted-child/fixtures/fbtest-only-b/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_49078cb3cb51e0086feb",
+      "githubRepoId": "1514927675",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -92170,6 +92478,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_49685a79ebb3bf6557e0",
+      "githubRepoId": "1515024610",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_496890c282a16651a486",
       "githubRepoId": "1349478719",
       "packagePath": "package.json",
@@ -92333,6 +92648,13 @@
     {
       "pluginId": "dshp_499474c668873408ce38",
       "githubRepoId": "1494674330",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_49957241fea7f9e90e90",
+      "githubRepoId": "1515180856",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -93227,6 +93549,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_4a4cd725de10b26633d7",
+      "githubRepoId": "1513494079",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_4a4ce99c1ae787135ac8",
       "githubRepoId": "1449895961",
       "packagePath": "package.json",
@@ -93408,9 +93737,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-plugin-subscriptions@https://codeload.github.com/V1ki/dsh-plugin-subscriptions/tar.gz/6032ca286ec43b41847c09c1734cb114cb0e18ef\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-84 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-84/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-plugin-subscriptions@https://codeload.github.com/V1ki/dsh-plugin-subscriptions/tar.gz/6032ca286ec43b41847c09c1734cb114cb0e18ef\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-83 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-83/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:54.170Z",
+        "checkedAt": "2026-12-28T17:18:02.286Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -93577,7 +93906,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:22.547Z",
+        "checkedAt": "2026-12-28T17:12:37.765Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -93927,6 +94256,13 @@
     {
       "pluginId": "dshp_4ac9cf53ec8980044fa3",
       "githubRepoId": "1466247873",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_4acb28391be7b62f61a5",
+      "githubRepoId": "1515320220",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -95671,6 +96007,13 @@
       "pluginId": "dshp_4c662de9423f340ea980",
       "githubRepoId": "1341806081",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_4c66886fe712aa2f6334",
+      "githubRepoId": "1515228634",
+      "packagePath": "packages/harness/package.json",
       "override": null,
       "compatibility": null
     },
@@ -98181,6 +98524,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_4e3b23e0db008784f068",
+      "githubRepoId": "1472632580",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_4e3c008e7e05c0afb0f5",
       "githubRepoId": "1497731293",
       "packagePath": "package.json",
@@ -98783,6 +99133,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_4eac39bce9ed6534c274",
+      "githubRepoId": "1425477019",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_4eaca2ee61e0be0388fa",
       "githubRepoId": "1341878134",
       "packagePath": "package.json",
@@ -98856,6 +99213,13 @@
       "pluginId": "dshp_4ebe52274e80730fbf3e",
       "githubRepoId": "1368313539",
       "packagePath": "packages/omaseek-pixel/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_4ebe9116a184322a0203",
+      "githubRepoId": "1514936730",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -99986,9 +100350,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-7 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-7/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-8 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-8/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:18.170Z",
+        "checkedAt": "2026-12-28T17:08:46.936Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -100164,6 +100528,13 @@
       "pluginId": "dshp_4fb45a099251967cd223",
       "githubRepoId": "1512382043",
       "packagePath": "packages/mascot-avatar/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_4fb52111e05e7dd5c3a5",
+      "githubRepoId": "1514926079",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -102722,9 +103093,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-46 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-46/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-42 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-42/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:01.517Z",
+        "checkedAt": "2026-12-28T17:13:10.777Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -105907,6 +106278,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_544c56c428d5d923a469",
+      "githubRepoId": "1514960288",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_544d07d42b4a363a1744",
       "githubRepoId": "1433252045",
       "packagePath": "package.json",
@@ -108127,7 +108505,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:20.526Z",
+        "checkedAt": "2026-12-28T17:12:35.898Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -108196,7 +108574,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-66 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-66/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:57.270Z",
+        "checkedAt": "2026-12-28T17:16:14.838Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -109109,10 +109487,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "installed",
-        "reason": null,
+        "status": "blocked",
+        "reason": "      \tWanted: sha512-WcWOdfOpHnBdxpIHXU5DS3HC7QljFU7XO0+kfCzGLgwKaI2tDBMM/KSbOhdv/grzyKPEuuUa5wnYdD9Quxj7Hg==       \tActual: sha512-FS1APQpLQq8WykY5trle82PL+ZhImpkmfYkkwhY+X2yQcv2t/ID++aFTfyaMRzb2Dkr5EgkFWOsKelFWMDXA+A==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-90 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-90/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:39.094Z",
+        "checkedAt": "2026-12-28T17:19:46.122Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -110510,6 +110888,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_5818cb0e56b6eed08457",
+      "githubRepoId": "1515266105",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_581d6de614c65e7ee40a",
       "githubRepoId": "1336915123",
       "packagePath": "package.json",
@@ -111623,6 +112008,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_59030d6688086e66ed9c",
+      "githubRepoId": "1515038794",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_59030e11fa8ef1598086",
       "githubRepoId": "1342579031",
       "packagePath": "package.json",
@@ -112730,7 +113122,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:54.191Z",
+        "checkedAt": "2026-12-28T17:12:55.208Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -113918,6 +114310,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_5aa813577e35a8775bbd",
+      "githubRepoId": "1515136439",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_5aaa9bfd425bbb362334",
       "githubRepoId": "1494568465",
       "packagePath": "package.json",
@@ -114445,6 +114844,13 @@
     {
       "pluginId": "dshp_5b14ed004a364d1866b1",
       "githubRepoId": "1489449855",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_5b15722053d69127dd3a",
+      "githubRepoId": "1515185584",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -115205,9 +115611,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "      \tWanted: sha512-sBp0ZIabf8rKWuHGkUVog7/i0Rn8EI2C8OydiQCzHej34Z0v/Xv/fFga39h8SZLYibjFiombTBHsYRQaYFL1PA==       \tActual: sha512-xMmGEUCyxKi5Li6QLEKGNTBO85/GFjLKCYKY4vdJJZ2pBq/YSjRIRVG2hPy/3P3Jabf2CNTjGZ54YkpyDydnlg==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-74 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-74/pnpm-workspace.yaml, then re-run",
+        "reason": "      \tWanted: sha512-++V3weacubb/9FMUJMzh80HgznMxTbdtPR7nW/C3r6vvUMmhatkfDM+wjNgbFjPstfMhLMlmmtnfqlNQbzK+Yw==       \tActual: sha512-4b8v5uqtv8LlXPFTjwkx7bJ0BL1Wm7CbJLTUEl5F72Lq3G5FHdpRPXIVKE6nO2wHRmNFzoMXux+uuBvWVEq7jg==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-75 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-75/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:29.681Z",
+        "checkedAt": "2026-12-28T17:17:38.386Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -115817,6 +116223,13 @@
       "pluginId": "dshp_5c39e3c8e94618448f1c",
       "githubRepoId": "1335292460",
       "packagePath": "shell/profile-template/vendor/dsh-better-sidebar/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_5c3b82ea2016c08fdd1b",
+      "githubRepoId": "1515087484",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -117970,6 +118383,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_5e1a782db7eb7ceff1f4",
+      "githubRepoId": "1513763632",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_5e1d784cc7062d35ef98",
       "githubRepoId": "1349518611",
       "packagePath": "package.json",
@@ -118192,10 +118612,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.50.0, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/636d0cb563bacf06ec02540f80d291eac8621542   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-92 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-92/pnpm-workspace.yaml, then re-run",
+        "status": "installed",
+        "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:50.255Z",
+        "checkedAt": "2026-12-28T17:18:50.047Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -119090,7 +119510,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:11.945Z",
+        "checkedAt": "2026-12-28T17:11:47.021Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -119368,6 +119788,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_5f58150de6e30f681589",
+      "githubRepoId": "1511974334",
+      "packagePath": "packages/dsh-plugin-persona/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_5f587b6f0b071dd3b8b0",
       "githubRepoId": "1420561553",
       "packagePath": "package.json",
@@ -119641,6 +120068,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_5f8c7065f2d75ea6e187",
+      "githubRepoId": "1515410724",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_5f8cff2e7a782de1a9cf",
       "githubRepoId": "1511656515",
       "packagePath": "package.json",
@@ -119672,6 +120106,13 @@
       "pluginId": "dshp_5f91e5cdabf66ddb5290",
       "githubRepoId": "1353680267",
       "packagePath": "packages/rules/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_5f9379cf870cd8bd886d",
+      "githubRepoId": "1515314001",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -120833,6 +121274,13 @@
     {
       "pluginId": "dshp_609e385d042b0ab28313",
       "githubRepoId": "1340989199",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_609e4253a9e9effbf486",
+      "githubRepoId": "1515624292",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -124240,6 +124688,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_6384dd19a2c4d7ca03c8",
+      "githubRepoId": "1514876974",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_6384e83c2b41f49d722c",
       "githubRepoId": "1366355234",
       "packagePath": "plugins/dsh-turn-summary/package.json",
@@ -124788,6 +125243,13 @@
     {
       "pluginId": "dshp_640f3fa36d42c7fd0810",
       "githubRepoId": "1462252201",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_6414088b29c623c16c50",
+      "githubRepoId": "1515468594",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -126399,6 +126861,13 @@
       "pluginId": "dshp_654fa7abae98b54a05c5",
       "githubRepoId": "1451425346",
       "packagePath": "dsh-t2i/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_655032f1f135bc727f6b",
+      "githubRepoId": "1515446827",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -128687,6 +129156,13 @@
     {
       "pluginId": "dshp_67232700aaa4b454b43b",
       "githubRepoId": "1450168156",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_6725078faf7598b94c4f",
+      "githubRepoId": "1515177512",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -131570,7 +132046,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, onnxruntime-node@1.31.1, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-64 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-64/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:52.513Z",
+        "checkedAt": "2026-12-28T17:16:10.650Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -131697,6 +132173,13 @@
       "pluginId": "dshp_69b0ea37da852bf7aac0",
       "githubRepoId": "1336759620",
       "packagePath": "plugins/obsolete/paste-image/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_69b12258e1aacfff40e8",
+      "githubRepoId": "1515468165",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -135187,6 +135670,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_6c4576fb2fb96151c40f",
+      "githubRepoId": "1514921297",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_6c45927074e20033540f",
       "githubRepoId": "1509853576",
       "packagePath": "package.json",
@@ -136698,9 +137188,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: core-js@3.51.0, esbuild@0.25.12, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/4af1de4d458c7d03adc2615893e4793766c1bb87   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-94 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-94/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-93 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-93/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:04.485Z",
+        "checkedAt": "2026-12-28T17:19:08.165Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -138560,6 +139050,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_6ee470aadffe13a04d33",
+      "githubRepoId": "1515307058",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_6ee562442a950ea62014",
       "githubRepoId": "1406093867",
       "packagePath": "integrations/dsh-invest-provider-polymarket/package.json",
@@ -140156,6 +140653,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_6fe7ebfff1326dd4dacc",
+      "githubRepoId": "1515228480",
+      "packagePath": "packages/harness/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_6fea8a1963fcc392696f",
       "githubRepoId": "1439434506",
       "packagePath": "package.json",
@@ -140456,9 +140960,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-93 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-93/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.50.0, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/636d0cb563bacf06ec02540f80d291eac8621542   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-92 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-92/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:55.302Z",
+        "checkedAt": "2026-12-28T17:19:04.193Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -143304,9 +143808,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-59 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-59/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-60 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-60/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:28.289Z",
+        "checkedAt": "2026-12-28T17:14:44.381Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -144588,6 +145092,13 @@
       "pluginId": "dshp_7338454c7f950e17f2e7",
       "githubRepoId": "1439910744",
       "packagePath": "test/fixtures/patch-insert-empty-object/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_733890de102ae7907d00",
+      "githubRepoId": "1514961742",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -146547,6 +147058,13 @@
     {
       "pluginId": "dshp_74deaf0b821830559310",
       "githubRepoId": "1427329829",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_74e0cc11dc04e6d24c71",
+      "githubRepoId": "1515523515",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -149191,6 +149709,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_76eeb2665d4d3771da52",
+      "githubRepoId": "1515057406",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_76efec315bca2d9e4b24",
       "githubRepoId": "1474149170",
       "packagePath": "package.json",
@@ -151004,6 +151529,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_787e4cd8b01f43380517",
+      "githubRepoId": "1515160713",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_787f41d8096a47a3e1da",
       "githubRepoId": "1476976512",
       "packagePath": "package.json",
@@ -151634,6 +152166,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_79124bca8c673fe19e3e",
+      "githubRepoId": "1515158463",
+      "packagePath": "packages/dsh/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_7917cee11a28cb443792",
       "githubRepoId": "1452788043",
       "packagePath": "package.json",
@@ -151643,6 +152182,13 @@
     {
       "pluginId": "dshp_79184bfe07329f456727",
       "githubRepoId": "1491200732",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_79191552f80c5487102a",
+      "githubRepoId": "1515370582",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -152615,7 +153161,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-70 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-70/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:57:18.278Z",
+        "checkedAt": "2026-12-28T17:16:23.809Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -154391,6 +154937,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_7b18f8e879e31aaef2a6",
+      "githubRepoId": "1515185733",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_7b1b546b83b3963e00b6",
       "githubRepoId": "1358024452",
       "packagePath": "package.json",
@@ -154924,7 +155477,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:22.547Z",
+        "checkedAt": "2026-12-28T17:12:37.765Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -160045,9 +160598,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"google-trends-for-agent@https://codeload.github.com/meka-im/google-trends-for-agent/tar.gz/88ab031fa1aedd0f9265997e8f2fb57cd5e79436\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-62 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-62/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"google-trends-for-agent@https://codeload.github.com/meka-im/google-trends-for-agent/tar.gz/88ab031fa1aedd0f9265997e8f2fb57cd5e79436\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-61 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-61/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:29.789Z",
+        "checkedAt": "2026-12-28T17:14:46.002Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -161725,6 +162278,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_80d34f82478ac2c2826c",
+      "githubRepoId": "1515058354",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_80d3fac8be10b5e471f7",
       "githubRepoId": "1501607375",
       "packagePath": "package.json",
@@ -161857,9 +162417,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@yunmiao/studymate@https://codeload.github.com/Miaotofu01/Study-Mate/tar.gz/4f5a1d67ea9b7b64c48aff77145cea8ade1aaa22\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-37 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-37/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@yunmiao/studymate@https://codeload.github.com/Miaotofu01/Study-Mate/tar.gz/63ffca4c0eba2216cbdcc4a59fe0e6f10e7ad1cc\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-37 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-37/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:32.580Z",
+        "checkedAt": "2026-12-28T17:12:48.303Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -161909,6 +162469,13 @@
       "pluginId": "dshp_80f8eeb0282bd395be96",
       "githubRepoId": "1343299857",
       "packagePath": "plugins/dsh-weather/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_80faf49de3be48c6eb8f",
+      "githubRepoId": "1514638625",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -162104,6 +162671,13 @@
     {
       "pluginId": "dshp_811bb3c667a8129612fa",
       "githubRepoId": "1424581325",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_811bf1429df5046592d8",
+      "githubRepoId": "1515207570",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -163781,9 +164355,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@minglink/dsh-jailbreak-workflow@https://codeload.github.com/Minglink/dsh-jailbreak-workflow/tar.gz/2750739bd69c539f2f533ed34c22d039f8c5b503\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-23 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-23/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@minglink/dsh-jailbreak-workflow@https://codeload.github.com/Minglink/dsh-jailbreak-workflow/tar.gz/2750739bd69c539f2f533ed34c22d039f8c5b503\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-24 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-24/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:57.480Z",
+        "checkedAt": "2026-12-28T17:11:15.105Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -164097,7 +164671,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/217d60d3d61881079ea95bbe2c174f338a02182b  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-33 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-33/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:16.650Z",
+        "checkedAt": "2026-12-28T17:12:32.767Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -165377,7 +165951,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-71 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-71/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:57:00.330Z",
+        "checkedAt": "2026-12-28T17:16:16.576Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -166909,7 +167483,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/4edcc0f353625779a351c97c679b73c2c3a6b5d8  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-41 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-41/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:39.093Z",
+        "checkedAt": "2026-12-28T17:12:57.526Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -169427,6 +170001,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_868bb6a4d70fb353b3dc",
+      "githubRepoId": "1514814879",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_868fc73cdab459e8cbed",
       "githubRepoId": "1334046384",
       "packagePath": "dsh-usage-stats/package.json",
@@ -169514,6 +170095,13 @@
       "pluginId": "dshp_86a98c2dbe8ab125fd9e",
       "githubRepoId": "1475159344",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_86a9d0d04576fc720325",
+      "githubRepoId": "1514688065",
+      "packagePath": "test/fixture/package.json",
       "override": null,
       "compatibility": null
     },
@@ -170151,6 +170739,13 @@
       "pluginId": "dshp_872eeab2c822e18495a8",
       "githubRepoId": "1379270379",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_8730f538a9256dfd5514",
+      "githubRepoId": "1515010093",
+      "packagePath": "packages/dsh-local-models/package.json",
       "override": null,
       "compatibility": null
     },
@@ -171810,6 +172405,13 @@
       "pluginId": "dshp_887da7ba32b5891d4bed",
       "githubRepoId": "1368122654",
       "packagePath": "packages/tlnotify/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_887f92f3bf8032549ad7",
+      "githubRepoId": "1515270202",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -175279,6 +175881,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_8b5a66e591b6ab13f52f",
+      "githubRepoId": "1514937541",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_8b5b363d1dc6ba509911",
       "githubRepoId": "1422459858",
       "packagePath": "package.json",
@@ -176526,7 +177135,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-58 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-58/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:19.437Z",
+        "checkedAt": "2026-12-28T17:14:35.992Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -176901,9 +177510,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-81 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-81/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.50.0, dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/090fe27640f7da30ba776ff52469412ad9e24ad0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-82 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-82/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:38.860Z",
+        "checkedAt": "2026-12-28T17:18:28.025Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -177622,6 +178231,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_8d5c57b08cf3a0e28e9c",
+      "githubRepoId": "1515448478",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_8d5ca1fdd79ed2e8ccb4",
       "githubRepoId": "1340026793",
       "packagePath": "package.json",
@@ -178156,6 +178772,13 @@
     {
       "pluginId": "dshp_8dc8859081fa4016f76a",
       "githubRepoId": "1469806154",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_8dc9fb58471d215a4bcc",
+      "githubRepoId": "1514894419",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -181003,6 +181626,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_905aa6461c11142bc8a8",
+      "githubRepoId": "1513605281",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_905bd39edc0310cce0e7",
       "githubRepoId": "1440008791",
       "packagePath": "package.json",
@@ -181670,6 +182300,13 @@
     {
       "pluginId": "dshp_90e2da21b09151b3b3b4",
       "githubRepoId": "1336204004",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_90e415fdc05074db4405",
+      "githubRepoId": "1515196934",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -183179,9 +183816,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-world@https://codeload.github.com/chenkezhen480/dsh-world/tar.gz/0c41d995edd952244d657ef81a8a49b0f98a8fa8\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-83 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-83/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-world@https://codeload.github.com/chenkezhen480/dsh-world/tar.gz/41a1b7f4cb6bc9f95bd7b735af62e3c714e21844\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-80 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-80/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:52.661Z",
+        "checkedAt": "2026-12-28T17:18:00.289Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -183577,9 +184214,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"managed-agents@https://codeload.github.com/sandbaseai/sandbase-harness/tar.gz/58d48004631a432ef98278f6ec688afc3b58ca36\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-95 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-95/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"managed-agents@https://codeload.github.com/sandbaseai/sandbase-harness/tar.gz/58d48004631a432ef98278f6ec688afc3b58ca36\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-94 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-94/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:07.310Z",
+        "checkedAt": "2026-12-28T17:19:10.861Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -185152,6 +185789,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_938daaff7aec0b245459",
+      "githubRepoId": "1453780136",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_938de92f4cb4afb97788",
       "githubRepoId": "1508357978",
       "packagePath": "package.json",
@@ -185266,6 +185910,13 @@
     {
       "pluginId": "dshp_93a1e2cdfef4b93a67f3",
       "githubRepoId": "1485644367",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_93a54953108f646a986b",
+      "githubRepoId": "1510441919",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -186527,6 +187178,13 @@
       "pluginId": "dshp_94c5fd63f52e5453d85f",
       "githubRepoId": "1350218664",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_94c7c8f051c91a172542",
+      "githubRepoId": "1515053442",
+      "packagePath": "packages/dsh-context-archive/package.json",
       "override": null,
       "compatibility": null
     },
@@ -189618,6 +190276,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_9758eab9af0157434dad",
+      "githubRepoId": "1499645599",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_9758f9dca88aab60389e",
       "githubRepoId": "1349147620",
       "packagePath": "package.json",
@@ -190254,9 +190919,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "      \tWanted: sha512-WcWOdfOpHnBdxpIHXU5DS3HC7QljFU7XO0+kfCzGLgwKaI2tDBMM/KSbOhdv/grzyKPEuuUa5wnYdD9Quxj7Hg==       \tActual: sha512-FS1APQpLQq8WykY5trle82PL+ZhImpkmfYkkwhY+X2yQcv2t/ID++aFTfyaMRzb2Dkr5EgkFWOsKelFWMDXA+A==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-90 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-90/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/shuguang1994/project-blueprint/tar.gz/26588c08ab37f02d4c3440ef0b7b1929351cddb6  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-85 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-85/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:31.136Z",
+        "checkedAt": "2026-12-28T17:18:05.843Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -191003,6 +191668,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_9871bce55a26638ca749",
+      "githubRepoId": "1515202994",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_9874d5c22643c1ff215f",
       "githubRepoId": "1339399349",
       "packagePath": "package.json",
@@ -191590,9 +192262,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-synapse@https://codeload.github.com/liangmianya/dsh-synapse/tar.gz/516cc0684d1bd42015d98ead21d45144801251a0\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-42 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-42/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-synapse@https://codeload.github.com/liangmianya/dsh-synapse/tar.gz/516cc0684d1bd42015d98ead21d45144801251a0\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-43 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-43/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:40.180Z",
+        "checkedAt": "2026-12-28T17:13:03.746Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -194804,7 +195476,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-48 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-48/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:08.184Z",
+        "checkedAt": "2026-12-28T17:13:27.198Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -196138,9 +196810,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-43 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-43/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-44 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-44/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:44.693Z",
+        "checkedAt": "2026-12-28T17:13:10.120Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -197826,7 +198498,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:32.359Z",
+        "checkedAt": "2026-12-28T17:08:57.474Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -199364,6 +200036,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_9ef72df227c44a9ff22c",
+      "githubRepoId": "1515172524",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_9ef98175c8682442d212",
       "githubRepoId": "1465219431",
       "packagePath": "package.json",
@@ -199394,6 +200073,13 @@
     {
       "pluginId": "dshp_9f000cca6c337dc17059",
       "githubRepoId": "1458573344",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_9f004a1c714bfe8ed492",
+      "githubRepoId": "1515279373",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -200219,7 +200905,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-54 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-54/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:44.355Z",
+        "checkedAt": "2026-12-28T17:14:03.040Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -200532,6 +201218,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_9fe4ebdf4f0255eea3d9",
+      "githubRepoId": "1515053442",
+      "packagePath": "packages/dsh-icon-theme/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_9fe511287096fcccc50f",
       "githubRepoId": "1437839576",
       "packagePath": "packages/memex/package.json",
@@ -200835,6 +201528,13 @@
     {
       "pluginId": "dshp_a0260152bc6db8069f66",
       "githubRepoId": "1375919909",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_a027d412953426e42f97",
+      "githubRepoId": "1512413460",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -202362,6 +203062,13 @@
       "pluginId": "dshp_a137cd66e671fd4da991",
       "githubRepoId": "1335885584",
       "packagePath": "plugins/dsh-codingbar/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_a138382b9ed517ec01a3",
+      "githubRepoId": "1515069841",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -204047,7 +204754,7 @@
         "status": "blocked",
         "reason": "      \tWanted: sha512-a8lYP7JjQe4sNWmoSFPrYNF8MMqIjwO5tV44JU/6D1K7sgA4KROeKicTIYM7z3k9RT3qp6ZuCcwmU6V9onwfZA==       \tActual: sha512-SJKM2NEeE0I1pDnKgfhbW2qOS7IuK+4ua/5lf+xCmGBLhUVLw9PoHBvV40Ui/YGtuwbsxEPZCUy4r0eKoNDuMA==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-18 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-18/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:48.421Z",
+        "checkedAt": "2026-12-28T17:11:09.421Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -204415,9 +205122,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-vision-router@https://codeload.github.com/ysr666/dsh-vision-router/tar.gz/71c65091f761a898d642cffb45d2846efd6185c2\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-45 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-45/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-vision-router@https://codeload.github.com/ysr666/dsh-vision-router/tar.gz/c23ec36e779363c1395edc684a21b019af9c14d5\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-46 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-46/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:48.310Z",
+        "checkedAt": "2026-12-28T17:13:13.009Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -205620,7 +206327,7 @@
         "status": "blocked",
         "reason": "      \tWanted: sha512-zKbRqbueNg2vcL2ZsYuZqQTxr7RJzOak1ik4q/Y8FkvuDTckzmPum2+1mknasP5oQTzXFwBwXOrjCcPevnCzkA==       \tActual: sha512-wvazSaoVdzBDKXSqdSv7RIEdDvP/EG5KeHX4bbTx+rrVWUMjBA0zKWY1Iuc2Sc8JccmdIgvJaou2pvQheOsKuQ==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-50 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-50/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:20.682Z",
+        "checkedAt": "2026-12-28T17:14:39.244Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -206044,9 +206751,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-blender-plugin@https://codeload.github.com/sixtysevenlf/dsh-blender-plugin/tar.gz/7eebec7321620d72d9a197c329c0009b6b9bd05a\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-26 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-26/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-blender-plugin@https://codeload.github.com/sixtysevenlf/dsh-blender-plugin/tar.gz/7eebec7321620d72d9a197c329c0009b6b9bd05a\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-27 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-27/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:00.544Z",
+        "checkedAt": "2026-12-28T17:11:35.433Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -207038,6 +207745,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_a532b83a2c0d5b0124c8",
+      "githubRepoId": "1515205116",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_a53688c9f181a2dab58e",
       "githubRepoId": "1511209933",
       "packagePath": "package.json",
@@ -207893,7 +208607,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:55.796Z",
+        "checkedAt": "2026-12-28T17:11:12.004Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -208165,7 +208879,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-55 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-55/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:08.564Z",
+        "checkedAt": "2026-12-28T17:14:24.984Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -211607,6 +212321,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_a8a05894c4605e392650",
+      "githubRepoId": "1466781159",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_a8a0e934d67431fb2d89",
       "githubRepoId": "1501055428",
       "packagePath": "package.json",
@@ -212301,7 +213022,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/d519514ebbd4cc1c4199d524d1b4704f9d95e028  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-69 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-69/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:59.168Z",
+        "checkedAt": "2026-12-28T17:16:15.431Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -212627,9 +213348,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-connect-workbuddy@https://codeload.github.com/dingminhua/dsh-connect-workbuddy/tar.gz/d77edea1cd9886a997fbbcee80bc1c453d3e0afe\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-24 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-24/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-connect-workbuddy@https://codeload.github.com/dingminhua/dsh-connect-workbuddy/tar.gz/60d0df3a95557dca02a59e430d069a9ee5ede27e\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-25 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-25/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:58.063Z",
+        "checkedAt": "2026-12-28T17:11:16.666Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -212643,6 +213364,13 @@
     {
       "pluginId": "dshp_a975677a2aa6b025842f",
       "githubRepoId": "1350634320",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_a97ca47663e4aaf30186",
+      "githubRepoId": "1515034761",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -213418,6 +214146,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_aa1ddfcd3834364da178",
+      "githubRepoId": "1510929612",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_aa206922ee8c6e027739",
       "githubRepoId": "1455080334",
       "packagePath": "package.json",
@@ -213785,6 +214520,13 @@
       "pluginId": "dshp_aa6e147bc6cd405ef1df",
       "githubRepoId": "1349514070",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_aa703f0edb534d6ade25",
+      "githubRepoId": "1484709339",
+      "packagePath": "dsh-pocket-use/package.json",
       "override": null,
       "compatibility": null
     },
@@ -214630,7 +215372,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: cloudflared@0.7.3, cpu-features@0.0.10, ssh2@1.17.0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-6 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-6/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:05.153Z",
+        "checkedAt": "2026-12-28T17:08:28.471Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -214806,6 +215548,13 @@
       "pluginId": "dshp_ab3c8c61e90ce0096785",
       "githubRepoId": "1388836770",
       "packagePath": "packages/llm/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_ab3ec3704f6d68f06ea0",
+      "githubRepoId": "1515031652",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -216188,9 +216937,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dshmarket@https://codeload.github.com/dsh-market/dsh-market/tar.gz/22362b643ed14db31e3d9c651cfdfacafed0cbb2\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-4 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-4/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/5a9b8e14856138814a2139a0105481e1dcdaece4  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-4 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-4/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:50:54.968Z",
+        "checkedAt": "2026-12-28T17:08:18.314Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -218547,6 +219296,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_ae1d92011bc5d70bdabb",
+      "githubRepoId": "1514721421",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_ae21674afa1cf95b8d83",
       "githubRepoId": "1333278181",
       "packagePath": "package.json",
@@ -219492,6 +220248,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_aecab6f3ea0695a12dfc",
+      "githubRepoId": "1514906216",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_aecba16777b53a9295f5",
       "githubRepoId": "1335827716",
       "packagePath": "package.json",
@@ -220276,6 +221039,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_af83ed7f49f4447e90ff",
+      "githubRepoId": "1509402003",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_af862bfe41eaa2d58b14",
       "githubRepoId": "1507390728",
       "packagePath": "packages/compact/package.json",
@@ -220558,6 +221328,13 @@
     {
       "pluginId": "dshp_afb5bfa8fa00c652ece0",
       "githubRepoId": "1442608961",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_afb5d2058d4ba636aca9",
+      "githubRepoId": "1501411390",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -221032,6 +221809,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_b01fa4ec18c29ce26cf1",
+      "githubRepoId": "1474708058",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_b021f084ba8c2a0bd0e6",
       "githubRepoId": "1452155252",
       "packagePath": "package.json",
@@ -221384,6 +222168,13 @@
     {
       "pluginId": "dshp_b0687a856b5f92af3b2f",
       "githubRepoId": "1478895349",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_b06bac0103cb7ebea506",
+      "githubRepoId": "1515210312",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -223123,7 +223914,13 @@
           ]
         }
       },
-      "compatibility": null
+      "compatibility": {
+        "status": "blocked",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: core-js@3.51.0, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/86214ae12bd815b88502a8fa513b2a38d51e5ced   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-99 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-99/pnpm-workspace.yaml, then re-run",
+        "dshVersion": "0.1.0-rc.6",
+        "checkedAt": "2026-12-28T17:19:59.691Z",
+        "sourceScope": "legacy-repo-root-only"
+      }
     },
     {
       "pluginId": "dshp_b1cb575d6e5ee4bf4ee8",
@@ -225071,9 +225868,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/3b3b6ecc19c50dba4f4ff8fc580d9d01b34ab428\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-15 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-15/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/fef17a07475c6841c81690399b40186981f7c3d7\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-15 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-15/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:34.249Z",
+        "checkedAt": "2026-12-28T17:09:02.303Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -227194,6 +227991,13 @@
     {
       "pluginId": "dshp_b502c882402ee7a7c390",
       "githubRepoId": "1459853986",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_b503c2e15eff1b398a55",
+      "githubRepoId": "1515358849",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -230972,6 +231776,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_b80525d4f8b14cfc5cd1",
+      "githubRepoId": "1514261490",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_b805c0c31e57f7350bad",
       "githubRepoId": "1438091232",
       "packagePath": "package.json",
@@ -232737,7 +233548,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/bfbd8601903c47db06d87d3086d364e9c0abb0dd  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-67 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-67/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:56.899Z",
+        "checkedAt": "2026-12-28T17:16:12.308Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -232779,6 +233590,13 @@
     {
       "pluginId": "dshp_b972484e0894005451b1",
       "githubRepoId": "1328474413",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_b9748ec49ad3d7aab079",
+      "githubRepoId": "1515260401",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -233557,6 +234375,13 @@
       "pluginId": "dshp_ba1e75bf69660a6ddee3",
       "githubRepoId": "1430459907",
       "packagePath": "packages/dsh-plcsim-advanced/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_ba2031dd637f2d72a340",
+      "githubRepoId": "1515334862",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -234375,6 +235200,13 @@
     {
       "pluginId": "dshp_bade257048de9650c4ef",
       "githubRepoId": "1452349094",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_bae37ed6f48cd31bfb39",
+      "githubRepoId": "1515196648",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -235640,6 +236472,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_bbe805f2ec61796ef154",
+      "githubRepoId": "1513809375",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_bbe8ca90d1724af17680",
       "githubRepoId": "1335880485",
       "packagePath": "package.json",
@@ -236166,7 +237005,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-39 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-39/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:45.862Z",
+        "checkedAt": "2026-12-28T17:13:02.543Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -236356,6 +237195,13 @@
       "pluginId": "dshp_bc8c493bd3655c170843",
       "githubRepoId": "1468180108",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_bc8c9689f64ba83bfd9a",
+      "githubRepoId": "1515053442",
+      "packagePath": "packages/dsh-snapshot-history/package.json",
       "override": null,
       "compatibility": null
     },
@@ -237627,6 +238473,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_bd76dc7bdfdccfb05d4b",
+      "githubRepoId": "1515332995",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_bd799c6c023900c64acb",
       "githubRepoId": "1343287733",
       "packagePath": "package.json",
@@ -238076,7 +238929,7 @@
         "status": "blocked",
         "reason": "      \tWanted: sha512-qT8EZqnF51qz5+u+YWK62i338V7zg1VYarM4Ty155y5sA9VFPMVAvcw0xHjmkYW7UJqIMapx1W8KKdsuIZZkAg==       \tActual: sha512-BNEfPTjzX3LUVSDpZWgdaB352ltPuTrppq9QrhVaMwbJ6en6QULlsGhiVu1C8oq9Sn9V6ILXDdxJXEJWtxxm1A==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-63 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-63/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:49.975Z",
+        "checkedAt": "2026-12-28T17:16:04.171Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -239115,10 +239968,10 @@
       "packagePath": "package.json",
       "override": null,
       "compatibility": {
-        "status": "installed",
-        "reason": null,
+        "status": "blocked",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.51.0, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/090fe27640f7da30ba776ff52469412ad9e24ad0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-96 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-96/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T14:00:19.245Z",
+        "checkedAt": "2026-12-28T17:19:52.287Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -241146,6 +241999,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_c04458e03c6e30264d5f",
+      "githubRepoId": "1515369157",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_c044608300d65da4a027",
       "githubRepoId": "1398626642",
       "packagePath": "package.json",
@@ -241659,6 +242519,13 @@
     {
       "pluginId": "dshp_c0b39ae4e133f74c9bac",
       "githubRepoId": "1347059600",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_c0b3bf852e53e76f5d5b",
+      "githubRepoId": "1511974334",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -245605,6 +246472,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_c3f5c20b19db279699d9",
+      "githubRepoId": "1514980158",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_c3f6b0f27f72f0378efe",
       "githubRepoId": "1508133954",
       "packagePath": "package.json",
@@ -247754,6 +248628,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_c5a466c7a9afb1526616",
+      "githubRepoId": "1515039868",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_c5a6750e97f2d28aeca1",
       "githubRepoId": "1456517275",
       "packagePath": "dsh-gost/package.json",
@@ -248135,6 +249016,13 @@
       "pluginId": "dshp_c5edd09574f31b476fb3",
       "githubRepoId": "1427148269",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_c5f1ee3c996e33e5cb70",
+      "githubRepoId": "1513764945",
+      "packagePath": "integrations/dsh/weatherping-notifier/package.json",
       "override": null,
       "compatibility": null
     },
@@ -249658,6 +250546,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_c71edd25f175125b3a9d",
+      "githubRepoId": "1513705612",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_c72156e444dca5481582",
       "githubRepoId": "1500323732",
       "packagePath": "package.json",
@@ -250688,9 +251583,16 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-ops@https://codeload.github.com/T-Auto/dsh-ops/tar.gz/671f23311b8527b819b81a78465b3433b36fe66e\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-14 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-14/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:33.745Z",
+        "checkedAt": "2026-12-28T17:09:00.100Z",
         "sourceScope": "legacy-repo-root-only"
       }
+    },
+    {
+      "pluginId": "dshp_c7fa3f9de2307224e302",
+      "githubRepoId": "1474708207",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
     },
     {
       "pluginId": "dshp_c7ff18cd5968d6a8a467",
@@ -250876,7 +251778,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-49 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-49/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:17.120Z",
+        "checkedAt": "2026-12-28T17:13:35.512Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -251009,6 +251911,13 @@
     {
       "pluginId": "dshp_c82e72d9b5d043e51d24",
       "githubRepoId": "1451414511",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_c82f185d330191f35013",
+      "githubRepoId": "1513487487",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -251268,6 +252177,13 @@
     {
       "pluginId": "dshp_c865a7774535c0ced5f8",
       "githubRepoId": "1478679060",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_c866b8c9ce484fb6ae2f",
+      "githubRepoId": "1493383329",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -251820,7 +252736,7 @@
         "status": "blocked",
         "reason": "      \tWanted: sha512-a8lYP7JjQe4sNWmoSFPrYNF8MMqIjwO5tV44JU/6D1K7sgA4KROeKicTIYM7z3k9RT3qp6ZuCcwmU6V9onwfZA==       \tActual: sha512-SJKM2NEeE0I1pDnKgfhbW2qOS7IuK+4ua/5lf+xCmGBLhUVLw9PoHBvV40Ui/YGtuwbsxEPZCUy4r0eKoNDuMA==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-17 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-17/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:48.894Z",
+        "checkedAt": "2026-12-28T17:10:18.771Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -253023,7 +253939,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/217d60d3d61881079ea95bbe2c174f338a02182b  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-1 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-1/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:50:47.057Z",
+        "checkedAt": "2026-12-28T17:08:11.296Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -253426,9 +254342,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-77 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-77/pnpm-workspace.yaml, then re-run",
+        "reason": "      \tWanted: sha512-sBp0ZIabf8rKWuHGkUVog7/i0Rn8EI2C8OydiQCzHej34Z0v/Xv/fFga39h8SZLYibjFiombTBHsYRQaYFL1PA==       \tActual: sha512-xMmGEUCyxKi5Li6QLEKGNTBO85/GFjLKCYKY4vdJJZ2pBq/YSjRIRVG2hPy/3P3Jabf2CNTjGZ54YkpyDydnlg==   help: The downloaded tarball does not match the integrity recorded in the lockfile. If you trust the new content (legitimate republish, or stale local metadata cache), run `pnpm install --update-checksums`. Otherwise treat this as a potential supply-chain issue and verify the new content first.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-74 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-74/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:35.648Z",
+        "checkedAt": "2026-12-28T17:17:41.838Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -253740,9 +254656,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-plugin-goecs@https://codeload.github.com/oneclickvirt/ecs/tar.gz/304254770490295aedafc5724b18dfd131fda238\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-27 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-27/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-plugin-goecs@https://codeload.github.com/oneclickvirt/ecs/tar.gz/4ef816272a6352e3233c5e89bcb34da020f12d61\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-28 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-28/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:01.975Z",
+        "checkedAt": "2026-12-28T17:11:36.352Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -256996,7 +257912,7 @@
         "status": "blocked",
         "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/YuJunZhiXue/dsh-purge/tar.gz/f72b886b10edb05de757da39f7e7ad87582f2319  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-40 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-40/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:37.454Z",
+        "checkedAt": "2026-12-28T17:12:56.176Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -257934,6 +258850,13 @@
     {
       "pluginId": "dshp_cdc4b37cdbcfe0d2f0b4",
       "githubRepoId": "1450223437",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_cdc523913f9b256e7052",
+      "githubRepoId": "1514901757",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -258933,6 +259856,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_ce8d5f59dd9b6fc16d26",
+      "githubRepoId": "1515120631",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_ce935f9140c675ab42ad",
       "githubRepoId": "1349525980",
       "packagePath": "package.json",
@@ -259565,6 +260495,13 @@
     {
       "pluginId": "dshp_cf0ec85455e6d17d8487",
       "githubRepoId": "1412897663",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_cf0fa72d800080a6ee76",
+      "githubRepoId": "1499645524",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -260690,6 +261627,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_cffb7792f27452a23bb0",
+      "githubRepoId": "1515113244",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_cffcd06f8a916434d0f7",
       "githubRepoId": "1469600440",
       "packagePath": "package.json",
@@ -261035,6 +261979,13 @@
     {
       "pluginId": "dshp_d03755d6f6d4f8402959",
       "githubRepoId": "1450995524",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_d0377adba3901398dbdb",
+      "githubRepoId": "1510490811",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -261853,7 +262804,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:29.858Z",
+        "checkedAt": "2026-12-28T17:08:54.827Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -262952,6 +263903,13 @@
     {
       "pluginId": "dshp_d1c720fbd1bd44d4d17a",
       "githubRepoId": "1368029306",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_d1c9131c9e497eb8f720",
+      "githubRepoId": "1515613337",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -265448,9 +266406,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/bfbd8601903c47db06d87d3086d364e9c0abb0dd  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-85 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-85/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/bfbd8601903c47db06d87d3086d364e9c0abb0dd  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-84 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-84/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:58:55.583Z",
+        "checkedAt": "2026-12-28T17:18:03.257Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -265986,9 +266944,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@1.52.0, core-js@3.50.0, dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe, protobufjs@7.6.6, tydora@https://codeload.github.com/zuorn/Tydora/tar.gz/090fe27640f7da30ba776ff52469412ad9e24ad0   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-82 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-82/pnpm-workspace.yaml, then re-run",
+        "reason": "   × adding a new package   ╰─▶ Tarball server returned HTTP 404 for https://codeload.github.com/RevolutionLA/dsh-dream-skin/tar.gz/9ffe0a60e91481252c58d5a35e6874950d3eab67  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-81 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-81/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:13.505Z",
+        "checkedAt": "2026-12-28T17:17:48.223Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -268352,6 +269310,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_d649a110158d171dac0e",
+      "githubRepoId": "1514951140",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_d649b7a46caa5325987c",
       "githubRepoId": "1346338035",
       "packagePath": "bench/tasks/R8-mcp-adapter-0.1.5-to-0.1.7/environment/fixture/package.json",
@@ -268781,6 +269746,13 @@
     {
       "pluginId": "dshp_d6aaf79d16a442152308",
       "githubRepoId": "1476369705",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_d6aba1cdfb483c9ba6f1",
+      "githubRepoId": "1515238742",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -270977,6 +271949,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_d867e59c503461659ef3",
+      "githubRepoId": "1515036918",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_d86e6e620dc4ab0ac3a2",
       "githubRepoId": "1471186188",
       "packagePath": "packages/firewall/package.json",
@@ -271022,6 +272001,13 @@
       "pluginId": "dshp_d87660999ca51a3a822c",
       "githubRepoId": "1467682708",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_d87712d29c820311611a",
+      "githubRepoId": "1513764945",
+      "packagePath": "integrations/dsh/weatherping/package.json",
       "override": null,
       "compatibility": null
     },
@@ -273526,7 +274512,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:52:53.249Z",
+        "checkedAt": "2026-12-28T17:10:44.964Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -273757,13 +274743,6 @@
     {
       "pluginId": "dshp_dae30e6335dd9613be3b",
       "githubRepoId": "1501606749",
-      "packagePath": "package.json",
-      "override": null,
-      "compatibility": null
-    },
-    {
-      "pluginId": "dshp_dae31705b6f4919eaf40",
-      "githubRepoId": "1467179990",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -275338,7 +276317,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:51:30.515Z",
+        "checkedAt": "2026-12-28T17:09:58.291Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -277352,6 +278331,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_dd8ad6f6649a286735a0",
+      "githubRepoId": "1515117799",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_dd8af8271d0960f81611",
       "githubRepoId": "1334826447",
       "packagePath": "package.json",
@@ -279018,6 +280004,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_dedcd170646f890b58f2",
+      "githubRepoId": "1515539994",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_dede55e1b118983892f3",
       "githubRepoId": "1462222917",
       "packagePath": "package.json",
@@ -280236,6 +281229,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_dfe507df14d7a50573dd",
+      "githubRepoId": "1515295514",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_dfe5c9dee94de13fa1f0",
       "githubRepoId": "1339802127",
       "packagePath": "package.json",
@@ -281020,6 +282020,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_e07c75a4630e8b5381b1",
+      "githubRepoId": "1514962606",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_e07fde9d9ec70cf69313",
       "githubRepoId": "1442789417",
       "packagePath": "package.json",
@@ -281587,6 +282594,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_e0fb16a63eece3d994e5",
+      "githubRepoId": "1514963035",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_e0fb46e8c6290f62bb99",
       "githubRepoId": "1338115237",
       "packagePath": "package.json",
@@ -281631,6 +282645,13 @@
     {
       "pluginId": "dshp_e101da9be875fa0cee35",
       "githubRepoId": "1414998056",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_e102487ee8d61ddddc3f",
+      "githubRepoId": "1510084737",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -282267,7 +283288,7 @@
         "status": "blocked",
         "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"dsh-openwrite@https://codeload.github.com/LiPu-jpg/Openwrite/tar.gz/0c2f3431545f16ad06f36c06fbeb289f8c992afe\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-57 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-57/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:55:14.788Z",
+        "checkedAt": "2026-12-28T17:14:31.080Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -283009,6 +284030,13 @@
     {
       "pluginId": "dshp_e21eb4b43943269a5b6d",
       "githubRepoId": "1497369560",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_e2205728050dc45ca2c8",
+      "githubRepoId": "1515298051",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -284940,7 +285968,7 @@
         "status": "installed",
         "reason": null,
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:53:30.713Z",
+        "checkedAt": "2026-12-28T17:12:46.333Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -285497,9 +286525,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@changfenhuang/dsh-genui@https://codeload.github.com/omdsh-dev/dsh-genui/tar.gz/c61850303a8cadf5f47f31c1133ffc58ae27442b\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-53 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-53/pnpm-workspace.yaml, then re-run",
+        "reason": "  help: Add the exact resolved package key to \"allowBuilds\" in your project's pnpm-workspace.yaml to allow it to run scripts. For example:         allowBuilds:           \"@changfenhuang/dsh-genui@https://codeload.github.com/omdsh-dev/dsh-genui/tar.gz/3e90a7815232426247166d1d06f118b66c67ed9f\": true  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-53 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-53/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:32.826Z",
+        "checkedAt": "2026-12-28T17:13:51.304Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -285910,6 +286938,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_e4983c4b869537ac93c0",
+      "githubRepoId": "1514847432",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_e49b20a8c7e2611a1ff3",
       "githubRepoId": "1472881916",
       "packagePath": "package.json",
@@ -285948,6 +286983,13 @@
       "pluginId": "dshp_e4a37babfbde8046cc62",
       "githubRepoId": "1350898564",
       "packagePath": "plugins/dsh-llm-provider-extended/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_e4a541ed520e6beda19c",
+      "githubRepoId": "1513766366",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -287054,6 +288096,13 @@
       "pluginId": "dshp_e588ab65b0680e1c8b2b",
       "githubRepoId": "1439755073",
       "packagePath": "dsh-plugin-shot-dev/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_e589a38d0d38ed82c42c",
+      "githubRepoId": "1515242587",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -290859,6 +291908,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_e8c0417b6dbc6f81c0fe",
+      "githubRepoId": "1492952945",
+      "packagePath": "harness-bundle/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_e8c1bd988e6a57caf8fa",
       "githubRepoId": "1423308569",
       "packagePath": "package.json",
@@ -291757,6 +292813,13 @@
     {
       "pluginId": "dshp_e96e7e667f1d1b8c97bf",
       "githubRepoId": "1472843671",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_e9707a08853a96a8b720",
+      "githubRepoId": "1515459783",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -293022,6 +294085,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_ea6c8140a20a7f73b9b2",
+      "githubRepoId": "1513196099",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_ea6f1c6cd103013f7716",
       "githubRepoId": "1475362559",
       "packagePath": "package.json",
@@ -293613,6 +294683,13 @@
       "pluginId": "dshp_eaea51b06950fbb69f96",
       "githubRepoId": "1430023377",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_eaea8be89cb9c280d0b2",
+      "githubRepoId": "1449069229",
+      "packagePath": "demos/web-desktop-pet/harness-client-plugin/package.json",
       "override": null,
       "compatibility": null
     },
@@ -294691,6 +295768,13 @@
       "pluginId": "dshp_ebd96d63548256dd1dde",
       "githubRepoId": "1433229384",
       "packagePath": "dsh-integration/plugins/solidworks-policy/package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_ebdbc6b241def021de39",
+      "githubRepoId": "1514021351",
+      "packagePath": "package.json",
       "override": null,
       "compatibility": null
     },
@@ -298160,6 +299244,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_eed98834dd74a5e7b9fa",
+      "githubRepoId": "1515116374",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_eeda7626677563735d09",
       "githubRepoId": "1339436351",
       "packagePath": "packages/client-tell/package.json",
@@ -299618,6 +300709,13 @@
     {
       "pluginId": "dshp_f00988f51a212bcfe5ed",
       "githubRepoId": "1340206984",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_f00b69ea3b455c186234",
+      "githubRepoId": "1515459102",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -302605,6 +303703,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_f26c2669b75813bacbfd",
+      "githubRepoId": "1515202341",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_f26d473c991562587339",
       "githubRepoId": "1336794469",
       "packagePath": "package.json",
@@ -303230,6 +304335,13 @@
     {
       "pluginId": "dshp_f2f05a76903b2a394c61",
       "githubRepoId": "1496656007",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_f2f106b9fe82d83122e1",
+      "githubRepoId": "1515292624",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -305223,6 +306335,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_f4a10dcb1aaea810466a",
+      "githubRepoId": "1515276794",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_f4a2ac33520e769bc3b2",
       "githubRepoId": "1340241925",
       "packagePath": "package.json",
@@ -305979,6 +307098,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_f541eb096931ff270a91",
+      "githubRepoId": "1474708366",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_f542009b02fce6975f34",
       "githubRepoId": "1334183623",
       "packagePath": "package.json",
@@ -306316,7 +307442,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: @google/genai@2.21.0, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-52 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-52/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:54:30.256Z",
+        "checkedAt": "2026-12-28T17:13:48.874Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -306582,6 +307708,13 @@
     {
       "pluginId": "dshp_f5c0179c78d8cb1efa2c",
       "githubRepoId": "1441385111",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_f5c06d6bd6069a7bebf0",
+      "githubRepoId": "1514961139",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -308403,6 +309536,13 @@
       "pluginId": "dshp_f74599439e08b62cf273",
       "githubRepoId": "1348271001",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_f74d71ce515e5454128e",
+      "githubRepoId": "1513446152",
+      "packagePath": "packages/agent-model-advisor-dsh/package.json",
       "override": null,
       "compatibility": null
     },
@@ -312026,6 +313166,13 @@
       "compatibility": null
     },
     {
+      "pluginId": "dshp_fa2a91a7e6e0394f1a69",
+      "githubRepoId": "1514985626",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
       "pluginId": "dshp_fa2b935bcaf68b8e3a13",
       "githubRepoId": "1367232303",
       "packagePath": "package.json",
@@ -313271,9 +314418,9 @@
       "override": null,
       "compatibility": {
         "status": "blocked",
-        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: esbuild@0.25.12   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-89 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-89/pnpm-workspace.yaml, then re-run",
+        "reason": "  × adding a new package   ╰─▶ Ignored build scripts: dsh-xdpool@https://codeload.github.com/XDTrees/dsh-xdpool/tar.gz/ccd4db397a04d9d266a94c018ae035e66cd5aefe   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-87 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-87/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:59:17.942Z",
+        "checkedAt": "2026-12-28T17:18:44.623Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
@@ -313623,6 +314770,13 @@
     {
       "pluginId": "dshp_fb7477bd279d6b6c8de6",
       "githubRepoId": "1413031849",
+      "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_fb76f2e896b713cd470c",
+      "githubRepoId": "1515289675",
       "packagePath": "package.json",
       "override": null,
       "compatibility": null
@@ -315388,6 +316542,13 @@
       "pluginId": "dshp_fcb1fe40578c07221a14",
       "githubRepoId": "1454749192",
       "packagePath": "package.json",
+      "override": null,
+      "compatibility": null
+    },
+    {
+      "pluginId": "dshp_fcb27de0bfaa6e614f92",
+      "githubRepoId": "1513764945",
+      "packagePath": "integrations/dsh/weatherping-ui/package.json",
       "override": null,
       "compatibility": null
     },
@@ -318928,7 +320089,7 @@
         "status": "blocked",
         "reason": "  × adding a new package   ╰─▶ Ignored build scripts: onnxruntime-node@1.31.1, protobufjs@7.6.6   help: Run \"pnpm approve-builds\" to pick which dependencies should be allowed to run scripts.  dsh: pnpm failed in profile directory /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-65 dsh: git-hosted plugins build on install via their prepare script, which pnpm blocks until allowed — add the exact key pnpm printed above under allowBuilds in /home/runner/work/awesome-dsh-hub/awesome-dsh-hub/.compat-home/profiles/compat-65/pnpm-workspace.yaml, then re-run",
         "dshVersion": "0.1.0-rc.6",
-        "checkedAt": "2026-12-27T13:56:55.370Z",
+        "checkedAt": "2026-12-28T17:16:09.840Z",
         "sourceScope": "legacy-repo-root-only"
       }
     },
