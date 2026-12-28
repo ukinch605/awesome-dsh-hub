@@ -8,15 +8,18 @@ importers:
 
   .:
     dependencies:
+      100x-engineer-skill:
+        specifier: github:DeadInternetStudios/100x-engineer-skill
+        version: https://codeload.github.com/DeadInternetStudios/100x-engineer-skill/tar.gz/34b7ad35d6720ff07f96c878fab83cf2f52150c2
       '@dsh-external/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/aa752ed8d24d0a4b5ce1fde4b99b0d9d7f5a1e22(@deepseek-ai/schemastery@3.21.0)
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/aa752ed8d24d0a4b5ce1fde4b99b0d9d7f5a1e22
       '@nanmicoder/dsh-agent-teams':
         specifier: github:NanmiCoder/dsh-agent-teams
         version: https://codeload.github.com/NanmiCoder/dsh-agent-teams/tar.gz/232a338fc9a0d393f118912386f67e7f3a6c67d6(@deepseek-ai/schemastery@3.21.0)
       dsh-context:
         specifier: github:bowenliang123/dsh-context
-        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/0330a94ccd1291f96beb06c1deaaca7eb72083ac(@deepseek-ai/schemastery@3.21.0)
+        version: https://codeload.github.com/bowenliang123/dsh-context/tar.gz/0330a94ccd1291f96beb06c1deaaca7eb72083ac
       dsh-plugin-wallpaper-engine:
         specifier: github:elysia395/dsh-wallpaper-engine
         version: https://codeload.github.com/elysia395/dsh-wallpaper-engine/tar.gz/9a6c5acde78981f6d6a7a2a6cc342709f3217a92
@@ -28,6 +31,12 @@ importers:
         version: https://codeload.github.com/superdesigndev/treg/tar.gz/6facb09fffcb26e40fd6bf0a9078d9f64ac1ffdf
 
 packages:
+
+  100x-engineer-skill@https://codeload.github.com/DeadInternetStudios/100x-engineer-skill/tar.gz/34b7ad35d6720ff07f96c878fab83cf2f52150c2:
+    resolution: {gitHosted: true, integrity: sha512-cGaJQhW8CG8gaSfC26skh4YtcLo9CDLVonLujrf4/fYilbJMWZnSvlwEz7KtLtdEw93xzE+4fI+bJU/3EDxTnQ==, tarball: https://codeload.github.com/DeadInternetStudios/100x-engineer-skill/tar.gz/34b7ad35d6720ff07f96c878fab83cf2f52150c2}
+    version: 0.2.0
+    engines: {dsh: '>=0.3.0-rc.4 <0.4.0', node: '>=22'}
+    hasBin: true
 
   '@deepseek-ai/cosmokit@1.10.1':
     resolution: {integrity: sha512-Bt+qKeTm3T+07KAgycJ4CovtSOBeb3XVxqDGa6tKj/UR7qaw2qFeXvGEzdfziQ2pBNSEO21myoREMI6Yy4XyxA==}
@@ -608,6 +617,8 @@ packages:
 
 snapshots:
 
+  100x-engineer-skill@https://codeload.github.com/DeadInternetStudios/100x-engineer-skill/tar.gz/34b7ad35d6720ff07f96c878fab83cf2f52150c2: {}
+
   '@deepseek-ai/cosmokit@1.10.1': {}
 
   '@deepseek-ai/cosmokit@1.11.0': {}
@@ -622,7 +633,7 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.11.0
       '@standard-schema/spec': 1.1.0
 
-  '@dsh-external/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/aa752ed8d24d0a4b5ce1fde4b99b0d9d7f5a1e22(@deepseek-ai/schemastery@3.21.0)':
+  '@dsh-external/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/aa752ed8d24d0a4b5ce1fde4b99b0d9d7f5a1e22':
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
 
@@ -861,7 +872,7 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
-  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/0330a94ccd1291f96beb06c1deaaca7eb72083ac(@deepseek-ai/schemastery@3.21.0):
+  dsh-context@https://codeload.github.com/bowenliang123/dsh-context/tar.gz/0330a94ccd1291f96beb06c1deaaca7eb72083ac:
     dependencies:
       '@deepseek-ai/schemastery': 3.21.0
 

@@ -28,7 +28,7 @@ importers:
         version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/c8c8ea1b7f21ed3c0497d1753094e2f86c99f583
       '@nagi-ovo/dsh-ads':
         specifier: github:Nagi-ovo/dsh-ads
-        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.19.0)
+        version: https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c
       '@oh-dsh/desktop':
         specifier: github:hust-open-atom-club/oh-dsh
         version: https://codeload.github.com/hust-open-atom-club/oh-dsh/tar.gz/9a428a8ccfa327afed6fe83142f5e65c8367f5fa
@@ -80,6 +80,9 @@ importers:
       dsh-plugin:
         specifier: github:dshplugin/dsh-plugin-hub
         version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/1be54dbfc7af1e1d35cb43ac69eae88d444caab7
+      dsh-plugin-project-mode:
+        specifier: github:Burns1028/moa-plus
+        version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/2d31a5fbb7ccc6e39051c643bb7bdf350b87ef90(@deepseek-ai/dsh-agent-preset-registry@0.2.2-rc.5)(@deepseek-ai/schemastery@3.19.0)
       dsh-purge:
         specifier: github:ZXEB/dsh-purge
         version: https://codeload.github.com/ZXEB/dsh-purge/tar.gz/b5de843d20b5e61c0e0cfbd2aaf4fefefeb419ae
@@ -1579,6 +1582,67 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/2d31a5fbb7ccc6e39051c643bb7bdf350b87ef90:
+    resolution: {gitHosted: true, integrity: sha512-2KceZD/fVr/IRG7NivMdcIpD9BpZIvv99MeaNsZoWDhT0WMUWniAKVPdaTO3LZTqBAMoendamLTw5PjpnMwe7A==, tarball: https://codeload.github.com/Burns1028/moa-plus/tar.gz/2d31a5fbb7ccc6e39051c643bb7bdf350b87ef90}
+    version: 0.4.0
+    engines: {node: '>=24.9.0'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.5
+      '@deepseek-ai/dsh-agent': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-agent-preset-registry': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-gateway': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-remote-access': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-session-controller': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-api-workspace-controller': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-connection': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-locale': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-chat': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-conversation': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-input-trigger': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-primitives': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-renderer': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-session': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-sidebar-right': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-slots': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-tool': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-client-ui-workspace': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-fs': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-jobs': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-llm': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-sandbox-policy': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-scope': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session-projection': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-session-query': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-shell': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-storage': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-storage-domain': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-subagent': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-subprocess': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-system-prompt': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tool-executor-native': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tool-present': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-tools': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-typert-protocol': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/dsh-working-directory': ^0.2.1-rc.3 || ^0.2.2-rc.1
+      '@deepseek-ai/schemastery': ^3.18.5
+      react: ^18.2.0
+      react-dom: ^18.2.0
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-agent-preset-registry':
+        optional: true
+      '@deepseek-ai/dsh-api-remote-access':
+        optional: true
+      '@deepseek-ai/dsh-api-session-controller':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-tool':
+        optional: true
+      '@deepseek-ai/dsh-sandbox-policy':
+        optional: true
+      '@deepseek-ai/dsh-tool-executor-native':
+        optional: true
+
   dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/1be54dbfc7af1e1d35cb43ac69eae88d444caab7:
     resolution: {gitHosted: true, integrity: sha512-3G8wQldED/8p2aPqVW3nDbW5Yg6vNZDbtOBl4hARLhvbdpYaHuSA8e55f1OF3tqvjK6HgKXOXMgk4kVeYrQMlQ==, tarball: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/1be54dbfc7af1e1d35cb43ac69eae88d444caab7}
     version: 2.4.3
@@ -2696,6 +2760,9 @@ packages:
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
+  zod@4.4.3:
+    resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
+
   zod@4.6.6:
     resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
@@ -3499,7 +3566,7 @@ snapshots:
       '@modelcontextprotocol/core': 2.4.0
       zod: 4.6.7
 
-  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c(@deepseek-ai/schemastery@3.19.0)':
+  '@nagi-ovo/dsh-ads@https://codeload.github.com/Nagi-ovo/dsh-ads/tar.gz/67ad06c0fc51a40a86f56088eb94dd7d49d2929c':
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
 
@@ -4036,6 +4103,13 @@ snapshots:
 
   dsh-mobile-tailcat-win32-x64@1.1.7:
     optional: true
+
+  dsh-plugin-project-mode@https://codeload.github.com/Burns1028/moa-plus/tar.gz/2d31a5fbb7ccc6e39051c643bb7bdf350b87ef90(@deepseek-ai/dsh-agent-preset-registry@0.2.2-rc.5)(@deepseek-ai/schemastery@3.19.0):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+      zod: 4.4.3
+    optionalDependencies:
+      '@deepseek-ai/dsh-agent-preset-registry': 0.2.2-rc.5
 
   dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/1be54dbfc7af1e1d35cb43ac69eae88d444caab7: {}
 
@@ -5155,6 +5229,8 @@ snapshots:
       zod: 4.6.7
 
   zod@3.25.76: {}
+
+  zod@4.4.3: {}
 
   zod@4.6.6: {}
 

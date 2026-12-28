@@ -47,6 +47,9 @@ importers:
       dsh-guizang-design:
         specifier: github:op7418/dsh-guizang-design
         version: https://codeload.github.com/op7418/dsh-guizang-design/tar.gz/e275f1e4d4a81bd4875c251d33c643c242a8a8fd(bare-buffer@3.7.3)
+      dsh-mnemon:
+        specifier: github:omdsh-dev/dsh-mnemon
+        version: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
       dsh-purge-safe:
         specifier: github:CallMeGuLab/dsh-purge-safe
         version: https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/29bf73a962891cc2c543077572ebd70078897d69
@@ -1089,6 +1092,27 @@ packages:
     peerDependencies:
       react: ^18.2.0 || ^19.0.0
 
+  dsh-mneko@1.1.2:
+    resolution: {integrity: sha512-8yDO/dF/e/PDRYU6FigP01lDaN5WFYrTpAinAexpK2/qNX2bvZwA21r41uuuJ9g8wHoZm5bfpmubJ1fO2k4QIQ==}
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      react: ^18.2.0 || ^19.0.0
+      react-dom: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+      react-dom:
+        optional: true
+
+  dsh-mnemon-provider-byterover@0.5.15:
+    resolution: {integrity: sha512-l27QwM975Nbc03ACpOGXEVWz6xQXYNLhzdTOP46GIxGYVW/3ns72JOTXXD7RIbpxCpPx2VNTk12K3mZYifNjPg==}
+    version: 0.5.15
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
   dsh-mnemon-provider-byterover@0.5.8:
     resolution: {integrity: sha512-RN/cbUG/IgKPyRmQD/2x6l1jmpLF3ujwrfdlRKG8ghYnREfw4O//JChTdtJOREdIz8y5xBoRTOQ8XAoFv5qMng==}
     engines: {node: '>=20'}
@@ -1096,11 +1120,27 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
+  dsh-mnemon-provider-hindsight@0.5.11:
+    resolution: {integrity: sha512-NzCtMf74iImjzU4p3euXa0Y/08SqtXVhtuDg/ltzrdb6PVCuCKQ/I/R5qRF9WnUBpOy1pgNEpETIh/xXJkF21g==}
+    version: 0.5.11
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
   dsh-mnemon-provider-hindsight@0.5.7:
     resolution: {integrity: sha512-sOEThpl56k6DuqSvOrma9ZFMAFmfll/XuUOLZkJ/4nB4M5z/fYvKMTMAmJ2PXUhWPO3KEnOj5m+V5axmrZefbg==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-holographic@0.5.12:
+    resolution: {integrity: sha512-nrZmvOVg2/xCMuarZCdR9DL00r3mysioOGdZh6XiqR/CuzuYhVNd/DN/xQLmSe+3c3uA3QiSG2Uc7UMngY0IZA==}
+    version: 0.5.12
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
   dsh-mnemon-provider-holographic@0.5.8:
@@ -1117,11 +1157,27 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
+  dsh-mnemon-provider-honcho@0.5.8:
+    resolution: {integrity: sha512-r/0lkPkBdoeNQhY8HBqZFDksmVwAvsPNl7AzEbZvWEg5/bTCdC1KehaPzaYOUGpPTx+axowLS2scUpUVEjXXAg==}
+    version: 0.5.8
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
   dsh-mnemon-provider-mem0@0.5.5:
     resolution: {integrity: sha512-rxCSNx/TTMeaj7BjneMYtQOUjzNFiYB/7rFPZitBzQGdJmzVrm1KVDPZplXvHZaZ2XdQ86yfT1R+Le7NLjvrsQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-mem0@0.5.8:
+    resolution: {integrity: sha512-IusT76FWpzvQUhThJASDBABquz/a2hHpI46uRDHyCRH4CL8RLTtAAo/FxvGXurLyYaIZ8EOjfkN9L61s35oTBA==}
+    version: 0.5.8
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
   dsh-mnemon-provider-mnemon-native@0.5.11:
@@ -1131,11 +1187,35 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
+  dsh-mnemon-provider-mnemon-native@0.5.13:
+    resolution: {integrity: sha512-0VZgq4DHR5uM0u3dokGQnF0K7MkIvd8XJMYqK+Klco8gEN4+EbVL3gCVm3X7BDSTRNQijZ47a+pKn06LrD0lqg==}
+    version: 0.5.13
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
   dsh-mnemon-provider-openviking@0.5.11:
     resolution: {integrity: sha512-Ccdrrf1Rfcpb6Joev+3eB9geph+v9lYmflbbn3PJB1SffEf/iIcRUSavQ1AHe0oAj/i1KEh2/tFhbzMHP74hMw==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-openviking@0.5.14:
+    resolution: {integrity: sha512-pv07cWWOrOHZBc7/GIY9+2ZvuKYhdHMjv4rDaCLkDTteRT52QVlL2OkbzapnQfJG7e5JAsS41aJdAQS86PGECQ==}
+    version: 0.5.14
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-retaindb@0.5.10:
+    resolution: {integrity: sha512-rv8/zUJ5AyxW3/K1TqUM1YFCKoIF7yBitVc9M+n0rkvQm61TSo/mYsavElGSfAUvmRuYV1sO/J+8cDlbuekPOg==}
+    version: 0.5.10
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
       dsh-mnemon-source-memory-spaces: ^0.5.1
 
   dsh-mnemon-provider-retaindb@0.5.7:
@@ -1151,6 +1231,26 @@ packages:
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-provider-supermemory@0.5.9:
+    resolution: {integrity: sha512-EP8xzC6XmAvAgYVTTej+WYPSZmou+Wa5Fqyr5WGa/8aVXOokELHU405q6HtRnlpfRxJZeA3WIwtO7rG/vzIaiw==}
+    version: 0.5.9
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon-source-memory-spaces: ^0.5.1
+
+  dsh-mnemon-source-documents@0.6.14:
+    resolution: {integrity: sha512-hmgc9mylZTjuKxxzVCKIpZp9YWOPAWd4VAXauwbFpDcI/xt5VY/r6dh2bLAghyfu16BbD1Prmw/7q7r+oUryXw==}
+    version: 0.6.14
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.40 || ^1.0.0
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
 
   dsh-mnemon-source-documents@0.6.3:
     resolution: {integrity: sha512-L4xPXPGxO8wWb91tYTDzNbigFhDBFMRjRH/2uTmfu2cS2HW6B4GTseLqkJGypt3NwCv+ZXkDeR3OqwCQcTylOA==}
@@ -1174,6 +1274,30 @@ packages:
       react:
         optional: true
 
+  dsh-mnemon-source-memory-spaces@0.5.46:
+    resolution: {integrity: sha512-PdlTYAeNvOIeBQ31xnY6k6HdBb+u0WHFmN3ERnJojY04D2U7n3fLmHcQu9qR+gBnAFJaCuQcGhrsAT2RzimZtQ==}
+    version: 0.5.46
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.19 || ^1.0.0
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-source-mneko@0.1.2:
+    resolution: {integrity: sha512-KoJJGMKX0eQ5W0/xuEXCFHxRw6m3qBzaIqeaBgnBY1vaR0MufqH5uopbwqZrsCTQI6wj0hJGWJaL4t2po2hPzw==}
+    version: 0.1.2
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.70 || ^1.0.0
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
   dsh-mnemon-source-runtime@0.5.23:
     resolution: {integrity: sha512-SkRwdYEMO8Ye40HU5Q5NjexwR6aQ60E71DfAYzw+fCsQ1xJ8g4mHRhXb+jE/9KkTvDpS2S+ihKt1arlUQPPOmA==}
     engines: {node: '>=20'}
@@ -1181,6 +1305,18 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.43
       react: ^18.2.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-source-runtime@0.5.32:
+    resolution: {integrity: sha512-kWJMAmRpUbPinQ2pz9JapKx1lFjxJsepe2KdXYh+PZkXYFSb4qpI9EJP0JdT/om/jte6okZB/3jWjCd0Ph7s6A==}
+    version: 0.5.32
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43 || ^1.0.0
+      react: ^18.2.0 || ^19.0.0
     peerDependenciesMeta:
       react:
         optional: true
@@ -1196,6 +1332,26 @@ packages:
       react:
         optional: true
 
+  dsh-mnemon-source-skills@0.6.5:
+    resolution: {integrity: sha512-UV2kvMijX/UmwjdFNEM8fugMrV4xJYcTSQJyFnBVmdd6086ZwhYXjaq6+j5PkN2D5ANYzLcI3CX/PWwYtSgRjg==}
+    version: 0.6.5
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.37 || ^1.0.0
+      react: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+
+  dsh-mnemon-strategy-auto-capture@0.5.11:
+    resolution: {integrity: sha512-Ad+qPVLInXA2+xkawNCDoBAyjYa6+6xver8Lpjdb/4/b649DvPm7hep08iO49srnM/rbvgmSvsUg+Pq4JWxrCQ==}
+    version: 0.5.11
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17 || ^1.0.0
+
   dsh-mnemon-strategy-auto-capture@0.5.6:
     resolution: {integrity: sha512-1bcWCvNPAfQh7ROnrx3/Z6l4Gi7qD7bngOJ/PwkIo4sEPk5pGSMEWlMdsETYijVMY+/XUN9H1jZAN+NXu2vDiw==}
     engines: {node: '>=20'}
@@ -1210,6 +1366,14 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.43
 
+  dsh-mnemon-strategy-default-three-tier@0.5.22:
+    resolution: {integrity: sha512-PcFvUTUx+JZ/r49YsHsz+s9vNbFqtaX51cHstG4hFtcKJmQgPHZJpvArWfJA/0J0jbiv/as047ngyr3hBb7DXw==}
+    version: 0.5.22
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43 || ^1.0.0
+
   dsh-mnemon-strategy-general@0.5.3:
     resolution: {integrity: sha512-xW1rfxfJGd5qQH1HdWjyXkIfYIqB1r/9JjCyrwPn2hVkwNgS/30QbupAASyhokDOYyfSU4LF5jyjuQ+X+5FEiQ==}
     engines: {node: '>=20'}
@@ -1217,12 +1381,36 @@ packages:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.43
 
+  dsh-mnemon-strategy-general@0.5.9:
+    resolution: {integrity: sha512-Wc5dz22oDvwjzPHmQ0gSHnk0roIybA380T+amJ8C+k/LF72wQxDAFS8wxhZeozTcUVVKyGAymLYPP66StXPosA==}
+    version: 0.5.9
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.43 || ^1.0.0
+
+  dsh-mnemon-strategy-light-context@0.5.11:
+    resolution: {integrity: sha512-H/+btmbKMAyh8cMeTQMa8TpWhhU6AyDS6dp6XsMN5ONGd4ghcOOfBABzBIdCnu82/jnumTFlM28A6kb/zI0ReA==}
+    version: 0.5.11
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17 || ^1.0.0
+
   dsh-mnemon-strategy-light-context@0.5.7:
     resolution: {integrity: sha512-B8A6LTa/bFX1qfJ2d65Aep1D0fZJByVselj1RY4X2ETrIqs/Ods80hn6iEsZzuHy+/My+wxuBBLkaKyKJJsa6A==}
     engines: {node: '>=20'}
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
       dsh-mnemon: ^0.5.17
+
+  dsh-mnemon-strategy-scoped@0.5.11:
+    resolution: {integrity: sha512-gjpW22JYeAuSmxwUMJFcduAP/0/XaeFox5XzZiWdUbpprudgZ2C/i8ni+R089GG8OjVn1pCZdrCmQJd5R+1Pxw==}
+    version: 0.5.11
+    engines: {node: '>=20'}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1 || >=4.2.0-alpha.1 <5.0.0-0
+      dsh-mnemon: ^0.5.17 || ^1.0.0
 
   dsh-mnemon-strategy-scoped@0.5.6:
     resolution: {integrity: sha512-XpoinvPiiynS4GByWDcbKCl3iQF/i1wM74rbdeIVGhyUpbi63NJUq8AzvGbOWVjiryDii2McmgJL0JflkD1xcA==}
@@ -1243,6 +1431,23 @@ packages:
       react-dom: ^18.2.0
     peerDependenciesMeta:
       '@deepseek-ai/dsh-app-boot':
+        optional: true
+
+  dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87:
+    resolution: {gitHosted: true, integrity: sha512-C1gMiBsHzUD8qxEsfLxRGS8CFgvCMyGMF/O7vbRl0UdXfzXux4Y35ksuXm9Iundc4MQWMu3JLvxyuG2/FLY5xg==, tarball: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87}
+    version: 1.0.8
+    engines: {dsh: '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0 || 0.4.0-alpha.1 || 0.4.0-rc.1', node: '>=20'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.4 || >=4.2.0-alpha.1 <5.0.0-0
+      '@deepseek-ai/dsh-app-boot': '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0'
+      '@deepseek-ai/dsh-typert-protocol': '>=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.3.0-0'
+      react: ^18.2.0 || ^19.0.0
+      react-dom: ^18.2.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-app-boot':
+        optional: true
+      '@deepseek-ai/dsh-typert-protocol':
         optional: true
 
   dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/29bf73a962891cc2c543077572ebd70078897d69:
@@ -2888,13 +3093,27 @@ snapshots:
       - supports-color
       - utf-8-validate
 
+  dsh-mneko@1.1.2: {}
+
+  dsh-mnemon-provider-byterover@0.5.15(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
   dsh-mnemon-provider-byterover@0.5.8(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
 
+  dsh-mnemon-provider-hindsight@0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
   dsh-mnemon-provider-hindsight@0.5.7(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
+
+  dsh-mnemon-provider-holographic@0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
 
   dsh-mnemon-provider-holographic@0.5.8(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
@@ -2904,17 +3123,37 @@ snapshots:
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
 
+  dsh-mnemon-provider-honcho@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
   dsh-mnemon-provider-mem0@0.5.5(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
+
+  dsh-mnemon-provider-mem0@0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
 
   dsh-mnemon-provider-mnemon-native@0.5.11(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
 
+  dsh-mnemon-provider-mnemon-native@0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
   dsh-mnemon-provider-openviking@0.5.11(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
+
+  dsh-mnemon-provider-openviking@0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
+  dsh-mnemon-provider-retaindb@0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
 
   dsh-mnemon-provider-retaindb@0.5.7(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
@@ -2923,6 +3162,15 @@ snapshots:
   dsh-mnemon-provider-supermemory@0.5.6(dsh-mnemon-source-memory-spaces@0.5.31(dsh-mnemon@0.5.50)):
     dependencies:
       dsh-mnemon-source-memory-spaces: 0.5.31(dsh-mnemon@0.5.50)
+
+  dsh-mnemon-provider-supermemory@0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)):
+    dependencies:
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+
+  dsh-mnemon-source-documents@0.6.14(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
 
   dsh-mnemon-source-documents@0.6.3(dsh-mnemon@0.5.50):
     dependencies:
@@ -2934,15 +3182,38 @@ snapshots:
       '@deepseek-ai/schemastery': 3.19.0
       dsh-mnemon: 0.5.50
 
+  dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
+  dsh-mnemon-source-mneko@0.1.2(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
   dsh-mnemon-source-runtime@0.5.23(dsh-mnemon@0.5.50):
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       dsh-mnemon: 0.5.50
 
+  dsh-mnemon-source-runtime@0.5.32(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
   dsh-mnemon-source-skills@0.5.16(dsh-mnemon@0.5.50):
     dependencies:
       dsh-mnemon: 0.5.50
       yaml: 2.9.1
+
+  dsh-mnemon-source-skills@0.6.5(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+      yaml: 2.9.1
+
+  dsh-mnemon-strategy-auto-capture@0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
 
   dsh-mnemon-strategy-auto-capture@0.5.6(dsh-mnemon@0.5.50):
     dependencies:
@@ -2952,13 +3223,29 @@ snapshots:
     dependencies:
       dsh-mnemon: 0.5.50
 
+  dsh-mnemon-strategy-default-three-tier@0.5.22(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
   dsh-mnemon-strategy-general@0.5.3(dsh-mnemon@0.5.50):
     dependencies:
       dsh-mnemon: 0.5.50
 
+  dsh-mnemon-strategy-general@0.5.9(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
+  dsh-mnemon-strategy-light-context@0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
+
   dsh-mnemon-strategy-light-context@0.5.7(dsh-mnemon@0.5.50):
     dependencies:
       dsh-mnemon: 0.5.50
+
+  dsh-mnemon-strategy-scoped@0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87):
+    dependencies:
+      dsh-mnemon: https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87
 
   dsh-mnemon-strategy-scoped@0.5.6(dsh-mnemon@0.5.50):
     dependencies:
@@ -2989,6 +3276,34 @@ snapshots:
       fflate: 0.8.3
       yaml: 2.9.1
       zod: 4.4.3
+
+  dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87:
+    dependencies:
+      '@deepseek-ai/cosmokit': 1.9.0
+      '@deepseek-ai/schemastery': 3.19.0
+      dsh-mneko: 1.1.2
+      dsh-mnemon-provider-byterover: 0.5.15(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-hindsight: 0.5.11(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-holographic: 0.5.12(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-honcho: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-mem0: 0.5.8(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-mnemon-native: 0.5.13(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-openviking: 0.5.14(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-retaindb: 0.5.10(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-provider-supermemory: 0.5.9(dsh-mnemon-source-memory-spaces@0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87))
+      dsh-mnemon-source-documents: 0.6.14(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-source-memory-spaces: 0.5.46(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-source-mneko: 0.1.2(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-source-runtime: 0.5.32(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-source-skills: 0.6.5(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-strategy-auto-capture: 0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-strategy-default-three-tier: 0.5.22(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-strategy-general: 0.5.9(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-strategy-light-context: 0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      dsh-mnemon-strategy-scoped: 0.5.11(dsh-mnemon@https://codeload.github.com/omdsh-dev/dsh-mnemon/tar.gz/0b33ffbe11cf2e9ee50de67717056f4b892f6d87)
+      fflate: 0.8.3
+      yaml: 2.9.1
+      zod: 4.6.6
 
   dsh-purge-safe@https://codeload.github.com/CallMeGuLab/dsh-purge-safe/tar.gz/29bf73a962891cc2c543077572ebd70078897d69: {}
 

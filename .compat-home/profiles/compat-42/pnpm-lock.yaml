@@ -26,6 +26,9 @@ importers:
       '@mnemon-dev/dsh-mnemon':
         specifier: github:mnemon-dev/mnemon
         version: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/0ecea4c64f669126fe4512b7c7abfa3b8241c122(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@model-go/dsh-modelgo-provider':
+        specifier: github:modelgo/dsh-modelgo-provider
+        version: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/a1cbd4734e46dd443f9c492d26e29f5590493a94(@deepseek-ai/schemastery@3.18.5)(@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@smithy/signature-v4@5.7.5)(undici@7.30.2)(ws@8.22.1)(zod@4.6.7))
       '@shengsheng/dsh-taskboard':
         specifier: github:shengsheng90/DSH-taskboard
         version: https://codeload.github.com/shengsheng90/DSH-taskboard/tar.gz/69a3db3b46ee04a960968af64a26f0ac901c82a5
@@ -303,6 +306,28 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-G+hOD2dQ60YONBmUWxN7QvI+j3twQ0k+tmhPtMApdmqsqdt9NDMmU6amv9kwKB17EXPTLILBYHj5LNTTdrXlWQ==, tarball: https://codeload.github.com/mnemon-dev/mnemon/tar.gz/0ecea4c64f669126fe4512b7c7abfa3b8241c122}
     version: 0.1.0
     engines: {node: '>=20'}
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/a1cbd4734e46dd443f9c492d26e29f5590493a94':
+    resolution: {gitHosted: true, integrity: sha512-JTqyGFunTOJCbxrIE9a8xZ9WA6gjSemRbcqbi7KHa+wqIU2CBvNEQcyrgGLO9c+hvi8eFhYIXT7LUJKyj0Kx5Q==, tarball: https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/a1cbd4734e46dd443f9c492d26e29f5590493a94}
+    version: 0.14.2
+    engines: {dsh: '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0', node: '>=22.19.0'}
+    peerDependencies:
+      '@deepseek-ai/dsh-credentials': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0'
+      '@deepseek-ai/schemastery': ^3.18.1 || ~3.20.2-alpha.3
+      '@earendil-works/pi-ai': '>=1.0.0 <2.0.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-credentials':
+        optional: true
+      '@deepseek-ai/dsh-llm':
+        optional: true
+      '@deepseek-ai/dsh-llm-pi-ai':
+        optional: true
+      '@deepseek-ai/schemastery':
+        optional: true
+      '@earendil-works/pi-ai':
+        optional: true
 
   '@modelcontextprotocol/core@2.4.0':
     resolution: {integrity: sha512-z8QBKqdfXLPzkLQuG4xp8hrVEMm1PZ1IgxMN2sMbJiFiAKOWXnAzogXn2W4aqIBlP1ea6U5yiqVquvUNM1Cj6Q==}
@@ -2434,6 +2459,11 @@ snapshots:
       - '@deepseek-ai/dsh-typert-protocol'
       - react
       - react-dom
+
+  '@model-go/dsh-modelgo-provider@https://codeload.github.com/modelgo/dsh-modelgo-provider/tar.gz/a1cbd4734e46dd443f9c492d26e29f5590493a94(@deepseek-ai/schemastery@3.18.5)(@earendil-works/pi-ai@1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@smithy/signature-v4@5.7.5)(undici@7.30.2)(ws@8.22.1)(zod@4.6.7))':
+    optionalDependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      '@earendil-works/pi-ai': 1.3.0(@aws-sdk/credential-provider-node@3.972.97)(@modelcontextprotocol/sdk@1.32.2(zod@4.6.7))(@smithy/signature-v4@5.7.5)(undici@7.30.2)(ws@8.22.1)(zod@4.6.7)
 
   '@modelcontextprotocol/core@2.4.0':
     dependencies:
