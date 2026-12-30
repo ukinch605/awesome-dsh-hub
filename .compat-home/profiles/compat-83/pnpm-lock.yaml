@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@anysearch/anysearch-dsh':
+        specifier: github:anysearch-team/anysearch-dsh
+        version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/4500c544bb1e0d87a8122fbc2774629c186d41b2
       '@dhicoc/dsh-reverse-skill':
         specifier: github:dhicoc/dsh-reverse-skill
         version: https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/a4da9b7ec4b01d2516596213b14769945f071b7f
@@ -121,6 +124,19 @@ packages:
     peerDependenciesMeta:
       zod:
         optional: true
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/4500c544bb1e0d87a8122fbc2774629c186d41b2':
+    resolution: {gitHosted: true, integrity: sha512-bVhE4tTM28kuuVOsxmZOY1weAgWA3p/scyACL5pk/Rf55nvyK8D3igsrfFbRM4FgzJX4rG3aFnLpADqTLdyiKQ==, tarball: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/4500c544bb1e0d87a8122fbc2774629c186d41b2}
+    version: 0.2.0
+    engines: {node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '*'
+      '@deepseek-ai/dsh-credentials': '*'
+      '@deepseek-ai/dsh-system-prompt': '*'
+      '@deepseek-ai/dsh-tool-web': '*'
+      '@deepseek-ai/dsh-tools': '*'
+      '@deepseek-ai/dsh-typert-protocol': '*'
+      '@deepseek-ai/dsh-web': '*'
 
   '@aws-crypto/sha256-browser@5.2.0':
     resolution: {integrity: sha512-AXfN/lGotSQwu6HNcEsIASo7kWXZ5HYWvfOmSNKDsEqC4OashTp8alTmaz+F7TC2L083SFv5RdB+qU3Vs1kZqw==}
@@ -2823,6 +2839,10 @@ snapshots:
       json-schema-to-ts: 3.1.1
     optionalDependencies:
       zod: 4.6.7
+
+  '@anysearch/anysearch-dsh@https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/4500c544bb1e0d87a8122fbc2774629c186d41b2':
+    dependencies:
+      '@deepseek-ai/schemastery': 3.19.0
 
   '@aws-crypto/sha256-browser@5.2.0':
     dependencies:

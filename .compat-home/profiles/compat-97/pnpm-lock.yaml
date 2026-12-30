@@ -83,6 +83,9 @@ importers:
       dsh-harmony-next:
         specifier: github:linhay/harmony-next.skills
         version: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6
+      dsh-live-compact:
+        specifier: github:Tranquillitatis-Lab/dsh-live-compact
+        version: https://codeload.github.com/Tranquillitatis-Lab/dsh-live-compact/tar.gz/6692f07a3b349c0961c782c5d601b892aa0269fd(@deepseek-ai/schemastery@3.18.5)(react@18.3.1)
       dsh-mobile-plugin:
         specifier: github:WNLUO/dsh-mobile-plugin
         version: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f
@@ -949,6 +952,18 @@ packages:
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6:
     resolution: {gitHosted: true, integrity: sha512-Er5A6PEvCOgEQQUzqo+SvAzb60eIK2YXAQSga0igIB2FnCPd0S9irnwENZcMGJCLzq0e6PTMoega1r4R/nWYhg==, tarball: https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6}
     version: 1.3.37
+
+  dsh-live-compact@https://codeload.github.com/Tranquillitatis-Lab/dsh-live-compact/tar.gz/6692f07a3b349c0961c782c5d601b892aa0269fd:
+    resolution: {gitHosted: true, integrity: sha512-AH284/kxt8W3K77BLWOyX4L5bmzXyYgg7gwnPE4yiVR3/22BQJBSxiQo/bRYKkTpnd+Iowa8lLVX+DA7htk/Lw==, tarball: https://codeload.github.com/Tranquillitatis-Lab/dsh-live-compact/tar.gz/6692f07a3b349c0961c782c5d601b892aa0269fd}
+    version: 1.4.1
+    engines: {dsh: '>=0.2.0-rc.2 <0.3.0-0 || 0.2.2-rc.1 || >=0.3.0-rc.2 <=0.3.0 || >=0.4.0-alpha.1 <0.5.0-0 || >=0.4.1-alpha.1 <0.5.0-0', node: ^22.19 || >=24}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/dsh-compaction': '>=0.2.0-rc.2 <0.3.0-0 || 0.2.2-rc.1 || >=0.3.0-rc.2 <=0.3.0 || >=0.4.0-alpha.1 <0.5.0-0 || >=0.4.1-alpha.1 <0.5.0-0'
+      '@deepseek-ai/dsh-compaction-basic': '>=0.2.0-rc.2 <0.3.0-0 || 0.2.2-rc.1 || >=0.3.0-rc.2 <=0.3.0 || >=0.4.0-alpha.1 <0.5.0-0 || >=0.4.1-alpha.1 <0.5.0-0'
+      '@deepseek-ai/dsh-llm': '>=0.2.0-rc.2 <0.3.0-0 || 0.2.2-rc.1 || >=0.3.0-rc.2 <=0.3.0 || >=0.4.0-alpha.1 <0.5.0-0 || >=0.4.1-alpha.1 <0.5.0-0'
+      '@deepseek-ai/schemastery': '>=3.18.0 <4.0.0-0 || 3.20.2-alpha.3 || >=3.21.1-alpha.1 <4.0.0-0'
+      react: '>=18'
 
   dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f:
     resolution: {gitHosted: true, integrity: sha512-uXdBXc+dlN4xwa3T2zsZZ21a7Z0SEsRLu3xl3xRt76z8Z8XHGDv0f2VeW3we99saAYHwS02Q0UXXaEZun4ZWKw==, tarball: https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f}
@@ -2501,6 +2516,11 @@ snapshots:
   dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/ab3a80ed5b7608887323f6cb19c976052d5c2e78: {}
 
   dsh-harmony-next@https://codeload.github.com/linhay/harmony-next.skills/tar.gz/da7a2f01e004fc9be74b1b787f44eb81f83d12c6: {}
+
+  dsh-live-compact@https://codeload.github.com/Tranquillitatis-Lab/dsh-live-compact/tar.gz/6692f07a3b349c0961c782c5d601b892aa0269fd(@deepseek-ai/schemastery@3.18.5)(react@18.3.1):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.18.5
+      react: 18.3.1
 
   dsh-mobile-plugin@https://codeload.github.com/WNLUO/dsh-mobile-plugin/tar.gz/ca13b96fdd4b6e8c42d083960149a179bf32372f:
     dependencies:
