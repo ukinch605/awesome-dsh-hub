@@ -17,6 +17,9 @@ importers:
       '@dsh-external/dsh-redteam-model':
         specifier: github:SeaOf0/dsh-redteam-model
         version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
+      '@michengai/dsh-skills-manager':
+        specifier: github:MichengAI/dsh-skills-manager
+        version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/0910bc991849beff1b2a76d0bb29aa34f79b547d(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@nagi-ovo/dsh-visualize':
         specifier: github:Nagi-ovo/dsh-visualize
         version: https://codeload.github.com/Nagi-ovo/dsh-visualize/tar.gz/6a713a74795fc3043eaad86acf49ac23211ac238
@@ -568,6 +571,23 @@ packages:
 
   '@mermaid-js/parser@1.2.1':
     resolution: {integrity: sha512-n12NohV3mrUyUL2o93IgG/ifeW9FTyeJn3zDxkhwa8MJ9Fxg3HQMlA3RiGmD/3UnJvheztkjjQAjA2T4LmUcpw==}
+
+  '@michengai/dsh-skills-manager@https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/0910bc991849beff1b2a76d0bb29aa34f79b547d':
+    resolution: {gitHosted: true, integrity: sha512-T+MZ7dKbFledfn7/1XMeaPjW1Y2hH6yeDiyV9w/ioM7KFjiHzBc1lt5T6lbaqN0lt2SPYVZD/uYC0/zP+jCLYQ==, tarball: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/0910bc991849beff1b2a76d0bb29aa34f79b547d}
+    version: 1.5.30
+    engines: {dsh: '>=0.2.2-rc.1 <0.5.0-0', node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.1 <5.0.0'
+      '@deepseek-ai/dsh-client-locale': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-client-ui-primitives': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-client-ui-slots': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-host-webserver': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-session': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-skill': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-tools': '>=0.2.2-rc.1 <0.5.0-0'
+      '@deepseek-ai/dsh-web-app': '>=0.2.2-rc.1 <0.5.0-0'
+      react: ^18.2.0 || ^19.0.0
+      react-dom: ^18.2.0 || ^19.0.0
 
   '@mistralai/mistralai@2.2.6':
     resolution: {integrity: sha512-W8pX7zHxjJvMIpw8JMxeJEleapXX0Q9NPszdNzqkM3MIEoIGPObdodujj+WHteXEvGfaP/AMwlNyRfEzSY6dQQ==}
@@ -3459,6 +3479,12 @@ snapshots:
   '@mermaid-js/parser@1.2.1':
     dependencies:
       '@chevrotain/types': 11.1.2
+
+  '@michengai/dsh-skills-manager@https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/0910bc991849beff1b2a76d0bb29aa34f79b547d(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+    dependencies:
+      fflate: 0.8.3
+      react: 19.2.8
+      react-dom: 19.2.8(react@19.2.8)
 
   '@mistralai/mistralai@2.2.6(@opentelemetry/api@1.9.0)':
     dependencies:

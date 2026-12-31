@@ -56,6 +56,9 @@ importers:
       dsh-chat-import:
         specifier: github:Nwflower/dsh-chat-import
         version: https://codeload.github.com/Nwflower/dsh-chat-import/tar.gz/ba599183390164484d5f5894585ddb8f6abb2228
+      dsh-codex-subscription:
+        specifier: github:WSL043/dsh-codex-subscription
+        version: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/395f567c25b3cc631e9d406b9b9e0fe02c1a9db7(@earendil-works/pi-ai@0.82.1(@modelcontextprotocol/sdk@1.32.1(zod@4.6.7))(ws@8.22.0)(zod@4.6.7))
       dsh-composer-polish:
         specifier: github:tianji-qingtian/dsh-composer-polish
         version: https://codeload.github.com/tianji-qingtian/dsh-composer-polish/tar.gz/efb2b3b224a2b6bb8aea294f16cb5caa4f9d2b91
@@ -1543,6 +1546,39 @@ packages:
       '@deepseek-ai/schemastery': '>=3.0.0'
       react: '>=18.0.0'
 
+  dsh-codex-subscription@https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/395f567c25b3cc631e9d406b9b9e0fe02c1a9db7:
+    resolution: {gitHosted: true, integrity: sha512-D2QoC+0/wOp5eLVFmJNF/HJ+fRi1C7vtFBdaXsQsJenNYLS3vFpNjNtH3AeHjmp3G01djtv6H7UrtrFAdYC7qQ==, tarball: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/395f567c25b3cc631e9d406b9b9e0fe02c1a9db7}
+    version: 3.7.2
+    engines: {dsh: '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0', node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4.0.4 || >=4.2.0-alpha.1 <4.2.1-0 || >=4.2.2-alpha.1 <4.2.3-0 || >=4.3.1-alpha.1 <4.3.2-0'
+      '@deepseek-ai/dsh-api-remotes': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-connection': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-locale': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-ui-conversation': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-ui-model-selection': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-ui-settings': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-ui-slots': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-client-ui-tool': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-credentials': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-llm': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-llm-pi-ai': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-settings': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-subagent-codex': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-tools': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/dsh-web': '>=0.1.7-rc.2 || >=0.3.0-alpha.1 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0 || >=0.4.1-alpha.1 <0.4.2-0'
+      '@deepseek-ai/schemastery': '>=3.18.1 || >=3.20.0-alpha.1 <3.20.1-0 || >=3.20.2-alpha.1 <3.20.3-0 || >=3.21.1-alpha.1 <3.21.2-0'
+      '@earendil-works/pi-ai': '>=0.82.1'
+      react: '>=18.2.0'
+      react-dom: '>=18.2.0'
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-subagent-codex':
+        optional: true
+      react:
+        optional: true
+      react-dom:
+        optional: true
+
   dsh-composer-polish@https://codeload.github.com/tianji-qingtian/dsh-composer-polish/tar.gz/efb2b3b224a2b6bb8aea294f16cb5caa4f9d2b91:
     resolution: {gitHosted: true, integrity: sha512-5X5xsCHIsZaIOOaqGGktqi3wOljEP9l8b6FuQUV2XNHtyNb/YCm/qhpsgUmv5DGaoAczlFKmy0W7MVELdKkM6Q==, tarball: https://codeload.github.com/tianji-qingtian/dsh-composer-polish/tar.gz/efb2b3b224a2b6bb8aea294f16cb5caa4f9d2b91}
     version: 0.1.6
@@ -2621,6 +2657,10 @@ packages:
     resolution: {integrity: sha512-LIY910g9TI13YS95lrMFrs8Rm/u/irgHeTWoKCoteeJ04CUJ92eEfj0rVn+7VKMPBpUPiUoBKfhNyLI23EE/KA==}
     engines: {node: '>=18.17'}
 
+  undici@7.30.2:
+    resolution: {integrity: sha512-mLyPQnHwUxaM/rideoK/+KL8DaAJLRl4aBCfmX444aCSLnIaomqPLtNRe2jdCYcsk5wZzXrDIQC8ZeYNRAYyIA==}
+    engines: {node: '>=20.18.1'}
+
   undici@8.12.4:
     resolution: {integrity: sha512-8Mx+uNKKER2bA4AdtedkqRbwUCIJFr2nJckXRe5yrDqzePqwLP7VNcctN8/XdmDSbF7mS+jJKIszlL+vbam1VA==}
     engines: {node: '>=22.19.0'}
@@ -2697,6 +2737,18 @@ packages:
 
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
+
+  ws@8.21.3:
+    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
 
   ws@8.22.0:
     resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
@@ -4392,6 +4444,17 @@ snapshots:
       '@deepseek-ai/schemastery': 3.18.4
       fzstd: 0.1.1
 
+  dsh-codex-subscription@https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/395f567c25b3cc631e9d406b9b9e0fe02c1a9db7(@earendil-works/pi-ai@0.82.1(@modelcontextprotocol/sdk@1.32.1(zod@4.6.7))(ws@8.22.0)(zod@4.6.7)):
+    dependencies:
+      '@earendil-works/pi-ai': 0.82.1(@modelcontextprotocol/sdk@1.32.1(zod@4.6.7))(ws@8.22.0)(zod@4.6.7)
+      https-proxy-agent: 7.0.6
+      undici: 7.30.2
+      ws: 8.21.3
+    transitivePeerDependencies:
+      - bufferutil
+      - supports-color
+      - utf-8-validate
+
   dsh-composer-polish@https://codeload.github.com/tianji-qingtian/dsh-composer-polish/tar.gz/efb2b3b224a2b6bb8aea294f16cb5caa4f9d2b91: {}
 
   dsh-craft-anything@https://codeload.github.com/Fanqi89/dsh-craft-anything/tar.gz/8362f0180e545b2c57cc587be1f3638ef71634d0: {}
@@ -5502,6 +5565,8 @@ snapshots:
 
   undici@6.28.0: {}
 
+  undici@7.30.2: {}
+
   undici@8.12.4: {}
 
   undici@8.14.1: {}
@@ -5555,6 +5620,8 @@ snapshots:
       strip-ansi: 6.0.1
 
   wrappy@1.0.2: {}
+
+  ws@8.21.3: {}
 
   ws@8.22.0: {}
 

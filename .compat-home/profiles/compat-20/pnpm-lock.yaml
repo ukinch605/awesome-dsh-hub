@@ -29,6 +29,9 @@ importers:
       dsh-pocket:
         specifier: github:shaobeichen/dsh-pocket
         version: https://codeload.github.com/shaobeichen/dsh-pocket/tar.gz/89537756bb0c4c45f52da43676afcee09b8d783d
+      dsh-uumit-remote:
+        specifier: github:uumit-ai/dsh-uumit-remote
+        version: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/dded23ed5eb7784f2cb5b439a2f3319d85110a90
       dsh-windows-mcp:
         specifier: github:helloHub1212/dsh-windows-mcp
         version: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0
@@ -558,6 +561,11 @@ packages:
     hasBin: true
     peerDependencies:
       '@deepseek-ai/cordis': ^4.0.1
+
+  dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/dded23ed5eb7784f2cb5b439a2f3319d85110a90:
+    resolution: {gitHosted: true, integrity: sha512-AscsKpKM5QNPYI16m+EDmh19ZfPclmPqGZ3TpC2TTx+bIov7Iae0HuKnf/HfBeLJ44FGyvILRlke2F/E8D1Uuw==, tarball: https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/dded23ed5eb7784f2cb5b439a2f3319d85110a90}
+    version: 0.2.9
+    engines: {dsh: '>=0.2.1-rc.2', node: ^22.19.0 || >=24.0.0}
 
   dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0:
     resolution: {gitHosted: true, integrity: sha512-rXXZcHPq0w7hKdIuulJEqQrJi32j3DUwgFTJLMbXRzNIQQgP16AUw3MetLvtt/IZx2xbn9cs0ynC+iGEG+lZrw==, tarball: https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0}
@@ -1289,6 +1297,8 @@ snapshots:
     transitivePeerDependencies:
       - '@deepseek-ai/cordis-plugin-include'
       - '@deepseek-ai/cordis-plugin-loader'
+
+  dsh-uumit-remote@https://codeload.github.com/uumit-ai/dsh-uumit-remote/tar.gz/dded23ed5eb7784f2cb5b439a2f3319d85110a90: {}
 
   dsh-windows-mcp@https://codeload.github.com/helloHub1212/dsh-windows-mcp/tar.gz/4f513f4b924c44b1da185708e8065cbc45c5b5e0: {}
 

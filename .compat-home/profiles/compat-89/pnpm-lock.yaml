@@ -41,6 +41,9 @@ importers:
       dsh-codex-subscription:
         specifier: github:WSL043/dsh-codex-subscription
         version: https://codeload.github.com/WSL043/dsh-codex-subscription/tar.gz/04bc02840e8fc118d3fc905082a976a5cd6a1413(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      dsh-ego-browser:
+        specifier: github:omdsh-dev/dsh-ego-browser
+        version: https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/c6b72aad1409a2b8b0912fc7f7f1b69b0697f212(react@18.3.1)
       dsh-find-plugin:
         specifier: github:awesome-dsh-plugin/dsh-find-plugin
         version: https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/e7a27eb01606e6deccdaacccb8e0cfd992c0bcdc
@@ -90,6 +93,9 @@ packages:
     resolution: {integrity: sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==}
     engines: {node: '>=6.9.0'}
 
+  '@deepseek-ai/cosmokit@1.10.2-alpha.4':
+    resolution: {integrity: sha512-qbIdoe7sFlow4Yue9bxYR8O5w7YDvFe4c4KwVCwzZP6eRMQpPBB6bIYzl2utvuLJ6zzeoX9ua2trx/+bkkc19g==}
+
   '@deepseek-ai/cosmokit@1.8.3':
     resolution: {integrity: sha512-qBo+ronVM6Eu2WNVJXi8JcMiqZ19T9BRIpV+5qJUFPXjGH/Z0QKcQMC/IZJ7L394YTOtJgcovbk9qP0w2GsBXQ==}
 
@@ -126,6 +132,9 @@ packages:
 
   '@deepseek-ai/schemastery@3.18.2':
     resolution: {integrity: sha512-njDtZsznjYxok7KLLlHOPyuv2efdWVbSflAHgztSfbMsg+CVraEoRe2DjOCgClYv3ZCSm7WXoaUkbB/+RY7tWQ==}
+
+  '@deepseek-ai/schemastery@3.20.2-alpha.4':
+    resolution: {integrity: sha512-gVP7mtT/PL0NWSErEzDioQDGn6vEEFqBlXQQ9yOcvnKnfGemJfbemjXqaQq4OWG9Mj0v7JaULi9S0jIYxlQrZg==}
 
   '@dhicoc/dsh-reverse-skill@https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/453f35d82bde07334637c4f7367b07c259a32732':
     resolution: {gitHosted: true, integrity: sha512-zipAcJI7kY6FuOA8hd12MRNW8Ul76p7cuHYvevxX/ThboMurlsSjcsrS/yq+o+qzvNIJM6/nu3bgiiBqYTdL6A==, tarball: https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/453f35d82bde07334637c4f7367b07c259a32732}
@@ -651,6 +660,9 @@ packages:
     resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
     engines: {node: '>= 0.10'}
 
+  cosmokit@1.8.1:
+    resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
+
   cross-spawn@7.0.6:
     resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
     engines: {node: '>= 8'}
@@ -860,6 +872,37 @@ packages:
       react:
         optional: true
       react-dom:
+        optional: true
+
+  dsh-ego-browser@https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/c6b72aad1409a2b8b0912fc7f7f1b69b0697f212:
+    resolution: {gitHosted: true, integrity: sha512-635HSMmowulFL9DjuP4XCrqSum1WQPWgzRW1gCKncloOIY0lEVwACQn7ni3fE3IjnwUc+I563kc2pZ17i+LLaA==, tarball: https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/c6b72aad1409a2b8b0912fc7f7f1b69b0697f212}
+    version: 0.18.0
+    engines: {dsh: '>=0.1.2-rc.1', node: '>=22'}
+    peerDependencies:
+      '@deepseek-ai/dsh-client-locale': '>=0.1.2-rc.1'
+      '@deepseek-ai/dsh-client-store': '>=0.1.2-rc.1'
+      '@deepseek-ai/dsh-client-ui-slots': '>=0.1.2-rc.1'
+      '@deepseek-ai/dsh-settings': '>=0.1.2-rc.1'
+      '@deepseek-ai/dsh-tools': '>=0.1.2-rc.1'
+      '@deepseek-ai/dsh-typert-protocol': '>=0.2.2-rc.1'
+      react: ^18.2.0
+      schemastery: ^3.18.0
+    peerDependenciesMeta:
+      '@deepseek-ai/dsh-client-locale':
+        optional: true
+      '@deepseek-ai/dsh-client-store':
+        optional: true
+      '@deepseek-ai/dsh-client-ui-slots':
+        optional: true
+      '@deepseek-ai/dsh-settings':
+        optional: true
+      '@deepseek-ai/dsh-tools':
+        optional: true
+      '@deepseek-ai/dsh-typert-protocol':
+        optional: true
+      react:
+        optional: true
+      schemastery:
         optional: true
 
   dsh-find-plugin@https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/e7a27eb01606e6deccdaacccb8e0cfd992c0bcdc:
@@ -1379,6 +1422,9 @@ packages:
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
+  schemastery@3.18.1:
+    resolution: {integrity: sha512-FwlkS3lKinY1/5L4QwobJWhttSZ2jlMb2tFt5KBNPOS7mYu6x91vXMN336HV5C6TLvpTZRmfV2pH3axcLwfkxw==}
+
   seektty@https://codeload.github.com/Hilbert-beinghappy/seektty/tar.gz/8b41904278a207edc546477cdebba24cb2008971:
     resolution: {gitHosted: true, integrity: sha512-5kjXiTfdWnXdXgofKeV7qRGsjB9KyiPiXDenp5nMNo9xan6QvLKXZpBSgO92c9PExEj/I7yYrn616hLyD7Zs6w==, tarball: https://codeload.github.com/Hilbert-beinghappy/seektty/tar.gz/8b41904278a207edc546477cdebba24cb2008971}
     version: 1.2.4
@@ -1693,6 +1739,8 @@ snapshots:
 
   '@babel/runtime@7.29.7': {}
 
+  '@deepseek-ai/cosmokit@1.10.2-alpha.4': {}
+
   '@deepseek-ai/cosmokit@1.8.3': {}
 
   '@deepseek-ai/dsh-home-paths@0.1.0-rc.8': {}
@@ -1708,6 +1756,11 @@ snapshots:
   '@deepseek-ai/schemastery@3.18.2':
     dependencies:
       '@deepseek-ai/cosmokit': 1.8.3
+      '@standard-schema/spec': 1.1.0
+
+  '@deepseek-ai/schemastery@3.20.2-alpha.4':
+    dependencies:
+      '@deepseek-ai/cosmokit': 1.10.2-alpha.4
       '@standard-schema/spec': 1.1.0
 
   '@dhicoc/dsh-reverse-skill@https://codeload.github.com/dhicoc/dsh-reverse-skill/tar.gz/453f35d82bde07334637c4f7367b07c259a32732': {}
@@ -2088,6 +2141,8 @@ snapshots:
       object-assign: 4.1.1
       vary: 1.1.2
 
+  cosmokit@1.8.1: {}
+
   cross-spawn@7.0.6:
     dependencies:
       path-key: 3.1.1
@@ -2182,6 +2237,13 @@ snapshots:
       - bufferutil
       - supports-color
       - utf-8-validate
+
+  dsh-ego-browser@https://codeload.github.com/omdsh-dev/dsh-ego-browser/tar.gz/c6b72aad1409a2b8b0912fc7f7f1b69b0697f212(react@18.3.1):
+    dependencies:
+      '@deepseek-ai/schemastery': 3.20.2-alpha.4
+      schemastery: 3.18.1
+    optionalDependencies:
+      react: 18.3.1
 
   dsh-find-plugin@https://codeload.github.com/awesome-dsh-plugin/dsh-find-plugin/tar.gz/e7a27eb01606e6deccdaacccb8e0cfd992c0bcdc:
     dependencies:
@@ -2733,6 +2795,11 @@ snapshots:
       loose-envify: 1.4.0
 
   scheduler@0.28.0: {}
+
+  schemastery@3.18.1:
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      cosmokit: 1.8.1
 
   seektty@https://codeload.github.com/Hilbert-beinghappy/seektty/tar.gz/8b41904278a207edc546477cdebba24cb2008971(react@18.3.1):
     dependencies:
