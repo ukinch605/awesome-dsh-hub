@@ -16,7 +16,7 @@ importers:
         version: https://codeload.github.com/anysearch-team/anysearch-dsh/tar.gz/d20ab97727b36b4341977e53d7c9b7d2e93d3d03
       '@dsh-external/dsh-redteam-model':
         specifier: github:SeaOf0/dsh-redteam-model
-        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cosmokit@1.10.0)(@deepseek-ai/schemastery@3.20.0)
+        version: https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562
       '@michengai/dsh-skills-manager':
         specifier: github:MichengAI/dsh-skills-manager
         version: https://codeload.github.com/MichengAI/dsh-skills-manager/tar.gz/ad17971746023a3daa5e7ffef4ba8ba263e58833
@@ -71,6 +71,9 @@ importers:
       dsh-fish-memory:
         specifier: github:Yuuyuko-uu/dsh-fish-memory
         version: https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543
+      dsh-grind:
+        specifier: github:SenmuuuuW/dsh-Grind
+        version: https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/aec59db96a2b7fd31fe920a503de4fb5ff4ab10f
       dsh-meme:
         specifier: github:yyh-001/dsh-meme
         version: https://codeload.github.com/yyh-001/dsh-meme/tar.gz/821aa2496808af75771b67fecc8d9875f1a5012e(@types/node@26.6.5)
@@ -876,6 +879,10 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
+  commander@8.3.0:
+    resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
+    engines: {node: '>= 12'}
+
   cordis@4.0.0-rc.15:
     resolution: {integrity: sha512-D7pza5IUWDdwk5lPwCOm+xnd5HfDEDEfY8d58ap/bEG2+/FjeuvSa4+3yrLMPo3sJADGkNrEHvgq0sfsN/dnqg==}
     hasBin: true
@@ -1162,6 +1169,15 @@ packages:
         optional: true
       '@deepseek-ai/dsh-tools':
         optional: true
+
+  dsh-grind@https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/aec59db96a2b7fd31fe920a503de4fb5ff4ab10f:
+    resolution: {gitHosted: true, integrity: sha512-KnNfC2M5AFj323VQtVCDd0CXUz7QSypnICxtFyN21FV3x++GWbY6a8VS1WpYg/Ea2b5l+Ng33qKqc/FIwrpaMg==, tarball: https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/aec59db96a2b7fd31fe920a503de4fb5ff4ab10f}
+    version: 0.5.4
+    engines: {dsh: '>=0.3.0-rc.2', node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+      '@deepseek-ai/dsh-storage-domain': '>=0.3.0-rc.2 <0.5.0'
+      '@deepseek-ai/dsh-tools': '>=0.3.0-rc.2 <0.5.0'
 
   dsh-meme@https://codeload.github.com/yyh-001/dsh-meme/tar.gz/821aa2496808af75771b67fecc8d9875f1a5012e:
     resolution: {gitHosted: true, integrity: sha512-ae6OLgD5QcbtuF983zYiEJyUphpGPR/rSgGmImFTTGfovTCPkxXhMqAy0RPNWcA5va5czYdeWQGEmwJbqeC3fg==, tarball: https://codeload.github.com/yyh-001/dsh-meme/tar.gz/821aa2496808af75771b67fecc8d9875f1a5012e}
@@ -1710,6 +1726,10 @@ packages:
 
   jws@4.0.1:
     resolution: {integrity: sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==}
+
+  katex@0.16.47:
+    resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
+    hasBin: true
 
   lazy-val@1.0.5:
     resolution: {integrity: sha512-0/BnGCCfyUMkBpeDgWihanIAF9JmZhHBgUhEqzvf+adhNGLoP6TaiI5oF8oyb3I45P+PcnrqihSf01M0l0G5+Q==}
@@ -2439,7 +2459,7 @@ snapshots:
       '@deepseek-ai/cosmokit': 1.10.0
       '@standard-schema/spec': 1.1.0
 
-  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562(@deepseek-ai/cosmokit@1.10.0)(@deepseek-ai/schemastery@3.20.0)':
+  '@dsh-external/dsh-redteam-model@https://codeload.github.com/SeaOf0/dsh-redteam-model/tar.gz/ce24bb25e35df8c8514e00e0d98f1a36d2e2a562':
     dependencies:
       '@deepseek-ai/cosmokit': 1.10.0
       '@deepseek-ai/schemastery': 3.20.0
@@ -2964,6 +2984,8 @@ snapshots:
 
   color-name@1.1.4: {}
 
+  commander@8.3.0: {}
+
   cordis@4.0.0-rc.15:
     dependencies:
       '@standard-schema/spec': 1.1.0
@@ -3104,6 +3126,11 @@ snapshots:
       zod: 4.6.7
 
   dsh-fish-memory@https://codeload.github.com/Yuuyuko-uu/dsh-fish-memory/tar.gz/e2a8997976a18ede762a8d15d38a9b0a1c51c543: {}
+
+  dsh-grind@https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/aec59db96a2b7fd31fe920a503de4fb5ff4ab10f:
+    dependencies:
+      katex: 0.16.47
+      zod: 4.6.7
 
   dsh-meme@https://codeload.github.com/yyh-001/dsh-meme/tar.gz/821aa2496808af75771b67fecc8d9875f1a5012e(@types/node@26.6.5):
     optionalDependencies:
@@ -3518,6 +3545,10 @@ snapshots:
     dependencies:
       jwa: 2.0.1
       safe-buffer: 5.2.1
+
+  katex@0.16.47:
+    dependencies:
+      commander: 8.3.0
 
   lazy-val@1.0.5: {}
 

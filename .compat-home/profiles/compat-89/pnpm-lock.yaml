@@ -71,6 +71,9 @@ importers:
       dsh-video-storyboard:
         specifier: github:SAOS-3624/dsh-video-storyboard
         version: https://codeload.github.com/SAOS-3624/dsh-video-storyboard/tar.gz/bfd2eacf294d9b24f865aaa339903193025782a6
+      graph-memory:
+        specifier: github:adoresever/graph-memory
+        version: https://codeload.github.com/adoresever/graph-memory/tar.gz/82cc972102908666c4ed1a6141a0b2498c78c40f
       my-app:
         specifier: github:theBigGavin/marketingdashboard
         version: https://codeload.github.com/theBigGavin/marketingdashboard/tar.gz/2d71054d76bb78b82ddb7818af4bdff49a6179a7
@@ -509,6 +512,9 @@ packages:
 
   '@shikijs/vscode-textmate@10.0.2':
     resolution: {integrity: sha512-83yeghZ2xxin3Nj8z1NMd/NCuca+gsYXswywDy5bHvwlWL8tpTQmzGeUuHd9FC3E/SBEMvzJRwWEOz5gGes9Qg==}
+
+  '@sinclair/typebox@0.34.52':
+    resolution: {integrity: sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw==}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -1123,6 +1129,22 @@ packages:
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
+
+  graph-memory@https://codeload.github.com/adoresever/graph-memory/tar.gz/82cc972102908666c4ed1a6141a0b2498c78c40f:
+    resolution: {gitHosted: true, integrity: sha512-tScXASB567Gf1NsZBjjs4g/BYBanVtPDKDbBWJ03Ymc29i/aB76UFp+aJdCV/yyi3E1OgNnHX5/RmCtng6exIg==, tarball: https://codeload.github.com/adoresever/graph-memory/tar.gz/82cc972102908666c4ed1a6141a0b2498c78c40f}
+    version: 1.6.0
+    engines: {dsh: '>=0.1.5', node: '>=22.13.0'}
+    peerDependencies:
+      '@deepseek-ai/cordis': '>=4'
+      '@deepseek-ai/dsh-typert-protocol': '>=0.1.0-rc.5'
+      openclaw: '*'
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
+      '@deepseek-ai/dsh-typert-protocol':
+        optional: true
+      openclaw:
+        optional: true
 
   has-symbols@1.1.0:
     resolution: {integrity: sha512-1cDNdwJ2Jaohmb3sg4OmKaMBwuC48sYni5HUw2DvsC8LjGTLK9h+eb1X6RyuOHe4hT0ULCW68iomhjUoKUqlPQ==}
@@ -2014,6 +2036,8 @@ snapshots:
 
   '@shikijs/vscode-textmate@10.0.2': {}
 
+  '@sinclair/typebox@0.34.52': {}
+
   '@standard-schema/spec@1.1.0': {}
 
   '@types/d3-array@3.2.2': {}
@@ -2492,6 +2516,10 @@ snapshots:
       es-object-atoms: 1.1.2
 
   gopd@1.2.0: {}
+
+  graph-memory@https://codeload.github.com/adoresever/graph-memory/tar.gz/82cc972102908666c4ed1a6141a0b2498c78c40f:
+    dependencies:
+      '@sinclair/typebox': 0.34.52
 
   has-symbols@1.1.0: {}
 

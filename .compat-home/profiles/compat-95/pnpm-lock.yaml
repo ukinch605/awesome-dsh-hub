@@ -62,6 +62,9 @@ importers:
       '@zseven-w/dsh-ios':
         specifier: github:ZSeven-W/dsh-ios
         version: https://codeload.github.com/ZSeven-W/dsh-ios/tar.gz/ffa90be4c34d54848d862b1a4e0a5deacdd18a26
+      clearai-dsh:
+        specifier: github:Clearailhc/clearai-dsh
+        version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf
       dsh-agent-compare:
         specifier: github:lijiaqi-AI-Product-Manager/dsh-agent-compare
         version: https://codeload.github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tar.gz/030a235a54469a7f5d3733caaaeac1359a3d8cb8
@@ -894,6 +897,12 @@ packages:
   builder-util-runtime@9.7.0:
     resolution: {integrity: sha512-g/kR520giAFYkSXTzcmF3kqQq7wi8F6N6SzeDgZrqTBN+VHdmgWOyTdD1yD7AATDId/yXLvuP34CxW46/BwCdw==}
     engines: {node: '>=12.0.0'}
+
+  clearai-dsh@https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf:
+    resolution: {gitHosted: true, integrity: sha512-Qu3GXV6I4eLl/n9qCRR5QOjq6KpFcz59XAcvBRa1LsI2tzgXyQTQ4EYNMK2c0fTOrCPp+IZbbRPqJMZAc7gN+Q==, tarball: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf}
+    version: 0.6.0
+    engines: {dsh: '>=0.2.2-rc.1', node: '>=22'}
+    hasBin: true
 
   core-util-is@1.0.3:
     resolution: {integrity: sha512-ZQBvi1DcpJ4GDqanjucZ2Hj3wEO5pZDS89BWbkcrvdxksJorwUDDZamX9ldFkp9aw2lmBDLgkObEA4DWNJ9FYQ==}
@@ -2303,6 +2312,10 @@ snapshots:
       sax: 1.6.1
     transitivePeerDependencies:
       - supports-color
+
+  clearai-dsh@https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf:
+    dependencies:
+      zod: 4.6.7
 
   core-util-is@1.0.3: {}
 

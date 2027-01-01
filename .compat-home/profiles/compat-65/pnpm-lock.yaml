@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@anionex/dsh-vision-toolkit':
         specifier: github:Anionex/dsh-vision-toolkit
-        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/8b2b601cf5b786c513e18c95afe3d19cf08fdb1b(@deepseek-ai/schemastery@3.20.0)
+        version: https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/8b2b601cf5b786c513e18c95afe3d19cf08fdb1b
       '@dsh-external/dsh-minigames':
         specifier: github:lhh010/dsh-minigames
         version: https://codeload.github.com/lhh010/dsh-minigames/tar.gz/6217f56351cf67d3126aeca713c6493f2a1e1c7b
@@ -35,6 +35,9 @@ importers:
       '@zseven-w/dsh-openpencil':
         specifier: github:ZSeven-W/dsh-openpencil
         version: https://codeload.github.com/ZSeven-W/dsh-openpencil/tar.gz/56650083e8b1ea01c625b73a4a5c15b98ef53965
+      agy-staff:
+        specifier: github:keli-wen/agy-staff
+        version: https://codeload.github.com/keli-wen/agy-staff/tar.gz/6b3e336dbe0825cefdca222c8a3b857b393bd1ad
       clearai-dsh:
         specifier: github:Clearailhc/clearai-dsh
         version: https://codeload.github.com/Clearailhc/clearai-dsh/tar.gz/9e12d68521e7f14bae7efef72b867931b8b878bf
@@ -831,6 +834,11 @@ packages:
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
     engines: {node: '>= 14'}
+
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/6b3e336dbe0825cefdca222c8a3b857b393bd1ad:
+    resolution: {gitHosted: true, integrity: sha512-UPuboAQGhMdX8GXfsdHia6ILGBHoyIeIdNPHolksI5hGzeRRJ5bMHgM+sFwH7NLFIJmxCbDC3IL9bJaWR4jZbw==, tarball: https://codeload.github.com/keli-wen/agy-staff/tar.gz/6b3e336dbe0825cefdca222c8a3b857b393bd1ad}
+    version: 0.9.5
+    engines: {opencode: '>=1.18.34 <2'}
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -2024,7 +2032,7 @@ packages:
 
 snapshots:
 
-  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/8b2b601cf5b786c513e18c95afe3d19cf08fdb1b(@deepseek-ai/schemastery@3.20.0)':
+  '@anionex/dsh-vision-toolkit@https://codeload.github.com/Anionex/dsh-vision-toolkit/tar.gz/8b2b601cf5b786c513e18c95afe3d19cf08fdb1b':
     dependencies:
       '@deepseek-ai/schemastery': 3.20.0
       saxes: 6.0.0
@@ -2557,6 +2565,8 @@ snapshots:
     optional: true
 
   agent-base@7.1.4: {}
+
+  agy-staff@https://codeload.github.com/keli-wen/agy-staff/tar.gz/6b3e336dbe0825cefdca222c8a3b857b393bd1ad: {}
 
   ansi-regex@5.0.1: {}
 

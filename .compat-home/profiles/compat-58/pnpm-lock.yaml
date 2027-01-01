@@ -80,6 +80,9 @@ importers:
       dsh-popout-sidebar:
         specifier: github:e2mcc/dsh-popout-sidebar
         version: https://codeload.github.com/e2mcc/dsh-popout-sidebar/tar.gz/e9a8458cb65c0a863ba5c86bf4ad272b1e0e3162
+      dsh-purge-community:
+        specifier: github:binkljinokef/dsh-purge
+        version: https://codeload.github.com/binkljinokef/dsh-purge/tar.gz/0e8f83674a5f7d403da24912e44a44e0ddfa65ae
       dsh-startup-screen:
         specifier: github:6shenhonghong9/dsh-startup-screen
         version: https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420
@@ -1256,6 +1259,17 @@ packages:
     resolution: {gitHosted: true, integrity: sha512-PCPmu+5404fhKEjozKvKGHhDj3PPkL1eYfjQXWCKlMpVO1xQ53v+Q2rZKsujdPozlgMbEDGlV/ATdM5qnPClFQ==, tarball: https://codeload.github.com/e2mcc/dsh-popout-sidebar/tar.gz/e9a8458cb65c0a863ba5c86bf4ad272b1e0e3162}
     version: 1.0.1
     engines: {node: '>=20'}
+
+  dsh-purge-community@https://codeload.github.com/binkljinokef/dsh-purge/tar.gz/0e8f83674a5f7d403da24912e44a44e0ddfa65ae:
+    resolution: {gitHosted: true, integrity: sha512-n0oBUHFBKl+DHWdw9R78IPpKUI3FBTQj+9VxIRXF2Fo7n01Iv1F3MBXRpIckKr7ih/D8Nfx8Krwi84IwpO5CeA==, tarball: https://codeload.github.com/binkljinokef/dsh-purge/tar.gz/0e8f83674a5f7d403da24912e44a44e0ddfa65ae}
+    version: 1.9.12
+    engines: {node: '>=18'}
+    hasBin: true
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
+        optional: true
 
   dsh-startup-screen@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420:
     resolution: {gitHosted: true, integrity: sha512-0uL6Y+/rZN7avVqMc0Sp1zcwM4tVUE09H8lV3f3zUuSiPte71dyb18QDVyZ3HdHpfRGdXAdf3RcQ+5CGcsdZig==, tarball: https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420}
@@ -3027,6 +3041,10 @@ snapshots:
   dsh-plugin-marketplace@https://codeload.github.com/bradeGithub/DSH-Plugins-Marketplace/tar.gz/f6ef18fd194d15c997c249ad099bd2753ad47a68: {}
 
   dsh-popout-sidebar@https://codeload.github.com/e2mcc/dsh-popout-sidebar/tar.gz/e9a8458cb65c0a863ba5c86bf4ad272b1e0e3162: {}
+
+  dsh-purge-community@https://codeload.github.com/binkljinokef/dsh-purge/tar.gz/0e8f83674a5f7d403da24912e44a44e0ddfa65ae:
+    dependencies:
+      yaml: 2.9.1
 
   dsh-startup-screen@https://codeload.github.com/6shenhonghong9/dsh-startup-screen/tar.gz/872ae017ff2183d195495b26111b61f518f7b420: {}
 
