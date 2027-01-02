@@ -44,6 +44,9 @@ importers:
       dsh-free-search:
         specifier: github:DDDMUC/dsh-free-search
         version: https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/3edd0f23b7b644f4d2d7d4100ba64ddf628e1f1f
+      dsh-grind:
+        specifier: github:SenmuuuuW/dsh-Grind
+        version: https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/871841de6646fe89a38131c554b6c84ef81fd4fe
       dsh-guizang-design:
         specifier: github:op7418/dsh-guizang-design
         version: https://codeload.github.com/op7418/dsh-guizang-design/tar.gz/e275f1e4d4a81bd4875c251d33c643c242a8a8fd(bare-buffer@3.7.3)
@@ -994,6 +997,10 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
+  commander@8.3.0:
+    resolution: {integrity: sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww==}
+    engines: {node: '>= 12'}
+
   cosmokit@1.8.1:
     resolution: {integrity: sha512-PDBv4l90xZKrUsZ0vtoycgZpO/j4iFsqJXrAxsyBDsnQRI7ZMJXIjgDJsKNjd5L8jnVnnlrDCdhkFbTncgCVjQ==}
 
@@ -1084,6 +1091,15 @@ packages:
         optional: true
       react:
         optional: true
+
+  dsh-grind@https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/871841de6646fe89a38131c554b6c84ef81fd4fe:
+    resolution: {gitHosted: true, integrity: sha512-8gbvgqchY0MnfGeaIYRWlvZKkO/kJ3urpxALrle3LUb82Sl+r/qKeD3+vPUwowK4+mGI/Yx2PLSWIwXHwJLmbg==, tarball: https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/871841de6646fe89a38131c554b6c84ef81fd4fe}
+    version: 0.5.6
+    engines: {dsh: '>=0.3.0-rc.2', node: ^22.19.0 || >=24.0.0}
+    peerDependencies:
+      '@deepseek-ai/cordis': ^4.0.1
+      '@deepseek-ai/dsh-storage-domain': '>=0.3.0-rc.2 <0.5.0'
+      '@deepseek-ai/dsh-tools': '>=0.3.0-rc.2 <0.5.0'
 
   dsh-guizang-design@https://codeload.github.com/op7418/dsh-guizang-design/tar.gz/e275f1e4d4a81bd4875c251d33c643c242a8a8fd:
     resolution: {gitHosted: true, integrity: sha512-4MBGXxWF75KSXzLEaHSA6bRII/vbFYHH1xC49bgcSVcWqpNk2+aSPtUaKtqId2ai3qVQ7GYcIbIPWjRQsfaU5A==, tarball: https://codeload.github.com/op7418/dsh-guizang-design/tar.gz/e275f1e4d4a81bd4875c251d33c643c242a8a8fd}
@@ -1659,6 +1675,10 @@ packages:
   jws@4.0.1:
     resolution: {integrity: sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==}
 
+  katex@0.16.47:
+    resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
+    hasBin: true
+
   locate-path@5.0.0:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
@@ -2165,6 +2185,9 @@ packages:
 
   zod@4.6.6:
     resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
+
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
   zrender@6.1.0:
     resolution: {integrity: sha512-oEGMDB6pOP2S6OwRR4PdVv610zrjnA3Bh+JnSG12fYJlBKjtNAoEb5fSUoCOOINlH96I2fU38/A2UpRKs67xYQ==}
@@ -3046,6 +3069,8 @@ snapshots:
 
   color-name@1.1.4: {}
 
+  commander@8.3.0: {}
+
   cosmokit@1.8.1: {}
 
   data-uri-to-buffer@4.0.1: {}
@@ -3079,6 +3104,12 @@ snapshots:
   dsh-free-search@https://codeload.github.com/DDDMUC/dsh-free-search/tar.gz/3edd0f23b7b644f4d2d7d4100ba64ddf628e1f1f:
     optionalDependencies:
       '@deepseek-ai/schemastery': 3.19.0
+
+  dsh-grind@https://codeload.github.com/SenmuuuuW/dsh-Grind/tar.gz/871841de6646fe89a38131c554b6c84ef81fd4fe:
+    dependencies:
+      katex: 0.16.47
+      saxes: 6.0.0
+      zod: 4.6.7
 
   dsh-guizang-design@https://codeload.github.com/op7418/dsh-guizang-design/tar.gz/e275f1e4d4a81bd4875c251d33c643c242a8a8fd(bare-buffer@3.7.3):
     dependencies:
@@ -3541,6 +3572,10 @@ snapshots:
     dependencies:
       jwa: 2.0.1
       safe-buffer: 5.2.1
+
+  katex@0.16.47:
+    dependencies:
+      commander: 8.3.0
 
   locate-path@5.0.0:
     dependencies:
@@ -4052,6 +4087,8 @@ snapshots:
   zod@4.4.3: {}
 
   zod@4.6.6: {}
+
+  zod@4.6.7: {}
 
   zrender@6.1.0:
     dependencies:

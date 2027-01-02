@@ -74,6 +74,9 @@ importers:
       dsh-marktext:
         specifier: github:Roland0511/dsh-marktext
         version: https://codeload.github.com/Roland0511/dsh-marktext/tar.gz/d4899226eeb75f19e36981b8fd9677e22b4938aa
+      dsh-plugin:
+        specifier: github:dshplugin/dsh-plugin-hub
+        version: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/7c968fbbeaadca3fab440840112991f3e3228e7b
       dsh-plugin-project-mode:
         specifier: github:Burns1028/moa-plus
         version: https://codeload.github.com/Burns1028/moa-plus/tar.gz/979c0136d3ff754f8b21dc63952d3618ee43206e
@@ -1625,6 +1628,16 @@ packages:
       '@deepseek-ai/dsh-sandbox-policy':
         optional: true
       '@deepseek-ai/dsh-tool-executor-native':
+        optional: true
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/7c968fbbeaadca3fab440840112991f3e3228e7b:
+    resolution: {gitHosted: true, integrity: sha512-hvY0+9DUw94DmsOwpv/PKhThLO/lZUGlQZDf3sATGZODE0B9VpHUUkJQiYdu5HRq2RzlKRVf5P/hHdgCBHQjnQ==, tarball: https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/7c968fbbeaadca3fab440840112991f3e3228e7b}
+    version: 2.6.0
+    engines: {node: '>=22.6'}
+    peerDependencies:
+      '@deepseek-ai/cordis': 4.0.1
+    peerDependenciesMeta:
+      '@deepseek-ai/cordis':
         optional: true
 
   dsh-remote@https://codeload.github.com/flymysql/dsh-remote/tar.gz/543387ee402d60579eff61ce48b5f4aabe62e3f0:
@@ -4050,6 +4063,8 @@ snapshots:
     dependencies:
       '@deepseek-ai/schemastery': 3.19.0
       zod: 4.4.3
+
+  dsh-plugin@https://codeload.github.com/dshplugin/dsh-plugin-hub/tar.gz/7c968fbbeaadca3fab440840112991f3e3228e7b: {}
 
   dsh-remote@https://codeload.github.com/flymysql/dsh-remote/tar.gz/543387ee402d60579eff61ce48b5f4aabe62e3f0:
     dependencies:
